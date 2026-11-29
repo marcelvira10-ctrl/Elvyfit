@@ -1611,6 +1611,10 @@ var CLIENTE = {
       {
         "fecha": "22/11",
         "texto": "Proteína a 1,6 g/kg (107 g con 67 kg): carne y pescado 140 → 165 g en comida y cena; para mismas kcal, aceite de la comida 15 → 10 ml y de la cena 10 → 8 ml. Macros P 107 · C 492 · G 62."
+      },
+      {
+        "fecha": "29/11",
+        "texto": "Semana 13 (D1, D2 y pierna variante): 68,4 kg (+1,4 en la semana; 68,3 el 25/10, o sea peso estable en 5 semanas). Fuerza +2,9 % de media (mejor serie, 17 ejercicios), pero casi todo viene de la pierna (+8 %); torso +0,6 % y 9 de 17 ejercicios iguales. D2 calcado a la semana 12 en 4 de 6 (jalón prono, remo, jalón cerrado y curl martillo). Fondos con otra carga (27,2 → 15 kg): no cuenta. El sábado 28/11 hizo un full body especial que no se apunta."
       }
     ]
   },
@@ -1648,6 +1652,10 @@ var CLIENTE = {
         "12": [
           "50x7",
           "45x7"
+        ],
+        "13": [
+          "50x7",
+          "45x8"
         ]
       },
       "Press máquina pecho inclinado": {
@@ -1682,6 +1690,10 @@ var CLIENTE = {
         "12": [
           "62,5x10",
           "57,5x11"
+        ],
+        "13": [
+          "62,5x10",
+          "57,5x10"
         ]
       },
       "Pec Deck (aperturas)": {
@@ -1716,6 +1728,10 @@ var CLIENTE = {
         "12": [
           "50x11",
           "40x13"
+        ],
+        "13": [
+          "55x8",
+          "45x10"
         ]
       },
       "Press militar máquina": {
@@ -1750,6 +1766,10 @@ var CLIENTE = {
         "12": [
           "50x8",
           "47,5x9"
+        ],
+        "13": [
+          "50x9",
+          "47,5x"
         ]
       },
       "Elevaciones laterales mancuernas": {
@@ -1789,6 +1809,11 @@ var CLIENTE = {
           "7,5x11"
         ],
         "12": [
+          "10x8",
+          "7,5x12",
+          "7,5x12"
+        ],
+        "13": [
           "10x8",
           "7,5x12",
           "7,5x12"
@@ -1834,6 +1859,11 @@ var CLIENTE = {
           "14,85x9",
           "13,6x10",
           "13,6x9"
+        ],
+        "13": [
+          "14,85x8",
+          "13,6x10",
+          "13,6x"
         ]
       },
       "Fondos para tríceps": {
@@ -1876,6 +1906,11 @@ var CLIENTE = {
           "27,2x9",
           "23,95x10",
           "22,7x12"
+        ],
+        "13": [
+          "15x8",
+          "12,5x8",
+          "10x9"
         ]
       }
     },
@@ -1915,6 +1950,11 @@ var CLIENTE = {
           "77,6x6",
           "72,6x8",
           "63,6x9"
+        ],
+        "13": [
+          "77,6x6",
+          "72,6x8",
+          "63,6x9"
         ]
       },
       "Remo máquina neutro unilateral": {
@@ -1949,6 +1989,10 @@ var CLIENTE = {
         "12": [
           "42,5x8",
           "40x9"
+        ],
+        "13": [
+          "42,5x8",
+          "40x9"
         ]
       },
       "Jalón al pecho agarre cerrado": {
@@ -1981,6 +2025,10 @@ var CLIENTE = {
           "63,6x9"
         ],
         "12": [
+          "72,6x9",
+          "63,6x9"
+        ],
+        "13": [
           "72,6x9",
           "63,6x9"
         ]
@@ -2024,6 +2072,11 @@ var CLIENTE = {
           "49,9x9",
           "45,4x9",
           "40,8x9"
+        ],
+        "13": [
+          "49,9x10",
+          "45,4x9",
+          "40,8x10"
         ]
       },
       "Curl predicador máquina": {
@@ -2064,6 +2117,11 @@ var CLIENTE = {
           "45x9",
           "35x10",
           "30x14"
+        ],
+        "13": [
+          "45x10",
+          "40x8",
+          "35x9"
         ]
       },
       "Curl martillo": {
@@ -2096,6 +2154,10 @@ var CLIENTE = {
           "12,5x8"
         ],
         "12": [
+          "15x7",
+          "12,5x8"
+        ],
+        "13": [
           "15x7",
           "12,5x8"
         ]
@@ -2272,6 +2334,11 @@ var CLIENTE = {
           "30x6",
           "20x10",
           "20x9"
+        ],
+        "13": [
+          "30x10",
+          "25x10",
+          "20x10"
         ]
       },
       "Extensión de cuádriceps en máquina": {
@@ -2308,6 +2375,11 @@ var CLIENTE = {
           "20x13",
           "20x12",
           "20x11"
+        ],
+        "13": [
+          "30x8",
+          "25x10",
+          "20x12"
         ]
       },
       "Curl femoral tumbado": {
@@ -2344,6 +2416,11 @@ var CLIENTE = {
           "45x11",
           "40x10",
           "30x15"
+        ],
+        "13": [
+          "45x11",
+          "40x12",
+          "35x14"
         ]
       },
       "Hip thrust en máquina o con barra ligera": {
@@ -2372,6 +2449,11 @@ var CLIENTE = {
           "80x12"
         ],
         "12": [
+          "80x14",
+          "80x13",
+          "80x12"
+        ],
+        "13": [
           "80x14",
           "80x13",
           "80x12"
@@ -2413,6 +2495,12 @@ var CLIENTE = {
         "12": [
           "60x11",
           "50x10",
+          "45x14",
+          "40x13"
+        ],
+        "13": [
+          "60x10",
+          "50x9",
           "45x14",
           "40x13"
         ]
@@ -2780,7 +2868,8 @@ var CLIENTE = {
       "9": "68.3",
       "10": "68.8",
       "11": "68.8",
-      "12": "67"
+      "12": "67",
+      "13": "68.4"
     }
   },
   "textos": {
