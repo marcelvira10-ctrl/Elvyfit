@@ -28,7 +28,7 @@ var CLIENTE = {
   "clave": "amaro_plan_v12",
   "claveAntigua": "amaro_tracking_v1",
   "kcal": 2950,
-  "peso": 67,
+  "peso": 68.4,
   "pasos": 8000,
   "ratios": {
     "p": 3.19,
@@ -57,6 +57,10 @@ var CLIENTE = {
   ],
   "ajuste": { "desdeKcal": 3150 },
   "historial": [
+    {
+      "fecha": "29 nov",
+      "texto": "Mismas 2.950 kcal y misma dieta. Entreno: jalón al pecho agarre prono del Día 2 pasa de 3 a 2 series (6 · 8) para romper el estancamiento de la espalda."
+    },
     {
       "fecha": "22 nov",
       "texto": "Recomposición corporal: 2.950 kcal al día (P 107 · C 492 · G 62, lo que pone su planning; proteína 1,6 g/kg con 67 kg). Mismas kcal: arroz o pasta de la comida 250 → 200 g y patata de la cena 340 → 570 g; fuera la crema de cacahuete, aceite de oliva en desayuno 15 ml, comida 10 ml y cena 8 ml; carne y pescado a 165 g en comida y cena."
@@ -1029,7 +1033,6 @@ var CLIENTE = {
           "nombre": "Jalón al pecho agarre prono",
           "reps": [
             "6",
-            "8",
             "8"
           ],
           "video": "https://youtube.com/shorts/ON-RH5nYzcU"
@@ -1565,6 +1568,7 @@ var CLIENTE = {
       "Dice que ahora duerme mejor; falta la captura de sueño de esta semana para comprobarlo.",
       "Semana 11: aún sin medidas de cintura ni captura de sueño; el peso se queda en 68,8.",
       "Semana 12: entre el 8/11 (semana 11) y el 22/11 (semana 12) hay dos semanas; la del 9–15/11 no está apuntada.",
+      "Una serie sin reps apuntadas no se pone (no cuenta): quitadas la 2ª del press militar y la 3ª de la katana de la semana 13 y la 3ª del hip thrust de la semana 10.",
       "Semana 12: prensa 30×6 · 20×10 · 20×9 y extensión 20×13 · 20×12 · 20×11 (antes 155 y 90 kg). Coach no las cuenta en el % por la regla del −30 %."
     ],
     "hitos": [
@@ -1615,6 +1619,10 @@ var CLIENTE = {
       {
         "fecha": "29/11",
         "texto": "Semana 13 (D1, D2 y pierna variante): 68,4 kg (+1,4 en la semana; 68,3 el 25/10, o sea peso estable en 5 semanas). Fuerza +2,9 % de media (mejor serie, 17 ejercicios), pero casi todo viene de la pierna (+8 %); torso +0,6 % y 9 de 17 ejercicios iguales. D2 calcado a la semana 12 en 4 de 6 (jalón prono, remo, jalón cerrado y curl martillo). Fondos con otra carga (27,2 → 15 kg): no cuenta. El sábado 28/11 hizo un full body especial que no se apunta."
+      },
+      {
+        "fecha": "29/11",
+        "texto": "Para romper el estancamiento del Día 2: jalón al pecho agarre prono 3 → 2 series (6 · 8 reps, RIR 0). Objetivo 77,6 × 7 en la 1ª. Dieta igual (2.950 kcal)."
       }
     ]
   },
@@ -1768,8 +1776,7 @@ var CLIENTE = {
           "47,5x9"
         ],
         "13": [
-          "50x9",
-          "47,5x"
+          "50x9"
         ]
       },
       "Elevaciones laterales mancuernas": {
@@ -1862,8 +1869,7 @@ var CLIENTE = {
         ],
         "13": [
           "14,85x8",
-          "13,6x10",
-          "13,6x"
+          "13,6x10"
         ]
       },
       "Fondos para tríceps": {
@@ -2440,8 +2446,7 @@ var CLIENTE = {
         ],
         "10": [
           "80x12",
-          "80x12",
-          "80x"
+          "80x12"
         ],
         "11": [
           "80x12",
