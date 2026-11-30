@@ -63,6 +63,10 @@ var CLIENTE = {
         "8": [
           "74x9",
           "74x7"
+        ],
+        "9": [
+          "74x9",
+          "74x8"
         ]
       },
       "Remo en máquina agarre neutro (2 manos)": {
@@ -97,6 +101,10 @@ var CLIENTE = {
         "8": [
           "95x10",
           "95x8"
+        ],
+        "9": [
+          "95x10",
+          "95x9"
         ]
       },
       "Press inclinado en máquina": {
@@ -131,6 +139,10 @@ var CLIENTE = {
         "8": [
           "70x12",
           "70x9"
+        ],
+        "9": [
+          "72x11",
+          "72x9"
         ]
       },
       "Laterales mancuerna (banco inclinado atrás)": {
@@ -173,6 +185,9 @@ var CLIENTE = {
           "8x11",
           "8x11",
           "8x10"
+        ],
+        "9": [
+          "10x7"
         ]
       },
       "Fondos con peso corporal (tríceps)": {
@@ -207,6 +222,10 @@ var CLIENTE = {
         "8": [
           "x10",
           "x10"
+        ],
+        "9": [
+          "x10",
+          "x9"
         ]
       },
       "Tríceps katana unilateral": {
@@ -241,6 +260,10 @@ var CLIENTE = {
         "8": [
           "4x7",
           "4x7"
+        ],
+        "9": [
+          "4x9",
+          "4x9"
         ]
       },
       "Curl mancuernas (banco inclinado atrás)": {
@@ -274,6 +297,10 @@ var CLIENTE = {
         ],
         "8": [
           "14x9"
+        ],
+        "9": [
+          "14x10",
+          "14x8"
         ]
       },
       "Dragon flag (abdominales)": {
@@ -295,6 +322,11 @@ var CLIENTE = {
           "x10",
           "x10",
           "x8"
+        ],
+        "9": [
+          "x10",
+          "x10",
+          "x9"
         ]
       }
     },
@@ -458,6 +490,10 @@ var CLIENTE = {
         "8": [
           "64x7",
           "64x6"
+        ],
+        "9": [
+          "64x8",
+          "64x7"
         ]
       },
       "Peck deck (aperturas pecho)": {
@@ -492,6 +528,10 @@ var CLIENTE = {
         "8": [
           "74x10",
           "74x10"
+        ],
+        "9": [
+          "76x9",
+          "76x7"
         ]
       },
       "Press militar con mancuernas": {
@@ -526,6 +566,10 @@ var CLIENTE = {
         "8": [
           "24x7",
           "24x6"
+        ],
+        "9": [
+          "24x8",
+          "24x7"
         ]
       },
       "Elevaciones laterales en polea": {
@@ -568,6 +612,11 @@ var CLIENTE = {
           "4x11",
           "4x10",
           "4x9"
+        ],
+        "9": [
+          "4x12",
+          "4x10",
+          "10x9"
         ]
       },
       "Tríceps polea unilateral (muñequera)": {
@@ -602,6 +651,10 @@ var CLIENTE = {
         "8": [
           "5x12",
           "5x11"
+        ],
+        "9": [
+          "6x8",
+          "6x8"
         ]
       },
       "Press francés en máquina": {
@@ -644,6 +697,9 @@ var CLIENTE = {
           "24x12",
           "24x12",
           "24x10"
+        ],
+        "9": [
+          "26x10"
         ]
       }
     },
@@ -680,6 +736,10 @@ var CLIENTE = {
         "8": [
           "82x8",
           "82x7"
+        ],
+        "9": [
+          "85x7",
+          "82x7"
         ]
       },
       "Remo alto en máquina (codos abiertos)": {
@@ -714,6 +774,10 @@ var CLIENTE = {
         "8": [
           "82x10",
           "82x9"
+        ],
+        "9": [
+          "84x10",
+          "84x10"
         ]
       },
       "Jalón al pecho agarre supino unilateral en máquina": {
@@ -739,7 +803,11 @@ var CLIENTE = {
         ],
         "8": [
           "60x11",
-          "x10"
+          "60x10"
+        ],
+        "9": [
+          "65x9",
+          "65x8"
         ]
       },
       "Pullover unilateral en polea": {
@@ -770,6 +838,10 @@ var CLIENTE = {
         "8": [
           "3x11",
           "3x11"
+        ],
+        "9": [
+          "3x12",
+          "3x10"
         ]
       },
       "Curl predicador": {
@@ -803,6 +875,10 @@ var CLIENTE = {
         "8": [
           "20x12",
           "20x12"
+        ],
+        "9": [
+          "22x12",
+          "22x10"
         ]
       },
       "Curl bíceps barra (agarre ancho hombros)": {
@@ -833,6 +909,9 @@ var CLIENTE = {
         "8": [
           "30x8",
           "30x7"
+        ],
+        "9": [
+          "32x8"
         ]
       },
       "Dragon flag (abdominales)": {
@@ -860,6 +939,11 @@ var CLIENTE = {
           "x11",
           "x10",
           "x10"
+        ],
+        "9": [
+          "x12",
+          "x11",
+          "x9"
         ]
       }
     },
@@ -871,7 +955,8 @@ var CLIENTE = {
       "5": "90",
       "6": "89.5",
       "7": "89.4",
-      "8": "89.1"
+      "8": "89.1",
+      "9": "89"
     },
     "pasosSemana": {
       "4": 9200,
