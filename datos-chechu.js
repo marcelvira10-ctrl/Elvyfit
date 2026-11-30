@@ -16,7 +16,7 @@ var CLIENTE = {
   "slug": "chechu",
   "clave": "chechu_plan_v1",
   "claveAntigua": "sergi_tracking_v1",
-  "kcal": 1817,
+  "kcal": 2019,
   "peso": 91,
   "pasos": 9500,
   "ratios": {
@@ -986,14 +986,14 @@ var CLIENTE = {
   ],
   "historial": [
     {
-      "fecha": "2 nov",
-      "texto": "Nuevas alternativas para cambiar si quieres: alcachofa en lugar de judía verde (mismos gramos) y ñoquis de patata en lugar de arroz, pasta, patata o boniato (los gramos de ñoquis los tienes en cada comida). En el entreno cambian 4 ejercicios: lunes, press inclinado en máquina en lugar del press banca inclinado; jueves, press francés en máquina; viernes, jalón supino unilateral en máquina y pullover unilateral en polea. El resto del plan sigue igual."
+      "fecha": "30 nov",
+      "texto": "Semana 9: tu mejor semana de fuerza (+3,7 %) y en las fotos se nota. La báscula va lenta porque tres comidas fuera en una semana se comen la mitad del déficit. Cambiamos el enfoque: subimos 200 kcal al día, todas de hidratos y todas en el almuerzo (C2: 60 g más de arroz o de pasta), para que entre semana vayas con más energía, entrenes mejor y llegues al finde sin hambre. Sigues en déficit. A cambio, 2 comidas libres a la semana: en ellas, primero proteína, y en la siguiente comida vuelves al plan sin compensar. Los 9.500 pasos, todos los días y sí o sí: es lo más importante ahora, porque es lo que mantiene el déficit comiendo más. Pierna: esta semana descansas para que se recupere el isquio, y nada de jugar con dolor; si en 7-10 días te sigue molestando al andar o al acelerar, avísame y que lo vea un fisio. El resto del entreno, igual."
     }
   ],
   "dias": [
     {
       "dia": "LUN",
-      "kcal": 1730,
+      "kcal": 1910,
       "comidas": [
         {
           "titulo": "🥗 C2 — ALMUERZO",
@@ -1005,7 +1005,7 @@ var CLIENTE = {
             ],
             [
               "arroz",
-              100
+              160
             ],
             [
               "judia_verde",
@@ -1057,7 +1057,7 @@ var CLIENTE = {
     },
     {
       "dia": "MAR",
-      "kcal": 1662,
+      "kcal": 1810,
       "comidas": [
         {
           "titulo": "🥗 C2 — ALMUERZO",
@@ -1069,7 +1069,7 @@ var CLIENTE = {
             ],
             [
               "pasta",
-              95
+              155
             ],
             [
               "judia_verde",
@@ -1121,7 +1121,7 @@ var CLIENTE = {
     },
     {
       "dia": "MIÉ",
-      "kcal": 1710,
+      "kcal": 1890,
       "comidas": [
         {
           "titulo": "🥗 C2 — ALMUERZO",
@@ -1133,7 +1133,7 @@ var CLIENTE = {
             ],
             [
               "arroz",
-              100
+              160
             ],
             [
               "judia_verde",
@@ -1185,7 +1185,7 @@ var CLIENTE = {
     },
     {
       "dia": "JUE",
-      "kcal": 2042,
+      "kcal": 2222,
       "comidas": [
         {
           "titulo": "🍳 C1 — DESAYUNO",
@@ -1219,7 +1219,7 @@ var CLIENTE = {
             ],
             [
               "arroz",
-              100
+              160
             ],
             [
               "judia_verde",
@@ -1271,7 +1271,7 @@ var CLIENTE = {
     },
     {
       "dia": "VIE",
-      "kcal": 1666,
+      "kcal": 1814,
       "comidas": [
         {
           "titulo": "🥗 C2 — ALMUERZO",
@@ -1283,7 +1283,7 @@ var CLIENTE = {
             ],
             [
               "pasta",
-              90
+              150
             ],
             [
               "judia_verde",
@@ -1335,7 +1335,7 @@ var CLIENTE = {
     },
     {
       "dia": "SÁB",
-      "kcal": 2050,
+      "kcal": 2230,
       "comidas": [
         {
           "titulo": "🍳 C1 — DESAYUNO",
@@ -1369,7 +1369,7 @@ var CLIENTE = {
             ],
             [
               "arroz",
-              100
+              160
             ],
             [
               "judia_verde",
@@ -1421,7 +1421,7 @@ var CLIENTE = {
     },
     {
       "dia": "DOM",
-      "kcal": 2054,
+      "kcal": 2234,
       "comidas": [
         {
           "titulo": "🍳 C1 — DESAYUNO",
@@ -1455,7 +1455,7 @@ var CLIENTE = {
             ],
             [
               "arroz",
-              100
+              160
             ],
             [
               "judia_verde",
@@ -1637,7 +1637,8 @@ var CLIENTE = {
           ],
           "video": "https://youtube.com/shorts/wKvZvv58Cyg"
         }
-      ]
+      ],
+      "aviso": "🦵 Esta semana NO hay pierna: descanso para que se recupere el isquio. Nada de jugar con dolor. Si en 7-10 días te sigue molestando al andar o al acelerar, avísame. Deja la semana sin apuntar."
     },
     {
       "id": "JUE",
@@ -1771,30 +1772,516 @@ var CLIENTE = {
     }
   ],
   "ajuste": {
+    "desdeKcal": 1817,
+    "diasAntes": [
+      {
+        "dia": "LUN",
+        "comidas": [
+          {
+            "titulo": "🥗 C2 — ALMUERZO",
+            "items": [
+              [
+                "salmon",
+                90
+              ],
+              [
+                "arroz",
+                100
+              ],
+              [
+                "judia_verde",
+                150
+              ],
+              [
+                "manzana",
+                130
+              ]
+            ]
+          },
+          {
+            "titulo": "💪 C3 — POST ENTRENO",
+            "items": [
+              [
+                "tortitas_jamon",
+                35
+              ],
+              [
+                "isolate",
+                60
+              ],
+              [
+                "creatina",
+                8
+              ]
+            ]
+          },
+          {
+            "titulo": "🌙 C4 — CENA",
+            "items": [
+              [
+                "pollo",
+                240
+              ],
+              [
+                "boniato",
+                425
+              ],
+              [
+                "judia_verde",
+                150
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "dia": "MAR",
+        "comidas": [
+          {
+            "titulo": "🥗 C2 — ALMUERZO",
+            "items": [
+              [
+                "rodaballo",
+                152
+              ],
+              [
+                "pasta",
+                95
+              ],
+              [
+                "judia_verde",
+                150
+              ],
+              [
+                "manzana",
+                130
+              ]
+            ]
+          },
+          {
+            "titulo": "💪 C3 — POST ENTRENO",
+            "items": [
+              [
+                "tortitas_jamon",
+                35
+              ],
+              [
+                "isolate",
+                60
+              ],
+              [
+                "creatina",
+                8
+              ]
+            ]
+          },
+          {
+            "titulo": "🌙 C4 — CENA",
+            "items": [
+              [
+                "carne_picada",
+                180
+              ],
+              [
+                "patata",
+                495
+              ],
+              [
+                "judia_verde",
+                150
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "dia": "MIÉ",
+        "comidas": [
+          {
+            "titulo": "🥗 C2 — ALMUERZO",
+            "items": [
+              [
+                "hamburguesa",
+                110
+              ],
+              [
+                "arroz",
+                100
+              ],
+              [
+                "judia_verde",
+                150
+              ],
+              [
+                "manzana",
+                130
+              ]
+            ]
+          },
+          {
+            "titulo": "💪 C3 — POST ENTRENO",
+            "items": [
+              [
+                "tortitas_jamon",
+                35
+              ],
+              [
+                "isolate",
+                60
+              ],
+              [
+                "creatina",
+                8
+              ]
+            ]
+          },
+          {
+            "titulo": "🌙 C4 — CENA",
+            "items": [
+              [
+                "rodaballo",
+                306
+              ],
+              [
+                "boniato",
+                395
+              ],
+              [
+                "judia_verde",
+                150
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "dia": "JUE",
+        "comidas": [
+          {
+            "titulo": "🍳 C1 — DESAYUNO",
+            "items": [
+              [
+                "pavo",
+                145
+              ],
+              [
+                "pan_integral",
+                150
+              ],
+              [
+                "aguacate",
+                20
+              ],
+              [
+                "arandanos",
+                80
+              ]
+            ]
+          },
+          {
+            "titulo": "🥗 C2 — ALMUERZO",
+            "items": [
+              [
+                "salmon",
+                90
+              ],
+              [
+                "arroz",
+                100
+              ],
+              [
+                "judia_verde",
+                150
+              ],
+              [
+                "manzana",
+                130
+              ]
+            ]
+          },
+          {
+            "titulo": "💪 C3 — POST ENTRENO",
+            "items": [
+              [
+                "tortitas_jamon",
+                35
+              ],
+              [
+                "isolate",
+                30
+              ],
+              [
+                "creatina",
+                8
+              ]
+            ]
+          },
+          {
+            "titulo": "🌙 C4 — CENA",
+            "items": [
+              [
+                "pollo",
+                150
+              ],
+              [
+                "patata",
+                490
+              ],
+              [
+                "judia_verde",
+                150
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "dia": "VIE",
+        "comidas": [
+          {
+            "titulo": "🥗 C2 — ALMUERZO",
+            "items": [
+              [
+                "ternera",
+                130
+              ],
+              [
+                "pasta",
+                90
+              ],
+              [
+                "judia_verde",
+                150
+              ],
+              [
+                "manzana",
+                130
+              ]
+            ]
+          },
+          {
+            "titulo": "💪 C3 — POST ENTRENO",
+            "items": [
+              [
+                "tortitas_jamon",
+                35
+              ],
+              [
+                "isolate",
+                60
+              ],
+              [
+                "creatina",
+                8
+              ]
+            ]
+          },
+          {
+            "titulo": "🌙 C4 — CENA",
+            "items": [
+              [
+                "rodaballo",
+                241
+              ],
+              [
+                "boniato",
+                435
+              ],
+              [
+                "judia_verde",
+                150
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "dia": "SÁB",
+        "comidas": [
+          {
+            "titulo": "🍳 C1 — DESAYUNO",
+            "items": [
+              [
+                "pavo",
+                145
+              ],
+              [
+                "pan_integral",
+                150
+              ],
+              [
+                "aguacate",
+                20
+              ],
+              [
+                "arandanos",
+                80
+              ]
+            ]
+          },
+          {
+            "titulo": "🥗 C2 — ALMUERZO",
+            "items": [
+              [
+                "pollo",
+                150
+              ],
+              [
+                "arroz",
+                100
+              ],
+              [
+                "judia_verde",
+                150
+              ],
+              [
+                "manzana",
+                130
+              ]
+            ]
+          },
+          {
+            "titulo": "💪 C3 — POST ENTRENO",
+            "items": [
+              [
+                "tortitas_jamon",
+                35
+              ],
+              [
+                "isolate",
+                30
+              ],
+              [
+                "creatina",
+                8
+              ]
+            ]
+          },
+          {
+            "titulo": "🌙 C4 — CENA",
+            "items": [
+              [
+                "salmon",
+                90
+              ],
+              [
+                "boniato",
+                425
+              ],
+              [
+                "judia_verde",
+                150
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "dia": "DOM",
+        "comidas": [
+          {
+            "titulo": "🍳 C1 — DESAYUNO",
+            "items": [
+              [
+                "pavo",
+                145
+              ],
+              [
+                "pan_integral",
+                150
+              ],
+              [
+                "aguacate",
+                20
+              ],
+              [
+                "arandanos",
+                80
+              ]
+            ]
+          },
+          {
+            "titulo": "🥗 C2 — ALMUERZO",
+            "items": [
+              [
+                "carne_picada",
+                120
+              ],
+              [
+                "arroz",
+                100
+              ],
+              [
+                "judia_verde",
+                150
+              ],
+              [
+                "manzana",
+                130
+              ]
+            ]
+          },
+          {
+            "titulo": "💪 C3 — POST ENTRENO",
+            "items": [
+              [
+                "tortitas_jamon",
+                35
+              ],
+              [
+                "isolate",
+                30
+              ],
+              [
+                "creatina",
+                8
+              ]
+            ]
+          },
+          {
+            "titulo": "🌙 C4 — CENA",
+            "items": [
+              [
+                "rodaballo",
+                161
+              ],
+              [
+                "boniato",
+                430
+              ],
+              [
+                "judia_verde",
+                150
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "filas": [
+      [
+        "🍚 Arroz del almuerzo (LUN, MIÉ, JUE, SÁB y DOM)",
+        "up",
+        "+60 g · 100 → 160 g"
+      ],
+      [
+        "🍝 Pasta del almuerzo (MAR y VIE)",
+        "up",
+        "+60 g · 95 → 155 g y 90 → 150 g"
+      ]
+    ],
     "nuevos": [
       [
-        "🥬 Alcachofa",
-        "en lugar de judía verde, mismos gramos"
+        "🍔 Comidas libres",
+        "2 a la semana"
       ],
       [
-        "🥔 Ñoquis de patata",
-        "en lugar de arroz, pasta, patata o boniato"
+        "🚶 Pasos",
+        "9.500 al día, sí o sí"
       ],
       [
-        "🏋️ Press inclinado en máquina",
-        "lunes, en lugar del press banca inclinado"
-      ],
-      [
-        "🏋️ Press francés en máquina",
-        "jueves, en lugar del press francés"
-      ],
-      [
-        "🏋️ Jalón supino unilateral en máquina",
-        "viernes, ahora en máquina"
-      ],
-      [
-        "🏋️ Pullover unilateral en polea",
-        "viernes, en lugar del pullover con cuerda"
+        "🦵 Pierna",
+        "esta semana, descanso (isquio)"
       ]
     ]
   },
