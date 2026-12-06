@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"><meta name="theme-color" content="#0a0a0a">
+<title>Àlex Infante — Asesoría Elvyfit · Déficit 2.550 kcal</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--surface:#141414;--card:#1c1c1c;--card2:#242424;--border:#2e2e2e;--red:#e50914;--orange:#f5a623;--green:#4caf50;--blue:#2196f3;--white:#fff;--gray:#b8b8b8;--light-gray:#e6e6e6;--yellow:#ffd84d;--cyan:#3dd6ec;--pink:#ff6fa5;}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+html{background:#0a0a0a!important;scroll-behavior:smooth;color-scheme:dark;}
+body{background:#0a0a0a!important;color:#fff;font-family:'Inter',sans-serif;-webkit-text-size-adjust:100%;}
+a{color:inherit;text-decoration:none;cursor:pointer;}
+h1,h2,h3,.bebas{font-family:'Bebas Neue';letter-spacing:1px;font-weight:400;}
+.tgl{position:absolute;opacity:0;pointer-events:none;width:0;height:0;}
+.main-sec{display:none;padding:30px 18px 40px;max-width:1180px;margin:0 auto;animation:fade .25s ease;}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+#r0:checked~main .s0,#r1:checked~main .s1,#r2:checked~main .s2,#r3:checked~main .s3,#r4:checked~main .s4,#r5:checked~main .s5,#r6:checked~main .s6,#r7:checked~main .s7,#r8:checked~main .s8{display:block;}
+#r0:checked~nav .t0,#r1:checked~nav .t1,#r2:checked~nav .t2,#r3:checked~nav .t3,#r4:checked~nav .t4,#r5:checked~nav .t5,#r6:checked~nav .t6,#r7:checked~nav .t7,#r8:checked~nav .t8{color:var(--red);border-bottom-color:var(--red);}
+.hero{position:relative;text-align:center;padding:46px 20px 38px;border-bottom:1px solid var(--border);background:radial-gradient(ellipse at 50% -10%,rgba(229,9,20,.25),transparent 55%),#0a0a0a;}
+.hero-tag{font-family:'Bebas Neue';font-size:12px;letter-spacing:4px;color:var(--red);margin-bottom:10px;}
+.hero-name{font-family:'Bebas Neue';font-size:74px;line-height:.9;color:#fff;text-shadow:0 4px 30px rgba(229,9,20,.35);}
+.hero-sub{font-family:'Bebas Neue';font-size:30px;color:var(--red);letter-spacing:2px;margin:4px 0 14px;}
+.hero-quote{font-size:13px;font-style:italic;color:var(--light-gray);max-width:620px;margin:0 auto 20px;line-height:1.6;}
+.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;}
+.badge{border:1.5px solid;border-radius:22px;padding:7px 14px;font-size:11px;font-weight:700;}
+.b-o{border-color:var(--orange);color:var(--orange)}.b-c{border-color:var(--cyan);color:var(--cyan)}.b-g{border-color:var(--green);color:#7ed492}.b-r{border-color:var(--red);color:#ff5a63}
+nav{position:sticky;top:0;z-index:100;background:rgba(14,14,14,.98);backdrop-filter:blur(10px);border-bottom:2px solid var(--red);display:flex;overflow-x:auto;scrollbar-width:none;}
+nav::-webkit-scrollbar{display:none;}
+.nav-tab{padding:14px 15px;font-size:10.5px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:var(--gray);cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap;flex-shrink:0;transition:color .15s;}
+.nav-tab:hover{color:#fff;}
+main{background:#0a0a0a;min-height:72vh;}
+.sec-title{font-family:'Bebas Neue';font-size:32px;margin-bottom:22px;display:flex;align-items:center;gap:12px;}
+.sec-title::before{content:'';width:5px;height:32px;background:var(--red);border-radius:2px;}
+.sec-title span{color:var(--red);}
+.info-box{border-radius:10px;padding:15px 16px;margin-bottom:18px;font-size:12.5px;line-height:1.65;}
+.ib-red{background:rgba(229,9,20,.08);border-left:3px solid var(--red);}
+.ib-green{background:rgba(76,175,80,.08);border-left:3px solid var(--green);}
+.ib-blue{background:rgba(61,214,236,.07);border-left:3px solid var(--cyan);}
+.ib-orange{background:rgba(245,166,35,.07);border-left:3px solid var(--orange);}
+.chip-tabs{display:flex;gap:7px;margin-bottom:20px;flex-wrap:wrap;}
+.chip{padding:10px 16px;background:var(--surface);border:1px solid var(--border);border-radius:6px;cursor:pointer;font-weight:700;font-size:12px;text-transform:uppercase;transition:.15s;user-select:none;}
+.chip:hover{border-color:var(--red);color:#fff;}
+.day-pane{display:none;}
+.day-pane-title{font-family:'Bebas Neue';font-size:19px;margin-bottom:16px;letter-spacing:.5px;}
+.meal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;}
+.meal-card{background:linear-gradient(160deg,var(--card2),var(--card));border-radius:12px;padding:16px;border:1px solid var(--border);box-shadow:0 4px 14px rgba(0,0,0,.3);}
+.meal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--border);gap:8px;}
+.meal-name{font-family:'Bebas Neue';font-size:16px;color:#fff;letter-spacing:.5px;}
+.meal-cal{font-size:10px;color:var(--gray);white-space:nowrap;}
+.meal-foods{font-size:13px;}
+.food-row{display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px dotted rgba(255,255,255,.06);}
+.food-row:last-child{border-bottom:none;}
+.food-item{color:var(--light-gray);}
+.food-qty{font-weight:700;font-size:13px;}
+.m-prot{color:var(--cyan)}.m-carb{color:var(--yellow)}.m-fat{color:var(--pink)}.m-veg{color:#6fdd8b}
+.macro-legend{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:18px;font-size:11px;padding:12px 15px;background:var(--card);border-radius:10px;border:1px solid var(--border);}
+.macro-legend span{display:flex;align-items:center;gap:6px;font-weight:600;}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block;}
+.shop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-bottom:16px;}
+.shop-box{background:linear-gradient(160deg,var(--card2),var(--card));border-radius:12px;padding:16px;border:1px solid var(--border);}
+.shop-box.prot{border-top:3px solid var(--cyan)}.shop-box.carb{border-top:3px solid var(--yellow)}.shop-box.fat{border-top:3px solid var(--pink)}.shop-box.veg{border-top:3px solid #6fdd8b}
+.shop-title{font-family:'Bebas Neue';font-size:16px;text-transform:uppercase;margin-bottom:12px;letter-spacing:.5px;}
+.prot .shop-title{color:var(--cyan)}.carb .shop-title{color:var(--yellow)}.fat .shop-title{color:var(--pink)}.veg .shop-title{color:#6fdd8b}
+.shop-row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dotted rgba(255,255,255,.06);font-size:12.5px;}
+.shop-row:last-child{border-bottom:none;}
+.shop-row .n{color:var(--light-gray)}.shop-row .q{font-weight:700;color:#fff}
+.ex-item{background:linear-gradient(160deg,var(--card2),var(--card));border-left:4px solid var(--orange);border-radius:10px;padding:15px;margin-bottom:11px;border-top:1px solid var(--border);border-right:1px solid var(--border);border-bottom:1px solid var(--border);}
+.ex-head{display:flex;justify-content:space-between;align-items:center;gap:10px;}
+.ex-name{font-size:14.5px;font-weight:700;flex:1;color:#fff;}
+.ex-sets{font-size:10px;background:rgba(245,166,35,.15);padding:5px 9px;border-radius:4px;color:var(--orange);font-weight:700;white-space:nowrap;}
+.ex-detail{font-size:11.5px;color:var(--light-gray);margin-top:9px;background:rgba(229,9,20,.06);padding:7px 10px;border-radius:6px;}
+.ex-detail b{color:#fff;}
+.video-btn{display:inline-flex;align-items:center;gap:5px;background:var(--red);color:#fff;padding:8px 13px;border-radius:5px;font-weight:700;font-size:11px;margin-top:10px;transition:.15s;}
+.video-btn:hover{background:#ff232f;}
+.trk-intro{background:rgba(33,150,243,.06);border:1px solid rgba(61,214,236,.2);border-radius:10px;padding:14px;margin-bottom:16px;font-size:12px;line-height:1.6;}
+.bw-box{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:20px;}
+.bw-box h4{font-family:'Bebas Neue';color:var(--yellow);font-size:15px;margin-bottom:12px;letter-spacing:.5px;}
+.bw-table{width:100%;border-collapse:collapse;}
+.bw-table th{background:rgba(229,9,20,.15);color:var(--red);padding:8px 4px;font-size:11px;border:1px solid var(--border);}
+.bw-table td{padding:6px 4px;border:1px solid var(--border);text-align:center;}
+.bw-table input{background:var(--surface);border:1px solid var(--border);color:#fff;padding:6px 2px;border-radius:3px;width:100%;max-width:58px;text-align:center;font-size:11px;}
+.bw-table input:focus{outline:none;border-color:var(--yellow);}
+.ex-track{background:var(--card);border-radius:12px;padding:14px;margin-bottom:16px;border:1px solid var(--border);}
+.ex-track-head{display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap;}
+.ex-track-name{font-size:14px;font-weight:700;color:#fff;}
+.ex-track-badge{font-size:10px;background:rgba(245,166,35,.15);color:var(--orange);padding:5px 9px;border-radius:4px;font-weight:700;}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.tracker{border-collapse:collapse;font-size:10px;min-width:640px;}
+.tracker th{background:rgba(229,9,20,.12);color:var(--red);padding:6px 3px;text-align:center;font-weight:700;font-size:10px;border:1px solid var(--border);}
+.tracker .sub th{background:rgba(0,0,0,.3);color:var(--gray);font-size:8px;padding:3px;}
+.tracker .kgh{color:var(--cyan)}.tracker .reph{color:var(--yellow)}
+.tracker td{padding:3px;border:1px solid var(--border);text-align:center;}
+.tracker .scol{text-align:left;min-width:74px;font-weight:600;color:#fff;font-size:10px;white-space:nowrap;padding:5px 8px;position:sticky;left:0;background:var(--card);z-index:2;}
+.tracker .obj{display:block;font-size:8px;color:var(--orange);font-weight:600;}
+.tracker .wk{color:var(--red)}
+.tracker input{background:var(--surface);border:1px solid var(--border);color:#fff;padding:4px 1px;border-radius:2px;width:38px;text-align:center;font-size:10px;}
+.tracker input:focus{outline:none;border-color:var(--red);}
+.btn-group{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap;}
+.semsel{display:inline-flex;align-items:center;gap:6px;background:#141414;border:1px solid #25D366;border-radius:6px;padding:4px 8px;font-size:12px;font-weight:700;color:#bbb}
+.semsel select{background:#0a0a0a;color:#fff;border:1px solid #333;border-radius:4px;padding:6px 4px;font-size:13px;font-weight:700}
+.btn{padding:12px 18px;border:none;border-radius:6px;font-weight:700;cursor:pointer;font-size:12px;}
+.btn-save{background:var(--green);color:#fff}.btn-reset{background:#3a3a3a;color:#fff}.btn-wa{background:#25D366;color:#0a0a0a}
+.ti{-moz-appearance:textfield}.ti::-webkit-outer-spin-button,.ti::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.noscript-warn{background:rgba(245,166,35,.1);border:1px solid var(--orange);color:var(--orange);padding:12px;border-radius:8px;font-size:12px;margin-bottom:16px;}
+.profile-hero{display:flex;gap:18px;align-items:flex-start;background:linear-gradient(160deg,var(--card2),var(--card));border-radius:14px;padding:18px;margin-bottom:16px;flex-wrap:wrap;border:1px solid var(--border);}
+.profile-info{flex:1;min-width:260px;}
+.profile-info h3{font-size:26px;margin-bottom:12px;}
+.profile-info p{font-size:12.5px;line-height:1.7;color:var(--light-gray);margin-bottom:5px;}
+.profile-info b{color:#fff;}
+.coach-card{display:flex;gap:16px;align-items:center;background:linear-gradient(135deg,rgba(229,9,20,.14),rgba(28,28,28,.9));border:1px solid var(--red);border-radius:14px;padding:16px;margin-bottom:16px;flex-wrap:wrap;}
+.coach-info{flex:1;min-width:220px;}
+.coach-info h4{font-family:'Bebas Neue';font-size:24px;color:#fff;margin-bottom:6px;}
+.coach-info p{font-size:12px;color:var(--light-gray);line-height:1.6;}
+footer{text-align:center;padding:28px 20px;border-top:1px solid var(--border);background:var(--surface);color:var(--gray);font-size:11px;}
+.logo{font-family:'Bebas Neue';font-size:14px;color:var(--red);letter-spacing:3px;margin-bottom:8px;}
+#vidModal{position:fixed;inset:0;background:rgba(0,0,0,.96);display:none;z-index:1000;padding:20px;align-items:center;justify-content:center;}
+#vidModal.open{display:flex;}
+.vm-box{background:var(--card);border-radius:12px;max-width:820px;width:100%;max-height:90vh;overflow:auto;}
+.vm-head{display:flex;justify-content:space-between;align-items:center;padding:14px;border-bottom:1px solid var(--border);}
+.vm-title{font-family:'Bebas Neue';font-size:16px;}
+.vm-close{background:none;border:none;color:var(--gray);cursor:pointer;font-size:22px;}
+.vm-frame{padding:14px;}
+.vm-frame iframe{width:100%;min-height:420px;border:none;border-radius:8px;}
+.savewarn{display:none;background:rgba(61,214,236,.07);border:1px solid rgba(61,214,236,.3);border-radius:10px;padding:13px 15px;margin-bottom:16px;font-size:12.5px;line-height:1.6}
+.savewarn.hot{background:rgba(229,9,20,.1);border-color:var(--red)}
+.savewarn.ok{background:rgba(76,175,80,.08);border-color:var(--green)}
+.saved-note{display:none;font-size:11px;color:var(--green);margin-top:12px}
+.wk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-top:8px;}
+.wk-d{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:10px 12px;font-size:12px;}
+.wk-d b{display:block;font-size:10px;color:var(--red);letter-spacing:1px;margin-bottom:3px;}
+.gst{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:6px}
+.gst td{padding:7px 4px;border-bottom:1px dotted rgba(255,255,255,.08);color:var(--light-gray)}
+.gst td:first-child{color:#fff;font-weight:600}
+.gst td:last-child{text-align:right;font-weight:700;color:var(--cyan)}
+.media-badge{display:inline-block;background:rgba(255,183,77,.15);border:1px solid #ffb74d;color:#ffb74d;border-radius:4px;padding:3px 8px;font-size:10px;font-weight:700;margin-left:8px}
+.main-sec.s8 input.ik{color:#6fd0ff;border:1px solid rgba(61,214,236,.55);background:rgba(61,214,236,.08);font-weight:700}
+.main-sec.s8 input.ir{color:#ffd84d;border:1px solid rgba(255,216,77,.55);background:rgba(255,216,77,.08);font-weight:700}
+.main-sec.s8 input.ik::placeholder{color:rgba(111,208,255,.45)}
+.main-sec.s8 input.ir::placeholder{color:rgba(255,216,77,.45)}
+@media(max-width:640px){.hero-name{font-size:54px}.hero-sub{font-size:22px}.meal-grid,.shop-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<input type="radio" class="tgl" name="sec" id="r0" checked>
+<input type="radio" class="tgl" name="sec" id="r1">
+<input type="radio" class="tgl" name="sec" id="r2">
+<input type="radio" class="tgl" name="sec" id="r3">
+<input type="radio" class="tgl" name="sec" id="r4">
+<input type="radio" class="tgl" name="sec" id="r5">
+<input type="radio" class="tgl" name="sec" id="r6">
+<input type="radio" class="tgl" name="sec" id="r7">
+<input type="radio" class="tgl" name="sec" id="r8">
+
+<div class="hero">
+  <div class="hero-tag">ELVYFIT · ASESORÍA PERSONALIZADA</div>
+  <div class="hero-name">ÀLEX INFANTE</div>
+  <div class="hero-sub">DÉFICIT 2.550 KCAL · PUSH/PULL/PIERNA</div>
+  <div class="hero-quote">"Consistencia y disciplina. Déficit real, proteína alta, 5 días de entreno."</div>
+  <div class="badges">
+    <div class="badge b-o">🔥 <span data-v="kcal">—</span> kcal/día</div>
+    <div class="badge b-c">💪 P<span data-v="preal">—</span> · C<span data-v="c">—</span> · G<span data-v="g">—</span></div>
+    <div class="badge b-g">🎯 Perder grasa + ganar músculo</div>
+    <div class="badge b-r">🏋️ Push / Pull / Pierna · 5 días</div>
+    <div class="badge b-c">🚶 <span data-v="pasos">—</span> pasos/día</div>
+    <div class="badge b-c">💧 <span data-v="agua">—</span> agua</div>
+  </div>
+</div>
+
+<nav>
+  <label class="nav-tab t0" for="r0">🏠 Inicio</label>
+  <label class="nav-tab t1" for="r1">🍽️ Dieta</label>
+  <label class="nav-tab t2" for="r2">🛒 Compra</label>
+  <label class="nav-tab t3" for="r3">🏋️ Entreno</label>
+  <label class="nav-tab t4" for="r4">📊 Progreso</label>
+  <label class="nav-tab t5" for="r5">📈 Cardio</label>
+  <label class="nav-tab t6" for="r6">💊 Suplementos</label>
+  <label class="nav-tab t7" for="r7">📋 Historial</label>
+  <label class="nav-tab t8" for="r8">👤 Ficha</label>
+</nav>
+
+<main>
+
+<!-- ===== INICIO ===== -->
+<div class="main-sec s0">
+  <div class="sec-title">🏠 <span>INICIO</span></div>
+  <div class="info-box ib-red"><b>🔥 Tu plan personalizado.</b> Déficit de <b>700 kcal</b> sobre tu gasto real. Proteína alta para perder grasa y ganar músculo a la vez. 5 días de gym con Push/Pull/Pierna.</div>
+  <div class="info-box ib-blue"><b>⚡ Gasto calórico calculado.</b> Peso <span data-v="peso">—</span> kg · TMB Mifflin ~2.247 kcal · Trabajo físico 8h (+480) · Passos ~17.000 (+600) · Gym 5×60' (+280) · Fútbol sala 2×2h (+480) · Funcional 1h (+200) · TEF (~250) → <b>TDEE ≈ 3.250 kcal</b> → objetivo <b>2.550 kcal</b>.</div>
+  <div id="numWrap"></div>
+  <div class="info-box ib-green">
+    <b>📅 Tu semana:</b>
+    <div class="wk-grid" style="margin-top:10px">
+      <div class="wk-d"><b>LUNES</b>Push + Abs · Funcional 21:15h · 17.000 pasos</div>
+      <div class="wk-d"><b>MARTES</b>Pull · Fútbol sala 20-22h · 17.000 pasos</div>
+      <div class="wk-d"><b>MIÉRCOLES</b>Pierna + Abs · Gym · 17.000 pasos</div>
+      <div class="wk-d"><b>JUEVES</b>Push + Abs · Fútbol sala 20-22h · 17.000 pasos</div>
+      <div class="wk-d"><b>VIERNES</b>Pull ½ + Abs · 2 series cada ejercicio · 17.000 pasos</div>
+      <div class="wk-d"><b>SÁBADO</b>Descanso gym · 17.000 pasos</div>
+      <div class="wk-d"><b>DOMINGO</b>Descanso gym · 17.000 pasos · báscula</div>
+    </div>
+  </div>
+  <div class="info-box ib-orange">
+    <b>📊 Cálculo de gasto:</b>
+    <table class="gst">
+      <tr><td>TMB (Mifflin-St Jeor) · 122 kg, 182 cm, 23 años</td><td>2.247 kcal</td></tr>
+      <tr><td>Trabajo físico 8h/día</td><td>+480 kcal</td></tr>
+      <tr><td>17.000 pasos/día</td><td>+600 kcal</td></tr>
+      <tr><td>Gym 5 días × 60 min</td><td>+280 kcal</td></tr>
+      <tr><td>Fútbol sala 2×2h (mar + jue)</td><td>+480 kcal</td></tr>
+      <tr><td>Entreno funcional lunes 1h</td><td>+200 kcal</td></tr>
+      <tr><td>Efecto térmico de los alimentos (TEF ~10%)</td><td>~+250 kcal</td></tr>
+      <tr><td style="color:var(--cyan);font-weight:800">TDEE estimado</td><td style="color:var(--cyan)">≈ 3.250 kcal</td></tr>
+      <tr><td style="color:var(--red);font-weight:800">Déficit −700 kcal → Objetivo</td><td style="color:var(--red)">2.550 kcal</td></tr>
+    </table>
+  </div>
+  <div class="info-box ib-blue"><b>💡 ¿Cómo va a bajar el peso?</b> Con −700 kcal/día, perderás entre <b>0,6 y 0,9 kg por semana</b> (5.000 kcal = ≈ 0,7 kg grasa). Ritmo agresivo pero sostenible con tu actividad alta. Si en 2 semanas la báscula no baja o tienes mucha fatiga, lo ajustamos.</div>
+</div>
+
+<!-- ===== DIETA ===== -->
+<div class="main-sec s1">
+  <div class="sec-title">🍽️ <span>DIETA</span></div>
+  <div class="macro-legend">
+    <span><span class="dot" style="background:var(--cyan)"></span>PROTEÍNA</span>
+    <span><span class="dot" style="background:var(--yellow)"></span>CARBOHIDRATOS</span>
+    <span><span class="dot" style="background:var(--pink)"></span>GRASA</span>
+    <span><span class="dot" style="background:#6fdd8b"></span>VERDURA</span>
+  </div>
+  <div class="info-box ib-green"><b>✅ Todos los días iguales: <span data-v="kcal">—</span> kcal.</b> 4 comidas. Tuppers para el trabajo (C2 y C3). Microondas disponible en el trabajo.</div>
+  <div id="dietWrap"></div>
+</div>
+
+<!-- ===== COMPRA ===== -->
+<div class="main-sec s2">
+  <div class="sec-title">🛒 <span>COMPRA</span></div>
+  <div class="info-box ib-blue">Lista para <b>7 días</b>. Mercadona + Bonpreu. Arroz integral, arroz blanco o pasta como carbohidrato principal.</div>
+  <div id="compraWrap"></div>
+</div>
+
+<!-- ===== ENTRENO ===== -->
+<div class="main-sec s3">
+  <div class="sec-title">🏋️ <span>ENTRENO</span></div>
+  <div class="info-box ib-red"><b>🏋️ Push/Pull/Pierna · 5 días.</b> Lunes Push + Abs · Martes Pull · Miércoles Pierna + Abs · Jueves Push + Abs · Viernes Pull media sesión (2 series por ejercicio) + Abs.<br><br><b>3 series por ejercicio</b> (excepto viernes: 2 series). <b>RIR 1 en la primera serie</b>, fallo en la segunda. <b>Tempo 2-1-1-1</b>. <b>3 min de descanso</b> en básicos, 2:30 en aislamientos. 1-2 series de aproximación antes del primer ejercicio (no se apuntan).</div>
+  <div id="entrenoWrap"></div>
+</div>
+
+<!-- ===== PROGRESO ===== -->
+<div class="main-sec s4">
+  <div class="sec-title">📊 <span>PROGRESO</span></div>
+  <div class="trk-intro">Apunta <b>kg y reps</b> en cada casilla. Se guarda automáticamente al escribir. Usa el selector para ver semanas anteriores y enviar el resumen a Marc.</div>
+  <div id="saveWarn" class="savewarn"></div>
+  <div id="trackerWrap"></div>
+  <div class="btn-group">
+    <div class="semsel">📤 Enviar semana: <select id="semEnvio"><option>1</option></select></div>
+    <button class="btn btn-wa" onclick="enviarWA()">📱 Enviar a Marc</button>
+    <button class="btn btn-save" onclick="saveTrk('boton')">💾 Guardar</button>
+    <button class="btn btn-reset" onclick="resetTrk()">🗑️ Borrar todo</button>
+    <button class="btn" style="background:#1a3a4a;color:var(--cyan)" onclick="descargarCopia()">📥 Descargar copia</button>
+    <label class="btn" style="background:#1a2a3a;color:#aaa;cursor:pointer">📂 Restaurar<input type="file" accept=".json" style="display:none" onchange="restaurarCopia(this)"></label>
+  </div>
+  <div id="savedNote" class="saved-note"></div>
+</div>
+
+<!-- ===== CARDIO ===== -->
+<div class="main-sec s5">
+  <div class="sec-title">📈 <span>CARDIO Y PASOS</span></div>
+  <div class="info-box ib-red"><b>🎯 Objetivo: 17.000 pasos/día</b> todos los días. Con tu trabajo físico y los partidos de fútbol sala, sueles llegar. Los días de descanso del gym, intenta caminar más.</div>
+  <div class="info-box ib-blue"><b>💡 El cardio lo hace tu vida.</b> Trabajo físico 8h + fútbol sala 2×2h por semana + funcional lunes = ya tienes más cardio que la mayoría. Los 17.000 pasos son para maximizar el gasto sin fatiga extra.</div>
+  <div class="meal-card" style="margin-bottom:14px">
+    <div class="meal-head"><div class="meal-name">🏃 Opciones de cardio extra (si quieres)</div></div>
+    <div class="meal-foods">
+      <div class="food-row"><span class="food-item">Cinta al 10% · 5 km/h</span><span class="food-qty m-prot">40 min</span></div>
+      <div class="food-row"><span class="food-item">Bici estática ritmo normal</span><span class="food-qty m-prot">60 min</span></div>
+      <div class="food-row"><span class="food-item">Caminar a paso rápido</span><span class="food-qty m-prot">45-60 min</span></div>
+      <div class="food-row"><span class="food-item">Running suave</span><span class="food-qty m-prot">30-40 min</span></div>
+    </div>
+  </div>
+  <div class="info-box ib-green"><b>📅 Fútbol sala</b> martes y jueves 20-22h. Dos horas de fútbol = ~700-800 kcal extra. Esos días ya tienes el déficit más que cubierto. Asegúrate de llegar bien hidratado y con la merienda (C3) hecha.</div>
+</div>
+
+<!-- ===== SUPLEMENTOS ===== -->
+<div class="main-sec s6">
+  <div class="sec-title">💊 <span>SUPLEMENTOS</span></div>
+  <div class="info-box ib-green"><b>Los básicos:</b> proteína isolate, creatina, omega 3 y melatonina (que ya tomas).</div>
+  <div class="meal-grid">
+    <div class="meal-card">
+      <div class="meal-head"><div class="meal-name">🥛 Isolate 40g/día</div></div>
+      <div class="meal-foods" style="font-size:12.5px;line-height:1.7;color:var(--light-gray)">Mézclalo con 250-300 ml de agua en el shaker. Tómalo en la merienda (C3) pre-entreno. Con agua fría queda mejor. Código Zumub: <b>ELVYFIT</b>.</div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-head"><div class="meal-name">⚡ Creatina 5g/día</div></div>
+      <div class="meal-foods" style="font-size:12.5px;line-height:1.7;color:var(--light-gray)">5 g con la merienda (C3). Da igual el momento del día, lo importante es tomarla todos los días. Los primeros 7 días puedes hacer carga (20g/día en 4 tomas) para saturar antes.</div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-head"><div class="meal-name">🐟 Omega 3 · 2 cáp./cena</div></div>
+      <div class="meal-foods" style="font-size:12.5px;line-height:1.7;color:var(--light-gray)">Tómalo con la cena (C4). Antiinflamatorio, mejora la recuperación y el sueño. Código Zumub: <b>ELVYFIT</b>.</div>
+    </div>
+    <div class="meal-card">
+      <div class="meal-head"><div class="meal-name">😴 Melatonina</div></div>
+      <div class="meal-foods" style="font-size:12.5px;line-height:1.7;color:var(--light-gray)">Que ya tomas. 0,5-1 mg antes de dormir. Con los días de fútbol hasta las 22h te ayudará a desconectar antes.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== HISTORIAL ===== -->
+<div class="main-sec s7">
+  <div class="sec-title">📋 <span>HISTORIAL DE AJUSTES</span></div>
+  <div id="historialWrap"></div>
+</div>
+
+<!-- ===== FICHA ===== -->
+<div class="main-sec s8" id="fichaTab" style="display:none">
+  <div class="sec-title">👤 <span>FICHA</span></div>
+  <div id="fichaWrap"></div>
+</div>
+
+</main>
+
+<footer>
+  <div class="logo">ELVYFIT</div>
+  <div>Àlex Infante · Asesoría personalizada · <a href="https://elvyfit.com" style="color:var(--red)">elvyfit.com</a></div>
+</footer>
+
+<div id="vidModal">
+  <div class="vm-box">
+    <div class="vm-head"><span class="vm-title" id="vmTitle">Vídeo</span><button class="vm-close" onclick="closeVid()">✕</button></div>
+    <div class="vm-frame"><iframe id="vmFrame" allow="autoplay; fullscreen" allowfullscreen src="about:blank"></iframe></div>
+  </div>
+</div>
+
+<script src="elvyfit-motor.js"></script>
+<script src="datos-alex-infante.js"></script>
+<script>
+/* ============================================================
+   Pinta dieta, compra, entreno y progreso desde datos-alex-infante.js,
+   calculando con elvyfit-motor.js. Nada va escrito a mano.
+   ============================================================ */
+/* Clave fija de cada casilla del seguimiento: día + ejercicio (por su nombre) + serie + semana.
+   No depende del orden de los ejercicios: aunque se añadan, quiten o reordenen, cada peso sigue en su ejercicio. */
+function claveSerie(day, ei, si, w, campo){
+  var e=day.ejercicios[ei], n=0; for(var j=0;j<ei;j++) if(day.ejercicios[j].nombre===e.nombre) n++;
+  return day.id+'|'+e.nombre+(n?'#'+(n+1):'')+'|s'+(si+1)+'|w'+w+'|'+campo;
+}
+var GUTI_OK = (typeof ELVYFIT !== "undefined" && typeof CLIENTE !== "undefined");
+(function(){
+  if (!GUTI_OK) {
+    var av = '<div class="noscript-warn">⚠️ No se han podido cargar los datos del plan. Abre el enlace completo en <b>Chrome o Safari</b> y recarga la página.</div>';
+    ["dietWrap","compraWrap","entrenoWrap","trackerWrap","numWrap"].forEach(function(id){ var e=document.getElementById(id); if(e) e.innerHTML=av; });
+    return;
+  }
+  var E = ELVYFIT, C = CLIENTE;
+  var esc = function(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;"); };
+  function txt(k){ return (C.textos && C.textos[k]) || (E.ALIMENTOS[k] ? E.ALIMENTOS[k].n : k); }
+  function coma(n, d){ var s=Number(n).toFixed(d===undefined?1:d).replace(/[.,]0$/,""); return s.replace(".", ","); }
+
+  /* ---- MACROS GLOBALES ---- */
+  function pintaNumeros(){
+    var cal = E.calcularTotales ? E.calcularTotales(C) : null;
+    var prot = Math.round(C.peso * C.ratios.p);
+    var gras = Math.round(C.peso * C.ratios.g);
+    var calT = C.kcal;
+    var carb = Math.round((calT - prot*4 - gras*9) / 4);
+    var agua = Math.round(C.peso * 0.033 * 10) / 10;
+    document.querySelectorAll('[data-v]').forEach(function(el){
+      var v = el.getAttribute('data-v');
+      if(v==='kcal') el.textContent = calT;
+      else if(v==='preal') el.textContent = prot;
+      else if(v==='c') el.textContent = carb;
+      else if(v==='g') el.textContent = gras;
+      else if(v==='peso') el.textContent = coma(C.peso,1);
+      else if(v==='pasos') el.textContent = (C.pasos||17000).toLocaleString('es');
+      else if(v==='agua') el.textContent = coma(agua,1)+' L';
+      else if(v==='deficit') el.textContent = '700';
+      else if(v==='p') el.textContent = prot;
+    });
+  }
+
+  /* ---- DIETA ---- */
+  function pintaDieta(){
+    var W = document.getElementById('dietWrap'); if(!W) return;
+    var AL = E.ALIMENTOS, h='';
+    // CSS para los chips de dias
+    var chipCss = '';
+    C.dias.forEach(function(dia,di){
+      chipCss += '#dd'+di+':checked~.chip-tabs label[for="dd'+di+'"]{background:var(--red);color:#fff;border-color:var(--red)}';
+      chipCss += '#dd'+di+':checked~.dpd'+di+'{display:block}';
+    });
+    h += '<style>'+chipCss+'</style>';
+    // Radios ocultos
+    C.dias.forEach(function(dia,di){
+      h += '<input type="radio" class="tgl" name="dd" id="dd'+di+'"'+(di===0?' checked':'')+' style="display:none">';
+    });
+    // Chips
+    h += '<div class="chip-tabs">';
+    C.dias.forEach(function(dia,di){
+      h += '<label class="chip" for="dd'+di+'">'+esc(dia.dia)+'</label>';
+    });
+    h += '</div>';
+    // Panes
+    C.dias.forEach(function(dia,di){
+      var kcalDia = dia.kcal || C.kcal;
+      h += '<div class="day-pane dpd'+di+'">';
+      h += '<div class="day-pane-title">'+esc(dia.dia)+' · '+kcalDia+' kcal</div>';
+      h += '<div class="meal-grid">';
+      (dia.comidas||[]).forEach(function(com){
+        var totP=0,totC=0,totG=0,totKcal=0;
+        (com.items||[]).forEach(function(it){
+          var alKey=it[0], gramos=it[1], al=AL[alKey];
+          if(!al) return;
+          var mult = gramos/100;
+          totP+=al.p*mult; totC+=al.c*mult; totG+=al.g*mult;
+        });
+        totKcal = totP*4 + totC*4 + totG*9;
+        h += '<div class="meal-card"><div class="meal-head">';
+        h += '<span class="meal-name">'+esc(com.titulo)+'</span>';
+        h += '<span class="meal-cal">'+Math.round(totKcal)+' kcal · P'+Math.round(totP)+' C'+Math.round(totC)+' G'+Math.round(totG)+'</span>';
+        h += '</div><div class="meal-foods">';
+        (com.items||[]).forEach(function(it){
+          var al=AL[it[0]]; if(!al) return;
+          var cat=al.cat||'';
+          var cls = cat==='prote'?'m-prot':cat==='carbo'?'m-carb':cat==='grasa'?'m-fat':cat==='verdura'?'m-veg':'';
+          h += '<div class="food-row"><span class="food-item '+cls+'">'+esc(al.n)+'</span><span class="food-qty">'+it[1]+' g</span></div>';
+        });
+        h += '</div></div>';
+      });
+      h += '</div></div>';
+    });
+    W.innerHTML = h;
+  }
+
+  /* ---- COMPRA ---- */
+  function pintaCompra(){
+    var W = document.getElementById('compraWrap'); if(!W) return;
+    var AL = E.ALIMENTOS;
+    var totales = {prote:{}, carbo:{}, grasa:{}, verdura:{}, otro:{}};
+    C.dias.forEach(function(dia){
+      (dia.comidas||[]).forEach(function(com){
+        (com.items||[]).forEach(function(it){
+          var al=AL[it[0]]; if(!al) return;
+          var cat=al.cat||'otro';
+          if(!totales[cat]) totales[cat]={};
+          totales[cat][it[0]] = (totales[cat][it[0]]||0) + it[1];
+        });
+      });
+    });
+    var catInfo = {
+      prote:  {cls:'prot', title:'💪 PROTEÍNAS', color:'var(--cyan)'},
+      carbo:  {cls:'carb', title:'🍚 CARBOHIDRATOS', color:'var(--yellow)'},
+      grasa:  {cls:'fat',  title:'🥑 GRASAS', color:'var(--pink)'},
+      verdura:{cls:'veg',  title:'🥦 VERDURA Y FRUTA', color:'#6fdd8b'},
+      otro:   {cls:'',     title:'🧂 OTROS', color:null}
+    };
+    var h = '<div class="shop-grid">';
+    ['prote','carbo','verdura','grasa','otro'].forEach(function(cat){
+      var items=totales[cat]; if(!items||!Object.keys(items).length) return;
+      var ci=catInfo[cat];
+      h += '<div class="shop-box '+ci.cls+'"><div class="shop-title">'+ci.title+'</div>';
+      Object.keys(items).forEach(function(k){
+        var al=AL[k]; if(!al) return;
+        var gTotal=items[k], u='g';
+        h += '<div class="shop-row"><span class="n">'+esc(al.n)+'</span><span class="q">'+Math.round(gTotal/10)*10+' '+u+'</span></div>';
+      });
+      h += '</div>';
+    });
+    h += '</div>';
+    // Extras
+    if(C.extraCompra && C.extraCompra.length){
+      h += '<div class="shop-box" style="margin-top:0"><div class="shop-title" style="color:var(--orange)">🧴 EXTRAS</div>';
+      C.extraCompra.forEach(function(e){
+        h += '<div class="shop-row"><span class="n">'+esc(e[0])+'</span><span class="q">'+esc(e[1])+'</span></div>';
+      });
+      h += '</div>';
+    }
+    W.innerHTML = h;
+  }
+
+  /* ---- ENTRENO ---- */
+  function pintaEntreno(){
+    var W = document.getElementById('entrenoWrap'); if(!W) return;
+    var chipCss = '';
+    C.rutina.forEach(function(day,di){
+      chipCss += '#tr'+di+':checked~.chip-tabs label[for="tr'+di+'"]{background:var(--red);color:#fff;border-color:var(--red)}';
+      chipCss += '#tr'+di+':checked~.tp'+di+'{display:block}';
+    });
+    var h = '<style>'+chipCss+'</style>';
+    C.rutina.forEach(function(day,di){
+      h += '<input type="radio" class="tgl" name="tr" id="tr'+di+'"'+(di===0?' checked':'')+' style="display:none">';
+    });
+    h += '<div class="chip-tabs">';
+    C.rutina.forEach(function(day,di){
+      h += '<label class="chip" for="tr'+di+'" style="border-color:'+esc(day.color)+'">'+esc(day.chip)+'</label>';
+    });
+    h += '</div>';
+    C.rutina.forEach(function(day,di){
+      var mediaBadge = day.esMedia ? '<span class="media-badge">½ SESIÓN</span>' : '';
+      h += '<div class="day-pane tp'+di+'">';
+      h += '<div class="day-pane-title" style="color:'+esc(day.color)+'">'+esc(day.titulo)+mediaBadge+'</div>';
+      if(C.entreno && C.entreno.detalle){
+        h += '<div class="ex-detail" style="margin-bottom:14px">'+C.entreno.detalle+'</div>';
+      }
+      (day.ejercicios||[]).forEach(function(ej){
+        var nSeries = ej.series || (ej.reps ? ej.reps.length : 3);
+        var repsStr = Array.isArray(ej.reps) ? ej.reps.join(' / ') : (ej.reps||'—');
+        h += '<div class="ex-item" style="border-left-color:'+esc(day.color)+'">';
+        h += '<div class="ex-head"><span class="ex-name">'+esc(ej.nombre)+'</span>';
+        h += '<span class="ex-sets">'+nSeries+' × '+repsStr+' reps</span></div>';
+        if(ej.video){
+          h += '<a href="#" class="video-btn" onclick="openVid(event,\''+esc(ej.nombre)+'\',\''+esc(ej.video)+'\')">▶ Vídeo</a>';
+        }
+        h += '</div>';
+      });
+      h += '</div>';
+    });
+    W.innerHTML = h;
+  }
+
+  /* ---- TRACKER ---- */
+  function pintaTracker(){
+    var W = document.getElementById('trackerWrap'); if(!W) return;
+    var SEM = 12;
+    // Peso corporal
+    var hBW = '<div class="bw-box"><h4>⚖️ PESO CORPORAL (kg)</h4><div class="tscroll"><table class="bw-table"><thead><tr><th>MED</th>';
+    for(var w=1;w<=SEM;w++) hBW += '<th>S'+w+'</th>';
+    hBW += '</tr></thead><tbody><tr><td style="font-size:10px;color:var(--gray)">Lunes</td>';
+    for(var w=1;w<=SEM;w++) hBW += '<td><input type="text" inputmode="decimal" class="ti" id="pc_'+w+'" placeholder="kg"></td>';
+    hBW += '</tr></tbody></table></div></div>';
+    // Chips de dias del tracker
+    var chipCss='';
+    C.rutina.forEach(function(day,di){
+      chipCss += '#pg'+di+':checked~.chip-tabs label[for="pg'+di+'"]{background:var(--red);color:#fff;border-color:var(--red)}';
+      chipCss += '#pg'+di+':checked~.pp'+di+'{display:block}';
+    });
+    var h = '<style>'+chipCss+'</style>'+hBW;
+    C.rutina.forEach(function(day,di){
+      h += '<input type="radio" class="tgl" name="pg" id="pg'+di+'"'+(di===0?' checked':'')+' style="display:none">';
+    });
+    h += '<div class="chip-tabs">';
+    C.rutina.forEach(function(day,di){
+      h += '<label class="chip" for="pg'+di+'" style="border-color:'+esc(day.color)+'">'+esc(day.chip)+'</label>';
+    });
+    h += '</div>';
+    C.rutina.forEach(function(day,di){
+      h += '<div class="day-pane pp'+di+'">';
+      h += '<div class="day-pane-title" style="color:'+esc(day.color)+'">'+esc(day.titulo)+'</div>';
+      (day.ejercicios||[]).forEach(function(ej,ei){
+        var nSeries = ej.series || (ej.reps ? ej.reps.length : 3);
+        var repsStr = Array.isArray(ej.reps) ? ej.reps.join('/') : (ej.reps||'—');
+        h += '<div class="ex-track"><div class="ex-track-head">';
+        h += '<span class="ex-track-name">'+esc(ej.nombre)+'</span>';
+        h += '<span class="ex-track-badge">'+nSeries+' × '+repsStr+' reps</span>';
+        h += '</div><div class="tscroll"><table class="tracker"><thead><tr>';
+        h += '<th class="scol" rowspan="2">Serie</th>';
+        for(var w=1;w<=SEM;w++) h += '<th colspan="2" class="wk">SEM '+w+'</th>';
+        h += '</tr><tr class="sub">';
+        for(var w=1;w<=SEM;w++) h += '<th class="kgh">KG</th><th class="reph">REP</th>';
+        h += '</tr></thead><tbody>';
+        for(var si=0;si<nSeries;si++){
+          var rep = Array.isArray(ej.reps) ? (ej.reps[si]||'—') : '—';
+          h += '<tr><td class="scol">S'+(si+1)+' <span class="obj">'+rep+' reps</span></td>';
+          for(var w=1;w<=SEM;w++){
+            var b = claveSerie(day,ei,si,w,'');
+            var kId = b.replace(/\|/g,'_')+'kg';
+            var rId = b.replace(/\|/g,'_')+'rep';
+            h += '<td><input type="text" inputmode="decimal" maxlength="5" class="ti ik" id="'+kId+'" data-k="'+esc(claveSerie(day,ei,si,w,'kg'))+'" placeholder="kg"></td>';
+            h += '<td><input type="text" inputmode="numeric" maxlength="3" class="ti ir" id="'+rId+'" data-k="'+esc(claveSerie(day,ei,si,w,'rep'))+'" placeholder="r"></td>';
+          }
+          h += '</tr>';
+        }
+        h += '</tbody></table></div></div>';
+      });
+      h += '</div>';
+    });
+    W.innerHTML = h;
+  }
+
+  /* ---- HISTORIAL ---- */
+  function pintaHistorial(){
+    var W = document.getElementById('historialWrap'); if(!W) return;
+    var h = '';
+    (C.historial||[]).forEach(function(ent){
+      h += '<div class="info-box ib-blue"><b>📌 '+esc(String(ent.fecha).toUpperCase())+'</b><br>'+esc(ent.texto)+'</div>';
+    });
+    if(!h) h = '<div class="info-box ib-blue">Sin ajustes aún.</div>';
+    W.innerHTML = h;
+  }
+
+  pintaNumeros(); pintaDieta(); pintaCompra(); pintaEntreno(); pintaTracker(); pintaHistorial();
+})();
+</script>
+<script>
+/* ============================================================
+   GUARDADO DEL PROGRESO — triple copia en el móvil
+   (localStorage + sessionStorage + IndexedDB) y copia en archivo.
+   ============================================================ */
+var KEY=CLIENTE.clave, KEY_OLD=CLIENTE.claveAntigua||'', KEY_COPIA=KEY+'_copia';
+var DBN='elvyfit_'+CLIENTE.slug, STORE='trk', COPIA=CLIENTE.slug+'_ultima_copia';
+var tocado=false, GUARD={}, SEM={}, PORCLAVE=null;
+
+function allInputs(){ return document.querySelectorAll('.main-sec.s4 input.ti'); }
+function claveDe(i){ return i.getAttribute('data-k')||i.id; }
+function porClave(){ if(!PORCLAVE){ PORCLAVE={}; allInputs().forEach(function(i){ PORCLAVE[claveDe(i)]=i; }); } return PORCLAVE; }
+function recoger(){
+  var d={}, P=porClave(), k;
+  for(k in GUARD) d[k]=GUARD[k];
+  for(k in P){
+    var v=P[k].value.trim(), base=(SEM[k]==null?'':String(SEM[k]));
+    if(v===base) delete d[k];
+    else d[k]=v;
+  }
+  return {v:3,t:Date.now(),d:d};
+}
+function parsear(s){ try{ var o=(typeof s==='string')?JSON.parse(s):s; if(!o) return null; if(!o.d) return {v:1,t:1,d:o}; return o; }catch(e){ return null; } }
+
+function idb(cb){ try{ if(!window.indexedDB) return cb(null); var r=indexedDB.open(DBN,1);
+  r.onupgradeneeded=function(e){ try{ e.target.result.createObjectStore(STORE); }catch(x){} };
+  r.onsuccess=function(e){ cb(e.target.result); }; r.onerror=function(){ cb(null); }; }catch(e){ cb(null); } }
+function idbSet(o){ idb(function(db){ if(!db) return; try{ db.transaction(STORE,'readwrite').objectStore(STORE).put(o,KEY); }catch(e){} }); }
+function idbGet(cb){ idb(function(db){ if(!db) return cb(null); try{ var q=db.transaction(STORE,'readonly').objectStore(STORE).get(KEY);
+  q.onsuccess=function(){ cb(q.result||null); }; q.onerror=function(){ cb(null); }; }catch(e){ cb(null); } }); }
+
+function marcar(){ var n=document.getElementById('savedNote'); if(!n) return; var d=new Date();
+  n.textContent='💾 Guardado en este móvil a las '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2); n.style.display='block'; }
+function alerta(t,cl){ var w=document.getElementById('saveWarn'); if(!w) return; w.innerHTML=t; w.className='savewarn'+(cl?' '+cl:''); w.style.display=t?'block':'none'; }
+
+function saveTrk(manual){
+  var o=recoger(), ok=false;
+  GUARD=o.d;
+  try{ localStorage.setItem(KEY,JSON.stringify(o)); ok=true; }catch(e){}
+  try{ sessionStorage.setItem(KEY,JSON.stringify(o)); }catch(e){}
+  idbSet(o);
+  if(ok) marcar();
+  else alerta('⚠️ <b>Tu navegador no está dejando guardar.</b> Abre el enlace en <b>Chrome o Safari</b> (no dentro de WhatsApp) y dale a <b>📥 Descargar copia</b> al acabar cada entreno.','hot');
+  if(manual==='boton') alert(ok?'✅ Progreso guardado en tu móvil.':'⚠️ No se ha podido guardar aquí. Abre el plan en Chrome o Safari.');
+  try{ ponSemana(); }catch(e){}
+  return ok;
+}
+function aplicar(o){ if(!o||!o.d) return; var P=porClave(); for(var k in o.d){ if(P[k]) P[k].value=o.d[k]; } }
+function mejor(l){ var b=null; l.forEach(function(o){ if(o&&o.d&&(!b||(o.t||0)>(b.t||0))) b=o; }); return b; }
+
+function semilla(){
+  var d={}; if(typeof CLIENTE==='undefined'||!CLIENTE.progreso) return d;
+  var P=CLIENTE.progreso;
+  if(P.pesoCorporal) for(var w in P.pesoCorporal) d['pc_'+w]=String(P.pesoCorporal[w]);
+  CLIENTE.rutina.forEach(function(day){
+    var pd=P[day.id]; if(!pd) return;
+    day.ejercicios.forEach(function(e,ei){
+      var pe=pd[e.nombre]; if(!pe) return;
+      for(var w in pe){ (pe[w]||[]).forEach(function(s,si){
+        var m=String(s).split(/x|×/i);
+        if(m[0]&&m[0].trim()) d[claveSerie(day,ei,si,+w,'kg')]=m[0].trim();
+        if(m[1]&&m[1].trim()) d[claveSerie(day,ei,si,+w,'rep')]=m[1].trim();
+      }); }
+    });
+  });
+  return d;
+}
+
+function aEstable(o){
+  if(!o||!o.d) return null;
+  if(o.v===3) return o;
+  var d={}, dias={}; (CLIENTE.rutina||[]).forEach(function(day){ dias[day.id]=day; });
+  for(var k in o.d){
+    var m=/^([A-Za-z0-9]+)_e(\d+)_s(\d+)_w(\d+)_(kg|rep)$/.exec(k), day=m&&dias[m[1]];
+    if(day&&day.ejercicios[+m[2]-1]) d[claveSerie(day,+m[2]-1,+m[3]-1,+m[4],m[5])]=o.d[k];
+    else if(/^pc_\d+$/.test(k)) d[k]=o.d[k];
+    else d['antiguo|'+k]=o.d[k];
+  }
+  return {v:3,t:o.t||1,d:d,borrado:o.borrado,convertido:true};
+}
+
+function quitarBase(d){ var o={}; for(var k in d){ var b=(SEM[k]==null?null:String(SEM[k])); if(b===null||String(d[k])!==b) o[k]=d[k]; } return o; }
+
+function loadTrk(){
+  SEM=semilla();
+  var cands=[], raw=null;
+  try{ raw=localStorage.getItem(KEY); if(raw) localStorage.setItem(KEY_COPIA,raw); }catch(e){}
+  cands.push(aEstable(parsear(raw)));
+  try{ cands.push(aEstable(parsear(sessionStorage.getItem(KEY)))); }catch(e){}
+  var antiguo=null; try{ if(KEY_OLD) antiguo=aEstable(parsear(localStorage.getItem(KEY_OLD))); }catch(e){}
+  function pon(m){
+    allInputs().forEach(function(i){ i.value=''; });
+    if(!(m&&m.borrado)){ aplicar({d:SEM}); if(antiguo) aplicar(antiguo); }
+    aplicar(m);
+    GUARD={}; var k;
+    if(antiguo&&!(m&&m.borrado)) for(k in antiguo.d) GUARD[k]=antiguo.d[k];
+    if(m) for(k in m.d) GUARD[k]=m.d[k];
+    GUARD=quitarBase(GUARD);
+    if((m&&m.convertido)||(antiguo&&!m)) saveTrk();
+    try{ ponSemana(); }catch(e){}
+  }
+  var b=mejor(cands);
+  pon(b);
+  idbGet(function(o){ if(o&&!tocado){ var e=aEstable(o); cands.push(e); var m=mejor(cands); if(m&&m===e&&m!==b) pon(m); } });
+}
+
+function resetTrk(){
+  if(!confirm('¿Borrar TODO el progreso guardado?')) return;
+  GUARD={};
+  try{ localStorage.removeItem(KEY); localStorage.removeItem(KEY_COPIA); }catch(e){}
+  try{ sessionStorage.removeItem(KEY); }catch(e){}
+  idb(function(db){ if(!db) return; try{ db.transaction(STORE,'readwrite').objectStore(STORE).delete(KEY); }catch(e){} });
+  allInputs().forEach(function(i){ i.value=''; }); tocado=true;
+  aplicar({d:SEM});
+  GUARD=quitarBase(Object.assign({},SEM));
+  alerta('✅ Progreso borrado.','ok');
+  try{ ponSemana(); }catch(e){}
+}
+
+function semanasConDatos(){
+  var ws=[], P=porClave();
+  for(var w=1;w<=12;w++){
+    var hay=false;
+    for(var k in P){ if(k.indexOf('|w'+w+'|')>=0 && P[k].value.trim()) { hay=true; break; } }
+    if(!hay) for(var k in P){ if(k==='pc_'+w && P[k].value.trim()) { hay=true; break; } }
+    if(hay) ws.push(w);
+  }
+  return ws;
+}
+function ponSemana(){
+  var sel=document.getElementById('semEnvio'); if(!sel) return;
+  var ws=semanasConDatos(), ant=sel.value, h='';
+  for(var w=1;w<=12;w++) h+='<option value="'+w+'"'+(String(w)===String(ant)?' selected':'')+'>Semana '+w+'</option>';
+  sel.innerHTML=h;
+}
+
+function enviarWA(){
+  var sel=document.getElementById('semEnvio'), W=sel&&sel.value?+sel.value:1;
+  var f=new Date(), ds=['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'];
+  var L=['📊 PROGRESO ÀLEX INFANTE — SEMANA '+W+' — '+ds[f.getDay()]+' '+f.getDate()+'/'+(f.getMonth()+1),''], cur='', any=false;
+  var P=porClave();
+  CLIENTE.rutina.forEach(function(day){
+    var dayL=[];
+    day.ejercicios.forEach(function(ej,ei){
+      var nSeries = ej.series || (ej.reps ? ej.reps.length : 3);
+      var row='';
+      for(var si=0;si<nSeries;si++){
+        var kk=claveSerie(day,ei,si,W,'kg'), rk=claveSerie(day,ei,si,W,'rep');
+        var kg=(P[kk]&&P[kk].value.trim())||'—', rep=(P[rk]&&P[rk].value.trim())||'—';
+        if(kg!=='—'||rep!=='—') row+=' S'+(si+1)+': '+kg+'kg×'+rep;
+      }
+      if(row) dayL.push('  '+ej.nombre+' →'+row);
+    });
+    if(dayL.length){ if(cur!==day.titulo){ L.push('🏋️ '+day.titulo); cur=day.titulo; } L=L.concat(dayL); any=true; }
+  });
+  var pcK='pc_'+W, pcV=(P[pcK]&&P[pcK].value.trim())||null;
+  if(pcV) L.push('','⚖️ Peso semana '+W+': '+pcV+' kg');
+  if(!any&&!pcV){ alert('No hay datos para la semana '+W+'.'); return; }
+  L.push('','— Enviado desde Elvyfit —');
+  window.open('https://wa.me/34628139123?text='+encodeURIComponent(L.join('\n')));
+}
+
+function descargarCopia(){
+  var o=recoger();
+  var blob=new Blob([JSON.stringify(o,null,2)],{type:'application/json'});
+  var a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+  a.download='progreso-alex-'+new Date().toISOString().slice(0,10)+'.json';
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){ document.body.removeChild(a); URL.revokeObjectURL(a.href); },1500);
+}
+function restaurarCopia(input){
+  var f=input.files&&input.files[0]; if(!f) return;
+  var r=new FileReader(); r.readAsText(f);
+  r.onload=function(){ var o=aEstable(parsear(r.result)); if(!o||!o.d){ alert('Ese archivo no es una copia válida.'); return; }
+    for(var k in o.d) GUARD[k]=o.d[k]; aplicar(o); tocado=true; saveTrk(); alert('✅ Progreso restaurado.'); };
+}
+
+function openVid(e, nombre, url){
+  e.preventDefault();
+  var id='';
+  var m=url.match(/(?:youtube\.com\/shorts\/|youtu\.be\/|youtube\.com\/watch\?v=)([A-Za-z0-9_-]{11})/);
+  if(m) id=m[1];
+  document.getElementById('vmTitle').textContent=nombre;
+  document.getElementById('vmFrame').src = id ? 'https://www.youtube.com/embed/'+id+'?autoplay=1' : url;
+  document.getElementById('vidModal').classList.add('open');
+}
+function closeVid(){
+  document.getElementById('vidModal').classList.remove('open');
+  document.getElementById('vmFrame').src='about:blank';
+}
+document.getElementById('vidModal').addEventListener('click',function(e){ if(e.target===this) closeVid(); });
+
+// Auto-guardar al escribir
+document.addEventListener('input', function(e){
+  if(e.target.classList.contains('ti')){ tocado=true; saveTrk(); }
+});
+document.addEventListener('visibilitychange', function(){ if(document.hidden&&tocado) saveTrk(); });
+window.addEventListener('pagehide', function(){ if(tocado) saveTrk(); });
+
+// Inicializar
+loadTrk();
+</script>
+<script src="elvyfit-nube.js" data-slug="alex-infante" data-nombre="Alex Infante" data-clave="alex_infante_plan_v1" defer></script>
+</body></html>

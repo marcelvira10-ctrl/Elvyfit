@@ -12,12 +12,12 @@ var CLIENTE = {
   "slug": "alex-infante",
   "clave": "alex_infante_plan_v1",
   "claveAntigua": "alex_infante_tracking_v0",
-  "kcal": 2050,
+  "kcal": 2550,
   "peso": 122,
-  "pasos": 18000,
+  "pasos": 17000,
   "ratios": {
-    "p": 1.5,
-    "g": 0.475
+    "p": 1.6,
+    "g": 0.45
   },
   "soloEstos": [
     "arroz",
@@ -28,29 +28,31 @@ var CLIENTE = {
   ],
   "perfil": {
     "edad": 23,
-    "altura": 183,
+    "altura": 182,
     "sexo": "hombre",
-    "trabajo": 60,
+    "trabajo": 480,
     "gymDias": 5,
     "gymMin": 60,
-    "deporte": "Cinta (cardio)",
+    "deporte": "Fútbol sala",
     "deporteDias": 2,
-    "deporteMin": 30
+    "deporteMin": 120
   },
   "entreno": {
-    "detalle": "🔥 <b>RIR 1 en las primeras series, fallo en el resto</b> · tempo 2-1-1-1 · ⏱️ 3 min en básicos, 2:30 en aislamientos",
+    "detalle": "🔥 <b>RIR 1 en la primera serie, fallo en la segunda</b> · tempo 2-1-1-1 · ⏱️ 3 min en básicos, 2:30 en aislamientos · Viernes: 2 series por ejercicio (media sesión)",
     "tip": "🎬 Toca el ejercicio para ver el vídeo. Apunta peso, reps y RIR cada semana."
   },
   "extraCompra": [
-    [
-      "Omega 3",
-      "2 cápsulas/día (14 cápsulas)"
-    ]
+    ["Omega 3", "2 cápsulas/día (14 cápsulas)"],
+    ["Melatonina", "según necesites"]
   ],
   "historial": [
     {
       "fecha": "19 oct",
-      "texto": "Fase 2.1: 2.050 kcal de lunes a sábado y 2.350 el domingo (refeed). Proteína fija en 183 g. Los carbohidratos suben en comida y cena. 18.000 pasos los 7 días y cardio sábado y domingo."
+      "texto": "Fase 2.1: 2.050 kcal de lunes a sábado y 2.350 el domingo (refeed). Proteína 1,5 g/kg. 18.000 pasos."
+    },
+    {
+      "fecha": "6 dic",
+      "texto": "Fase 2.2 (v4): 2.550 kcal todos los días. Proteína 1,6 g/kg (195 g). Grasa 0,45 g/kg (55 g). Carbohidratos 319 g. Déficit de 700 kcal sobre gasto real. Nueva rutina Push/Pull/Pierna 5 días."
     }
   ],
   "dias": [
@@ -61,98 +63,41 @@ var CLIENTE = {
           "titulo": "🌅 C1 — DESAYUNO",
           "clase": "ct-orange",
           "items": [
-            [
-              "huevo",
-              120
-            ],
-            [
-              "claras",
-              150
-            ],
-            [
-              "pan_espelta",
-              55
-            ],
-            [
-              "aguacate",
-              75
-            ],
-            [
-              "arandanos",
-              40
-            ]
+            ["huevo", 120],
+            ["claras", 150],
+            ["pan_espelta", 55],
+            ["aguacate", 70],
+            ["arandanos", 50]
           ]
         },
         {
-          "titulo": "☕ C2 — MEDIA MAÑANA",
-          "clase": "ct-yellow",
-          "items": [
-            [
-              "queso_fresco",
-              100
-            ],
-            [
-              "manzana",
-              150
-            ]
-          ]
-        },
-        {
-          "titulo": "🍽️ C3 — COMIDA PRINCIPAL",
+          "titulo": "🍽️ C2 — COMIDA",
           "clase": "ct-green",
           "items": [
-            [
-              "arroz_integral",
-              40
-            ],
-            [
-              "pollo",
-              200
-            ],
-            [
-              "aove",
-              5
-            ]
+            ["arroz", 90],
+            ["pollo", 200],
+            ["brocoli", 150],
+            ["aove", 7]
           ]
         },
         {
-          "titulo": "💪 C4 — MERIENDA",
+          "titulo": "💪 C3 — MERIENDA PRE-GYM",
           "clase": "ct-blue",
           "items": [
-            [
-              "isolate",
-              40
-            ],
-            [
-              "platano",
-              120
-            ],
-            [
-              "crema_arroz",
-              20
-            ],
-            [
-              "creatina",
-              8
-            ]
+            ["isolate", 40],
+            ["platano", 130],
+            ["crema_arroz", 30],
+            ["creatina", 5]
           ]
         },
         {
-          "titulo": "🌙 C5 — CENA",
+          "titulo": "🌙 C4 — CENA",
           "clase": "ct-purple",
           "items": [
-            [
-              "salmon",
-              180
-            ],
-            [
-              "espinaca",
-              200
-            ],
-            [
-              "patata",
-              60
-            ]
+            ["salmon", 200],
+            ["espinaca", 200],
+            ["patata", 100],
+            ["aove", 5]
           ]
         }
       ]
@@ -164,102 +109,41 @@ var CLIENTE = {
           "titulo": "🌅 C1 — DESAYUNO",
           "clase": "ct-orange",
           "items": [
-            [
-              "huevo",
-              120
-            ],
-            [
-              "claras",
-              150
-            ],
-            [
-              "pan_espelta",
-              55
-            ],
-            [
-              "aguacate",
-              75
-            ],
-            [
-              "arandanos",
-              40
-            ]
+            ["huevo", 120],
+            ["claras", 150],
+            ["pan_espelta", 55],
+            ["aguacate", 70],
+            ["arandanos", 50]
           ]
         },
         {
-          "titulo": "☕ C2 — MEDIA MAÑANA",
-          "clase": "ct-yellow",
-          "items": [
-            [
-              "queso_fresco",
-              100
-            ],
-            [
-              "manzana",
-              150
-            ]
-          ]
-        },
-        {
-          "titulo": "🍽️ C3 — COMIDA PRINCIPAL",
+          "titulo": "🍽️ C2 — COMIDA",
           "clase": "ct-green",
           "items": [
-            [
-              "arroz",
-              40
-            ],
-            [
-              "ternera",
-              200
-            ],
-            [
-              "calabacin",
-              150
-            ],
-            [
-              "aove",
-              5
-            ]
+            ["arroz_integral", 90],
+            ["ternera", 200],
+            ["calabacin", 150],
+            ["aove", 7]
           ]
         },
         {
-          "titulo": "💪 C4 — MERIENDA",
+          "titulo": "💪 C3 — MERIENDA PRE-GYM",
           "clase": "ct-blue",
           "items": [
-            [
-              "isolate",
-              40
-            ],
-            [
-              "platano",
-              120
-            ],
-            [
-              "crema_arroz",
-              20
-            ],
-            [
-              "creatina",
-              8
-            ]
+            ["isolate", 40],
+            ["platano", 130],
+            ["crema_arroz", 30],
+            ["creatina", 5]
           ]
         },
         {
-          "titulo": "🌙 C5 — CENA",
+          "titulo": "🌙 C4 — CENA (FÚTBOL SALA)",
           "clase": "ct-purple",
           "items": [
-            [
-              "merluza",
-              180
-            ],
-            [
-              "espinaca",
-              200
-            ],
-            [
-              "patata",
-              60
-            ]
+            ["merluza", 200],
+            ["espinaca", 200],
+            ["patata", 100],
+            ["aove", 5]
           ]
         }
       ]
@@ -271,102 +155,41 @@ var CLIENTE = {
           "titulo": "🌅 C1 — DESAYUNO",
           "clase": "ct-orange",
           "items": [
-            [
-              "huevo",
-              120
-            ],
-            [
-              "claras",
-              150
-            ],
-            [
-              "pan_espelta",
-              55
-            ],
-            [
-              "aguacate",
-              75
-            ],
-            [
-              "arandanos",
-              40
-            ]
+            ["huevo", 120],
+            ["claras", 150],
+            ["pan_espelta", 55],
+            ["aguacate", 70],
+            ["arandanos", 50]
           ]
         },
         {
-          "titulo": "☕ C2 — MEDIA MAÑANA",
-          "clase": "ct-yellow",
-          "items": [
-            [
-              "queso_fresco",
-              100
-            ],
-            [
-              "manzana",
-              150
-            ]
-          ]
-        },
-        {
-          "titulo": "🍽️ C3 — COMIDA PRINCIPAL",
+          "titulo": "🍽️ C2 — COMIDA",
           "clase": "ct-green",
           "items": [
-            [
-              "arroz_integral",
-              40
-            ],
-            [
-              "pavo",
-              200
-            ],
-            [
-              "brocoli",
-              150
-            ],
-            [
-              "aove",
-              5
-            ]
+            ["arroz", 90],
+            ["pavo", 200],
+            ["brocoli", 150],
+            ["aove", 7]
           ]
         },
         {
-          "titulo": "💪 C4 — MERIENDA",
+          "titulo": "💪 C3 — MERIENDA PRE-GYM",
           "clase": "ct-blue",
           "items": [
-            [
-              "isolate",
-              40
-            ],
-            [
-              "platano",
-              120
-            ],
-            [
-              "crema_arroz",
-              20
-            ],
-            [
-              "creatina",
-              8
-            ]
+            ["isolate", 40],
+            ["platano", 130],
+            ["crema_arroz", 30],
+            ["creatina", 5]
           ]
         },
         {
-          "titulo": "🌙 C5 — CENA",
+          "titulo": "🌙 C4 — CENA",
           "clase": "ct-purple",
           "items": [
-            [
-              "pollo",
-              180
-            ],
-            [
-              "espinaca",
-              200
-            ],
-            [
-              "boniato",
-              60
-            ]
+            ["pollo", 200],
+            ["espinaca", 200],
+            ["boniato", 100],
+            ["aove", 5]
           ]
         }
       ]
@@ -378,106 +201,41 @@ var CLIENTE = {
           "titulo": "🌅 C1 — DESAYUNO",
           "clase": "ct-orange",
           "items": [
-            [
-              "huevo",
-              120
-            ],
-            [
-              "claras",
-              150
-            ],
-            [
-              "pan_espelta",
-              55
-            ],
-            [
-              "aguacate",
-              75
-            ],
-            [
-              "arandanos",
-              40
-            ]
+            ["huevo", 120],
+            ["claras", 150],
+            ["pan_espelta", 55],
+            ["aguacate", 70],
+            ["arandanos", 50]
           ]
         },
         {
-          "titulo": "☕ C2 — MEDIA MAÑANA",
-          "clase": "ct-yellow",
-          "items": [
-            [
-              "queso_fresco",
-              100
-            ],
-            [
-              "manzana",
-              150
-            ]
-          ]
-        },
-        {
-          "titulo": "🍽️ C3 — COMIDA PRINCIPAL",
+          "titulo": "🍽️ C2 — COMIDA",
           "clase": "ct-green",
           "items": [
-            [
-              "arroz",
-              40
-            ],
-            [
-              "pollo",
-              200
-            ],
-            [
-              "zanahoria",
-              75
-            ],
-            [
-              "calabacin",
-              75
-            ],
-            [
-              "aove",
-              5
-            ]
+            ["arroz_integral", 90],
+            ["pollo", 200],
+            ["calabacin", 150],
+            ["aove", 7]
           ]
         },
         {
-          "titulo": "💪 C4 — MERIENDA",
+          "titulo": "💪 C3 — MERIENDA PRE-GYM",
           "clase": "ct-blue",
           "items": [
-            [
-              "isolate",
-              40
-            ],
-            [
-              "platano",
-              120
-            ],
-            [
-              "crema_arroz",
-              20
-            ],
-            [
-              "creatina",
-              8
-            ]
+            ["isolate", 40],
+            ["platano", 130],
+            ["crema_arroz", 30],
+            ["creatina", 5]
           ]
         },
         {
-          "titulo": "🌙 C5 — CENA",
+          "titulo": "🌙 C4 — CENA (FÚTBOL SALA)",
           "clase": "ct-purple",
           "items": [
-            [
-              "merluza",
-              180
-            ],
-            [
-              "espinaca",
-              200
-            ],
-            [
-              "patata",
-              60
-            ]
+            ["merluza", 200],
+            ["espinaca", 200],
+            ["patata", 100],
+            ["aove", 5]
           ]
         }
       ]
@@ -489,102 +247,41 @@ var CLIENTE = {
           "titulo": "🌅 C1 — DESAYUNO",
           "clase": "ct-orange",
           "items": [
-            [
-              "huevo",
-              120
-            ],
-            [
-              "claras",
-              150
-            ],
-            [
-              "pan_espelta",
-              55
-            ],
-            [
-              "aguacate",
-              75
-            ],
-            [
-              "arandanos",
-              40
-            ]
+            ["huevo", 120],
+            ["claras", 150],
+            ["pan_espelta", 55],
+            ["aguacate", 70],
+            ["arandanos", 50]
           ]
         },
         {
-          "titulo": "☕ C2 — MEDIA MAÑANA",
-          "clase": "ct-yellow",
-          "items": [
-            [
-              "queso_fresco",
-              100
-            ],
-            [
-              "manzana",
-              150
-            ]
-          ]
-        },
-        {
-          "titulo": "🍽️ C3 — COMIDA PRINCIPAL",
+          "titulo": "🍽️ C2 — COMIDA",
           "clase": "ct-green",
           "items": [
-            [
-              "arroz_integral",
-              40
-            ],
-            [
-              "ternera",
-              200
-            ],
-            [
-              "brocoli",
-              150
-            ],
-            [
-              "aove",
-              5
-            ]
+            ["arroz", 90],
+            ["ternera", 200],
+            ["brocoli", 150],
+            ["aove", 7]
           ]
         },
         {
-          "titulo": "💪 C4 — MERIENDA",
+          "titulo": "💪 C3 — MERIENDA PRE-GYM",
           "clase": "ct-blue",
           "items": [
-            [
-              "isolate",
-              40
-            ],
-            [
-              "platano",
-              120
-            ],
-            [
-              "crema_arroz",
-              20
-            ],
-            [
-              "creatina",
-              8
-            ]
+            ["isolate", 40],
+            ["platano", 130],
+            ["crema_arroz", 30],
+            ["creatina", 5]
           ]
         },
         {
-          "titulo": "🌙 C5 — CENA",
+          "titulo": "🌙 C4 — CENA",
           "clase": "ct-purple",
           "items": [
-            [
-              "salmon",
-              180
-            ],
-            [
-              "espinaca",
-              200
-            ],
-            [
-              "boniato",
-              60
-            ]
+            ["salmon", 200],
+            ["espinaca", 200],
+            ["boniato", 100],
+            ["aove", 5]
           ]
         }
       ]
@@ -596,210 +293,87 @@ var CLIENTE = {
           "titulo": "🌅 C1 — DESAYUNO",
           "clase": "ct-orange",
           "items": [
-            [
-              "huevo",
-              120
-            ],
-            [
-              "claras",
-              150
-            ],
-            [
-              "pan_espelta",
-              55
-            ],
-            [
-              "aguacate",
-              75
-            ],
-            [
-              "arandanos",
-              40
-            ]
+            ["huevo", 120],
+            ["claras", 150],
+            ["pan_espelta", 55],
+            ["aguacate", 70],
+            ["arandanos", 50]
           ]
         },
         {
-          "titulo": "☕ C2 — MEDIA MAÑANA",
-          "clase": "ct-yellow",
-          "items": [
-            [
-              "queso_fresco",
-              100
-            ],
-            [
-              "manzana",
-              150
-            ]
-          ]
-        },
-        {
-          "titulo": "🍽️ C3 — COMIDA PRINCIPAL",
+          "titulo": "🍽️ C2 — COMIDA",
           "clase": "ct-green",
           "items": [
-            [
-              "pasta",
-              48
-            ],
-            [
-              "pollo",
-              200
-            ],
-            [
-              "calabacin",
-              150
-            ],
-            [
-              "aove",
-              5
-            ]
+            ["arroz", 90],
+            ["pavo", 200],
+            ["calabacin", 150],
+            ["aove", 7]
           ]
         },
         {
-          "titulo": "💪 C4 — MERIENDA",
+          "titulo": "💪 C3 — MERIENDA",
           "clase": "ct-blue",
           "items": [
-            [
-              "isolate",
-              40
-            ],
-            [
-              "platano",
-              120
-            ],
-            [
-              "crema_arroz",
-              20
-            ],
-            [
-              "creatina",
-              8
-            ]
+            ["isolate", 40],
+            ["platano", 130],
+            ["crema_arroz", 30],
+            ["creatina", 5]
           ]
         },
         {
-          "titulo": "🌙 C5 — CENA",
+          "titulo": "🌙 C4 — CENA",
           "clase": "ct-purple",
           "items": [
-            [
-              "pavo",
-              180
-            ],
-            [
-              "espinaca",
-              200
-            ],
-            [
-              "patata",
-              60
-            ]
+            ["pavo", 200],
+            ["espinaca", 200],
+            ["patata", 100],
+            ["aove", 5]
           ]
         }
       ]
     },
     {
       "dia": "DOM",
-      "kcal": 2350,
       "comidas": [
         {
-          "titulo": "🌅 C1 — DESAYUNO · REFEED",
+          "titulo": "🌅 C1 — DESAYUNO",
           "clase": "ct-orange",
           "items": [
-            [
-              "huevo",
-              120
-            ],
-            [
-              "claras",
-              150
-            ],
-            [
-              "pan_espelta",
-              110
-            ],
-            [
-              "aguacate",
-              75
-            ],
-            [
-              "arandanos",
-              40
-            ]
+            ["huevo", 120],
+            ["claras", 150],
+            ["pan_espelta", 55],
+            ["aguacate", 70],
+            ["arandanos", 50]
           ]
         },
         {
-          "titulo": "☕ C2 — MEDIA MAÑANA",
-          "clase": "ct-yellow",
-          "items": [
-            [
-              "queso_fresco",
-              100
-            ],
-            [
-              "manzana",
-              150
-            ]
-          ]
-        },
-        {
-          "titulo": "🍽️ C3 — COMIDA PRINCIPAL · REFEED",
+          "titulo": "🍽️ C2 — COMIDA",
           "clase": "ct-green",
           "items": [
-            [
-              "arroz_integral",
-              70
-            ],
-            [
-              "pavo",
-              240
-            ],
-            [
-              "brocoli",
-              150
-            ],
-            [
-              "aove",
-              5
-            ]
+            ["arroz_integral", 90],
+            ["pollo", 200],
+            ["brocoli", 150],
+            ["aove", 7]
           ]
         },
         {
-          "titulo": "💪 C4 — MERIENDA · REFEED",
+          "titulo": "💪 C3 — MERIENDA",
           "clase": "ct-blue",
           "items": [
-            [
-              "isolate",
-              60
-            ],
-            [
-              "platano",
-              120
-            ],
-            [
-              "crema_arroz",
-              50
-            ],
-            [
-              "creatina",
-              8
-            ]
+            ["isolate", 40],
+            ["platano", 130],
+            ["crema_arroz", 30],
+            ["creatina", 5]
           ]
         },
         {
-          "titulo": "🌙 C5 — CENA",
+          "titulo": "🌙 C4 — CENA",
           "clase": "ct-purple",
           "items": [
-            [
-              "merluza",
-              180
-            ],
-            [
-              "espinaca",
-              200
-            ],
-            [
-              "patata",
-              100
-            ]
+            ["merluza", 200],
+            ["espinaca", 200],
+            ["boniato", 100],
+            ["aove", 5]
           ]
         }
       ]
@@ -811,87 +385,61 @@ var CLIENTE = {
       "emoji": "🔵",
       "color": "#6fd0ff",
       "cc": "#6fd0ff",
-      "chip": "D1 · Pecho",
-      "titulo": "DÍA 1 — PECHO · HOMBRO · TRÍCEPS + ABS",
+      "chip": "D1 · Push",
+      "titulo": "LUNES — PUSH · PECHO · HOMBRO · TRÍCEPS + ABS",
       "ejercicios": [
         {
           "nombre": "Press superior inclinado mancuernas",
-          "reps": [
-            "8",
-            "10"
-          ],
+          "series": 3,
+          "reps": ["8","10","12"],
           "video": "https://youtube.com/shorts/CQNf8D024uI"
         },
         {
           "nombre": "Press máquina pecho plano",
-          "reps": [
-            "6",
-            "8",
-            "10"
-          ],
+          "series": 3,
+          "reps": ["6","8","10"],
           "video": "https://youtube.com/shorts/A7hGOJQTpq0"
         },
         {
           "nombre": "Pec Deck",
-          "reps": [
-            "10",
-            "10",
-            "12"
-          ],
+          "series": 3,
+          "reps": ["10","10","12"],
           "video": "https://youtube.com/shorts/rfVptEGJOsU"
         },
         {
           "nombre": "Press militar máquina",
-          "reps": [
-            "6",
-            "8",
-            "8"
-          ],
+          "series": 3,
+          "reps": ["6","8","8"],
           "video": "https://youtube.com/shorts/1UzJs7-v4Hk"
         },
         {
           "nombre": "Elevaciones laterales mancuernas",
-          "reps": [
-            "10",
-            "10",
-            "12"
-          ],
+          "series": 3,
+          "reps": ["10","10","12"],
           "video": "https://youtube.com/shorts/QgpNsybiDoE"
         },
         {
-          "nombre": "Tríceps katana unilateral",
-          "reps": [
-            "12",
-            "10",
-            "10"
-          ],
-          "video": "https://www.youtube.com/results?search_query=triceps%20katana%20polea%20unilateral%20tutorial"
-        },
-        {
-          "nombre": "Extensión tríceps cuerno",
-          "reps": [
-            "8",
-            "10",
-            "10"
-          ],
+          "nombre": "Extensión tríceps polea barra recta",
+          "series": 3,
+          "reps": ["10","10","12"],
           "video": "https://youtube.com/shorts/ZRmZSdrir5I"
         },
         {
+          "nombre": "Tríceps katana unilateral",
+          "series": 3,
+          "reps": ["12","10","10"],
+          "video": "https://www.youtube.com/results?search_query=triceps+katana+polea+unilateral+tutorial"
+        },
+        {
           "nombre": "Crunch abdominales en máquina",
-          "reps": [
-            "12",
-            "10",
-            "10",
-            "10"
-          ],
+          "series": 3,
+          "reps": ["12","10","10"],
           "video": "https://youtube.com/shorts/9UA6L8ADUfI"
         },
         {
           "nombre": "Oblicuo de lado colgado en barra",
-          "reps": [
-            "10",
-            "10"
-          ],
+          "series": 2,
+          "reps": ["10","10"],
           "video": "https://youtube.com/shorts/XDk_-I6OrcI"
         }
       ]
@@ -901,61 +449,43 @@ var CLIENTE = {
       "emoji": "🔴",
       "color": "#ff6b6b",
       "cc": "#ff6b6b",
-      "chip": "D2 · Espalda",
-      "titulo": "DÍA 2 — ESPALDA · BÍCEPS",
+      "chip": "D2 · Pull",
+      "titulo": "MARTES — PULL · ESPALDA · BÍCEPS",
       "ejercicios": [
         {
           "nombre": "Jalón al pecho agarre prono",
-          "reps": [
-            "6",
-            "8",
-            "10"
-          ],
+          "series": 3,
+          "reps": ["6","8","10"],
           "video": "https://youtube.com/shorts/ON-RH5nYzcU"
         },
         {
           "nombre": "Remo unilateral en polea con banco",
-          "reps": [
-            "6",
-            "8",
-            "10"
-          ],
-          "video": "https://www.youtube.com/results?search_query=remo%20unilateral%20polea%20banco%20espalda%20tutorial"
+          "series": 3,
+          "reps": ["6","8","10"],
+          "video": "https://www.youtube.com/results?search_query=remo+unilateral+polea+banco+espalda+tutorial"
         },
         {
           "nombre": "Jalón al pecho agarre cerrado",
-          "reps": [
-            "8",
-            "10",
-            "10"
-          ],
+          "series": 3,
+          "reps": ["8","10","10"],
           "video": "https://youtube.com/shorts/mtyPkNukKKE"
         },
         {
           "nombre": "Pullover en polea",
-          "reps": [
-            "10",
-            "10",
-            "12"
-          ],
+          "series": 3,
+          "reps": ["10","10","12"],
           "video": "https://youtube.com/shorts/0CMRVXlo80c"
         },
         {
           "nombre": "Curl predicador máquina",
-          "reps": [
-            "8",
-            "10",
-            "10"
-          ],
+          "series": 3,
+          "reps": ["8","10","10"],
           "video": "https://youtube.com/shorts/zk8JJELT6dE"
         },
         {
-          "nombre": "Curl martillo",
-          "reps": [
-            "8",
-            "10",
-            "10"
-          ],
+          "nombre": "Curl martillo mancuernas",
+          "series": 3,
+          "reps": ["8","10","10"],
           "video": "https://youtube.com/shorts/pYziGLf2EsA"
         }
       ]
@@ -966,219 +496,187 @@ var CLIENTE = {
       "color": "#4caf50",
       "cc": "#4caf50",
       "chip": "D3 · Pierna",
-      "titulo": "DÍA 3 — PIERNA COMPLETA + ABS",
+      "titulo": "MIÉRCOLES — PIERNA COMPLETA + ABS",
       "ejercicios": [
         {
           "nombre": "Sentadilla Hack en máquina",
-          "reps": [
-            "6",
-            "8",
-            "10"
-          ],
+          "series": 3,
+          "reps": ["6","8","10"],
           "video": "https://youtube.com/shorts/Gmq0SBcaZz4"
         },
         {
           "nombre": "Prensa inclinada",
-          "reps": [
-            "8",
-            "10",
-            "12"
-          ],
+          "series": 3,
+          "reps": ["8","10","12"],
           "video": "https://youtube.com/shorts/B2T2F2pa-co"
         },
         {
           "nombre": "Sentadilla búlgara",
-          "reps": [
-            "10",
-            "12",
-            "12"
-          ],
+          "series": 3,
+          "reps": ["10","12","12"],
           "video": "https://youtube.com/shorts/I8Qlppfsf6A"
         },
         {
           "nombre": "Extensión de cuádriceps en máquina",
-          "reps": [
-            "10",
-            "12",
-            "15"
-          ],
+          "series": 3,
+          "reps": ["10","12","15"],
           "video": "https://youtube.com/shorts/lUaVtil2FHc"
         },
         {
           "nombre": "Curl femoral sentado",
-          "reps": [
-            "8",
-            "10",
-            "10",
-            "12"
-          ],
+          "series": 3,
+          "reps": ["8","10","12"],
           "video": "https://youtube.com/shorts/p1jzT2MUGvk"
         },
         {
-          "nombre": "Gemelo en máquina",
-          "reps": [
-            "15",
-            "12",
-            "10",
-            "10"
-          ],
+          "nombre": "Abductor en máquina",
+          "series": 3,
+          "reps": ["12","12","15"],
+          "video": "https://www.youtube.com/results?search_query=abductor+maquina+tutorial"
+        },
+        {
+          "nombre": "Aductor en máquina",
+          "series": 3,
+          "reps": ["12","12","15"],
+          "video": "https://www.youtube.com/results?search_query=aductor+maquina+tutorial"
+        },
+        {
+          "nombre": "Gemelo en máquina sentado",
+          "series": 3,
+          "reps": ["15","12","10"],
           "video": "https://youtube.com/shorts/mwqmUDZINrQ"
         },
         {
           "nombre": "Crunch abdominales en máquina",
-          "reps": [
-            "12",
-            "10",
-            "10",
-            "10"
-          ],
+          "series": 3,
+          "reps": ["12","10","10"],
           "video": "https://youtube.com/shorts/9UA6L8ADUfI"
         },
         {
           "nombre": "Oblicuo de lado colgado en barra",
-          "reps": [
-            "10",
-            "10"
-          ],
+          "series": 2,
+          "reps": ["10","10"],
           "video": "https://youtube.com/shorts/XDk_-I6OrcI"
         }
       ]
     },
     {
       "id": "D4",
-      "emoji": "🔵",
-      "color": "#2196f3",
-      "cc": "#2196f3",
-      "chip": "D4 · Pecho · Hombro",
-      "titulo": "DÍA 4 — PECHO · HOMBRO",
+      "emoji": "🟣",
+      "color": "#b39ddb",
+      "cc": "#b39ddb",
+      "chip": "D4 · Push",
+      "titulo": "JUEVES — PUSH · PECHO · HOMBRO · TRÍCEPS + ABS",
       "ejercicios": [
         {
+          "nombre": "Press inclinado en multipower",
+          "series": 3,
+          "reps": ["6","8","8"],
+          "video": "https://youtube.com/shorts/EXTwFezH_tQ"
+        },
+        {
+          "nombre": "Cruces en polea baja pecho inferior",
+          "series": 3,
+          "reps": ["10","10","12"],
+          "video": "https://youtube.com/shorts/JZ6oKKEY2NY"
+        },
+        {
           "nombre": "Press militar con mancuernas",
-          "reps": [
-            "6",
-            "8",
-            "10"
-          ],
+          "series": 3,
+          "reps": ["6","8","10"],
           "video": "https://youtube.com/shorts/cNBXWUd9e_8"
         },
         {
           "nombre": "Elevación lateral unilateral en polea",
-          "reps": [
-            "8",
-            "10",
-            "10"
-          ],
+          "series": 3,
+          "reps": ["8","10","10"],
           "video": "https://youtube.com/shorts/YnKUoDiszTY"
         },
         {
-          "nombre": "Pájaros en polea unilateral (Pec Deck inv.)",
-          "reps": [
-            "8",
-            "10",
-            "12"
-          ],
-          "video": "https://www.youtube.com/results?search_query=pajaros%20polea%20unilateral%20hombro%20posterior%20tutorial"
+          "nombre": "Pájaros en polea unilateral hombro posterior",
+          "series": 3,
+          "reps": ["8","10","12"],
+          "video": "https://www.youtube.com/results?search_query=pajaros+polea+unilateral+hombro+posterior+tutorial"
         },
         {
-          "nombre": "Press inclinado en multipower (pecho sup.)",
-          "reps": [
-            "6",
-            "8",
-            "8"
-          ],
-          "video": "https://youtube.com/shorts/EXTwFezH_tQ"
+          "nombre": "Extensión tríceps por encima cabeza unilateral polea",
+          "series": 3,
+          "reps": ["10","10","12"],
+          "video": "https://youtube.com/shorts/HNH6a33SZB0"
         },
         {
-          "nombre": "Cruces en polea baja (pecho inferior)",
-          "reps": [
-            "10",
-            "10",
-            "12"
-          ],
-          "video": "https://youtube.com/shorts/JZ6oKKEY2NY"
+          "nombre": "Crunch abdominales en máquina",
+          "series": 3,
+          "reps": ["12","10","10"],
+          "video": "https://youtube.com/shorts/9UA6L8ADUfI"
+        },
+        {
+          "nombre": "Oblicuo de lado colgado en barra",
+          "series": 2,
+          "reps": ["10","10"],
+          "video": "https://youtube.com/shorts/XDk_-I6OrcI"
         }
       ]
     },
     {
       "id": "D5",
-      "emoji": "🔴",
-      "color": "#ff8fb1",
-      "cc": "#ff8fb1",
-      "chip": "D5 · Espalda · Brazos",
-      "titulo": "DÍA 5 — ESPALDA · BÍCEPS · TRÍCEPS + ABS",
+      "emoji": "🟠",
+      "color": "#ffb74d",
+      "cc": "#ffb74d",
+      "chip": "D5 · Pull ½",
+      "titulo": "VIERNES — PULL MEDIA SESIÓN · ESPALDA · BÍCEPS + ABS",
+      "esMedia": true,
       "ejercicios": [
         {
-          "nombre": "Remo en barra multipower",
-          "reps": [
-            "6",
-            "8",
-            "10"
-          ],
-          "video": "https://www.youtube.com/results?search_query=remo%20barra%20multipower%20smith%20espalda%20tutorial"
+          "nombre": "Jalón en máquina unilateral",
+          "series": 2,
+          "reps": ["8","10"],
+          "video": "https://youtube.com/shorts/X5e1dC0bRIk"
         },
         {
-          "nombre": "Curl de bíceps tumbado en banco",
-          "reps": [
-            "8",
-            "10",
-            "12"
-          ],
-          "video": "https://www.youtube.com/results?search_query=curl%20biceps%20tumbado%20banco%20inclinado%20tutorial"
+          "nombre": "Remo bajo máquina",
+          "series": 2,
+          "reps": ["8","10"],
+          "video": "https://www.youtube.com/results?search_query=remo+bajo+maquina+espalda+tutorial"
         },
         {
-          "nombre": "Curl de bíceps en polea arriba unilateral",
-          "reps": [
-            "8",
-            "10"
-          ],
-          "video": "https://www.youtube.com/results?search_query=curl%20biceps%20polea%20alta%20unilateral%20tutorial"
-        },
-        {
-          "nombre": "Curl predicador en máquina o banco",
-          "reps": [
-            "8",
-            "10",
-            "10"
-          ],
+          "nombre": "Curl predicador máquina codos apoyados",
+          "series": 2,
+          "reps": ["8","10"],
           "video": "https://youtube.com/shorts/zk8JJELT6dE"
         },
         {
-          "nombre": "Extensión de tríceps en polea unilateral",
-          "reps": [
-            "8",
-            "10",
-            "12"
-          ],
-          "video": "https://www.youtube.com/results?search_query=extension%20triceps%20polea%20unilateral%20tutorial"
-        },
-        {
-          "nombre": "Press francés barra recta",
-          "reps": [
-            "8",
-            "8",
-            "10"
-          ],
-          "video": "https://youtube.com/shorts/cp_UtwkkDP4"
+          "nombre": "Curl de bíceps en polea arriba unilateral",
+          "series": 2,
+          "reps": ["8","10"],
+          "video": "https://www.youtube.com/results?search_query=curl+biceps+polea+alta+unilateral+tutorial"
         },
         {
           "nombre": "Crunch abdominales en máquina",
-          "reps": [
-            "12",
-            "10",
-            "10",
-            "10"
-          ],
+          "series": 2,
+          "reps": ["12","10"],
           "video": "https://youtube.com/shorts/9UA6L8ADUfI"
         },
         {
           "nombre": "Oblicuo de lado colgado en barra",
-          "reps": [
-            "10",
-            "10"
-          ],
+          "series": 2,
+          "reps": ["10","10"],
           "video": "https://youtube.com/shorts/XDk_-I6OrcI"
         }
       ]
     }
-  ]
+  ],
+  "progreso": {},
+  "ajuste": {},
+  "ficha": {
+    "objetivo": "Pérdida de grasa + ganancia muscular (recomposición)",
+    "fase": "Déficit calórico 700 kcal · Proteína alta 1,6 g/kg",
+    "resumen": "Alex, 23 años, 182 cm, 122 kg. Trabaja físicamente 8 horas al día. Futsal martes y jueves, entreno funcional lunes. 17.000 pasos diarios. Push/Pull/Pierna 5 días de gym.",
+    "pasos": "17.000 pasos/día",
+    "agua": "3,5 L/día",
+    "suplementos": "Isolate 40 g/día · Creatina 5 g/día · Omega 3 2 cáp./día · Melatonina según necesidad",
+    "habitos": "4 comidas al día · Meal prep tuppers · Mercadona + Bonpreu · Microondas en el trabajo",
+    "objetivos": "−0,5 a −0,8 kg/semana durante las primeras 12 semanas",
+    "notas": "Lesión de pulgar recuperada. No fuma. Cerveza los fines de semana (1). Estrés 7/10. Duerme 6-7h. Instagram: Alexinfante13"
+  }
 };
