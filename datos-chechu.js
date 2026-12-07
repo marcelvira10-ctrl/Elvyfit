@@ -497,7 +497,7 @@ var CLIENTE = {
       }
     },
     "JUE": {
-      "Press inclinado en multipower": {
+      "Press inclinado con mancuernas": {
         "1": [
           "45x12",
           "55x8"
@@ -1739,12 +1739,12 @@ var CLIENTE = {
       "titulo": "JUEVES — PECHO · HOMBRO · TRÍCEPS",
       "ejercicios": [
         {
-          "nombre": "Press inclinado en multipower",
+          "nombre": "Press inclinado con mancuernas",
           "reps": [
             "6",
             "8"
           ],
-          "video": "https://youtube.com/shorts/EXTwFezH_tQ"
+          "nuevo": true
         },
         {
           "nombre": "Peck deck (aperturas pecho)",
@@ -2372,6 +2372,10 @@ var CLIENTE = {
       [
         "🦵 Pierna",
         "esta semana, descanso (isquio)"
+      ],
+      [
+        "🏋️ Jueves",
+        "press inclinado con mancuernas en lugar del multipower"
       ]
     ]
   },
@@ -2379,7 +2383,8 @@ var CLIENTE = {
     "LUN|Press banca inclinado": "Press inclinado en máquina",
     "JUE|Press francés": "Press francés en máquina",
     "VIE|Jalón al pecho agarre supino unilateral": "Jalón al pecho agarre supino unilateral en máquina",
-    "VIE|Pullover con cuerda": "Pullover unilateral en polea"
+    "VIE|Pullover con cuerda": "Pullover unilateral en polea",
+    "JUE|Press inclinado en multipower": "Press inclinado con mancuernas"
   },
   "alternativas": {
     "arroz": [
