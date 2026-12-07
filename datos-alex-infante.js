@@ -386,61 +386,49 @@ var CLIENTE = {
       "color": "#6fd0ff",
       "cc": "#6fd0ff",
       "chip": "D1 · Push",
-      "titulo": "LUNES — PUSH · PECHO · HOMBRO · TRÍCEPS + ABS",
+      "titulo": "LUNES — PUSH · PECHO · HOMBRO · TRÍCEPS",
       "ejercicios": [
         {
-          "nombre": "Press superior inclinado mancuernas",
-          "series": 3,
-          "reps": ["8","10","12"],
-          "video": "https://youtube.com/shorts/CQNf8D024uI"
-        },
-        {
           "nombre": "Press máquina pecho plano",
-          "series": 3,
-          "reps": ["6","8","10"],
+          "series": 2,
+          "reps": ["6","8"],
           "video": "https://youtube.com/shorts/A7hGOJQTpq0"
         },
         {
-          "nombre": "Pec Deck",
-          "series": 3,
-          "reps": ["10","10","12"],
+          "nombre": "Press máquina pecho inclinado",
+          "series": 2,
+          "reps": ["6","8"],
+          "video": "https://youtube.com/shorts/MlLOzsUSZZg"
+        },
+        {
+          "nombre": "Pec Deck (aperturas)",
+          "series": 2,
+          "reps": ["6","8"],
           "video": "https://youtube.com/shorts/rfVptEGJOsU"
         },
         {
-          "nombre": "Press militar máquina",
-          "series": 3,
-          "reps": ["6","8","8"],
+          "nombre": "Press militar en máquina",
+          "series": 2,
+          "reps": ["6","8"],
           "video": "https://youtube.com/shorts/1UzJs7-v4Hk"
         },
         {
           "nombre": "Elevaciones laterales mancuernas",
-          "series": 3,
-          "reps": ["10","10","12"],
+          "series": 2,
+          "reps": ["6","8"],
           "video": "https://youtube.com/shorts/QgpNsybiDoE"
         },
         {
-          "nombre": "Extensión tríceps polea barra recta",
-          "series": 3,
-          "reps": ["10","10","12"],
-          "video": "https://youtube.com/shorts/ZRmZSdrir5I"
-        },
-        {
-          "nombre": "Tríceps katana unilateral",
-          "series": 3,
-          "reps": ["12","10","10"],
-          "video": "https://www.youtube.com/results?search_query=triceps+katana+polea+unilateral+tutorial"
-        },
-        {
-          "nombre": "Crunch abdominales en máquina",
-          "series": 3,
-          "reps": ["12","10","10"],
-          "video": "https://youtube.com/shorts/9UA6L8ADUfI"
-        },
-        {
-          "nombre": "Oblicuo de lado colgado en barra",
+          "nombre": "Tríceps katana unilateral en polea",
           "series": 2,
-          "reps": ["10","10"],
-          "video": "https://youtube.com/shorts/XDk_-I6OrcI"
+          "reps": ["6","8"],
+          "video": "https://youtube.com/shorts/HNH6a33SZB0"
+        },
+        {
+          "nombre": "Extensión tríceps polea barra recta",
+          "series": 2,
+          "reps": ["6","8"],
+          "video": "https://youtube.com/shorts/jDEmN9FwS1U"
         }
       ]
     },
@@ -454,38 +442,38 @@ var CLIENTE = {
       "ejercicios": [
         {
           "nombre": "Jalón al pecho agarre prono",
-          "series": 3,
-          "reps": ["6","8","10"],
+          "series": 2,
+          "reps": ["10","12"],
           "video": "https://youtube.com/shorts/ON-RH5nYzcU"
         },
         {
-          "nombre": "Remo unilateral en polea con banco",
-          "series": 3,
-          "reps": ["6","8","10"],
-          "video": "https://www.youtube.com/results?search_query=remo+unilateral+polea+banco+espalda+tutorial"
+          "nombre": "Remo en T",
+          "series": 2,
+          "reps": ["6","8"],
+          "video": "https://youtube.com/shorts/RsQUTVBL25E"
         },
         {
-          "nombre": "Jalón al pecho agarre cerrado",
-          "series": 3,
-          "reps": ["8","10","10"],
-          "video": "https://youtube.com/shorts/mtyPkNukKKE"
+          "nombre": "Jalón en máquina unilateral",
+          "series": 2,
+          "reps": ["10","12"],
+          "video": "https://youtube.com/shorts/X5e1dC0bRIk"
         },
         {
           "nombre": "Pullover en polea",
-          "series": 3,
-          "reps": ["10","10","12"],
+          "series": 2,
+          "reps": ["6","8"],
           "video": "https://youtube.com/shorts/0CMRVXlo80c"
         },
         {
           "nombre": "Curl predicador máquina",
-          "series": 3,
-          "reps": ["8","10","10"],
+          "series": 2,
+          "reps": ["6","8"],
           "video": "https://youtube.com/shorts/zk8JJELT6dE"
         },
         {
-          "nombre": "Curl martillo mancuernas",
-          "series": 3,
-          "reps": ["8","10","10"],
+          "nombre": "Curl martillo",
+          "series": 2,
+          "reps": ["6","8"],
           "video": "https://youtube.com/shorts/pYziGLf2EsA"
         }
       ]
@@ -496,67 +484,43 @@ var CLIENTE = {
       "color": "#4caf50",
       "cc": "#4caf50",
       "chip": "D3 · Pierna",
-      "titulo": "MIÉRCOLES — PIERNA COMPLETA + ABS",
+      "titulo": "MIÉRCOLES — PIERNA COMPLETA",
       "ejercicios": [
         {
           "nombre": "Sentadilla Hack en máquina",
-          "series": 3,
-          "reps": ["6","8","10"],
+          "series": 2,
+          "reps": ["6","8"],
           "video": "https://youtube.com/shorts/Gmq0SBcaZz4"
         },
         {
-          "nombre": "Prensa inclinada",
-          "series": 3,
-          "reps": ["8","10","12"],
+          "nombre": "Prensa de piernas (leg press)",
+          "series": 2,
+          "reps": ["6","8"],
           "video": "https://youtube.com/shorts/B2T2F2pa-co"
         },
         {
-          "nombre": "Sentadilla búlgara",
-          "series": 3,
-          "reps": ["10","12","12"],
-          "video": "https://youtube.com/shorts/I8Qlppfsf6A"
-        },
-        {
           "nombre": "Extensión de cuádriceps en máquina",
-          "series": 3,
-          "reps": ["10","12","15"],
+          "series": 2,
+          "reps": ["6","8"],
           "video": "https://youtube.com/shorts/lUaVtil2FHc"
         },
         {
-          "nombre": "Curl femoral sentado",
-          "series": 3,
-          "reps": ["8","10","12"],
+          "nombre": "Isquiotibiales sentado en máquina",
+          "series": 2,
+          "reps": ["6","8"],
           "video": "https://youtube.com/shorts/p1jzT2MUGvk"
         },
         {
-          "nombre": "Abductor en máquina",
-          "series": 3,
-          "reps": ["12","12","15"],
-          "video": "https://www.youtube.com/results?search_query=abductor+maquina+tutorial"
-        },
-        {
-          "nombre": "Aductor en máquina",
-          "series": 3,
-          "reps": ["12","12","15"],
-          "video": "https://www.youtube.com/results?search_query=aductor+maquina+tutorial"
-        },
-        {
-          "nombre": "Gemelo en máquina sentado",
-          "series": 3,
-          "reps": ["15","12","10"],
-          "video": "https://youtube.com/shorts/mwqmUDZINrQ"
-        },
-        {
-          "nombre": "Crunch abdominales en máquina",
-          "series": 3,
-          "reps": ["12","10","10"],
-          "video": "https://youtube.com/shorts/9UA6L8ADUfI"
-        },
-        {
-          "nombre": "Oblicuo de lado colgado en barra",
+          "nombre": "Abductor de glúteo en máquina",
           "series": 2,
-          "reps": ["10","10"],
-          "video": "https://youtube.com/shorts/XDk_-I6OrcI"
+          "reps": ["6","8"],
+          "video": "https://youtube.com/shorts/-8GDbWX1MQo"
+        },
+        {
+          "nombre": "Gemelo en máquina",
+          "series": 2,
+          "reps": ["8","9"],
+          "video": "https://youtube.com/shorts/mwqmUDZINrQ"
         }
       ]
     },
@@ -566,55 +530,49 @@ var CLIENTE = {
       "color": "#b39ddb",
       "cc": "#b39ddb",
       "chip": "D4 · Push",
-      "titulo": "JUEVES — PUSH · PECHO · HOMBRO · TRÍCEPS + ABS",
+      "titulo": "JUEVES — PUSH · PECHO · HOMBRO · TRÍCEPS",
       "ejercicios": [
         {
-          "nombre": "Press inclinado en multipower",
-          "series": 3,
-          "reps": ["6","8","8"],
-          "video": "https://youtube.com/shorts/EXTwFezH_tQ"
+          "nombre": "Press máquina pecho plano",
+          "series": 2,
+          "reps": ["6","8"],
+          "video": "https://youtube.com/shorts/A7hGOJQTpq0"
         },
         {
-          "nombre": "Cruces en polea baja pecho inferior",
-          "series": 3,
-          "reps": ["10","10","12"],
-          "video": "https://youtube.com/shorts/JZ6oKKEY2NY"
+          "nombre": "Press máquina pecho inclinado",
+          "series": 2,
+          "reps": ["6","8"],
+          "video": "https://youtube.com/shorts/MlLOzsUSZZg"
         },
         {
-          "nombre": "Press militar con mancuernas",
-          "series": 3,
-          "reps": ["6","8","10"],
-          "video": "https://youtube.com/shorts/cNBXWUd9e_8"
+          "nombre": "Pec Deck (aperturas)",
+          "series": 2,
+          "reps": ["6","8"],
+          "video": "https://youtube.com/shorts/rfVptEGJOsU"
         },
         {
-          "nombre": "Elevación lateral unilateral en polea",
-          "series": 3,
-          "reps": ["8","10","10"],
-          "video": "https://youtube.com/shorts/YnKUoDiszTY"
+          "nombre": "Press militar en máquina",
+          "series": 2,
+          "reps": ["6","8"],
+          "video": "https://youtube.com/shorts/1UzJs7-v4Hk"
         },
         {
-          "nombre": "Pájaros en polea unilateral hombro posterior",
-          "series": 3,
-          "reps": ["8","10","12"],
-          "video": "https://www.youtube.com/results?search_query=pajaros+polea+unilateral+hombro+posterior+tutorial"
+          "nombre": "Elevaciones laterales mancuernas",
+          "series": 2,
+          "reps": ["6","8"],
+          "video": "https://youtube.com/shorts/QgpNsybiDoE"
         },
         {
-          "nombre": "Extensión tríceps por encima cabeza unilateral polea",
-          "series": 3,
-          "reps": ["10","10","12"],
+          "nombre": "Tríceps katana unilateral en polea",
+          "series": 2,
+          "reps": ["6","8"],
           "video": "https://youtube.com/shorts/HNH6a33SZB0"
         },
         {
-          "nombre": "Crunch abdominales en máquina",
-          "series": 3,
-          "reps": ["12","10","10"],
-          "video": "https://youtube.com/shorts/9UA6L8ADUfI"
-        },
-        {
-          "nombre": "Oblicuo de lado colgado en barra",
+          "nombre": "Extensión tríceps polea barra recta",
           "series": 2,
-          "reps": ["10","10"],
-          "video": "https://youtube.com/shorts/XDk_-I6OrcI"
+          "reps": ["6","8"],
+          "video": "https://youtube.com/shorts/jDEmN9FwS1U"
         }
       ]
     },
@@ -623,45 +581,44 @@ var CLIENTE = {
       "emoji": "🟠",
       "color": "#ffb74d",
       "cc": "#ffb74d",
-      "chip": "D5 · Pull ½",
-      "titulo": "VIERNES — PULL MEDIA SESIÓN · ESPALDA · BÍCEPS + ABS",
-      "esMedia": true,
+      "chip": "D5 · Pull",
+      "titulo": "VIERNES — PULL · ESPALDA · BÍCEPS",
       "ejercicios": [
+        {
+          "nombre": "Jalón al pecho agarre prono",
+          "series": 2,
+          "reps": ["10","12"],
+          "video": "https://youtube.com/shorts/ON-RH5nYzcU"
+        },
+        {
+          "nombre": "Remo en T",
+          "series": 2,
+          "reps": ["6","8"],
+          "video": "https://youtube.com/shorts/RsQUTVBL25E"
+        },
         {
           "nombre": "Jalón en máquina unilateral",
           "series": 2,
-          "reps": ["8","10"],
+          "reps": ["10","12"],
           "video": "https://youtube.com/shorts/X5e1dC0bRIk"
         },
         {
-          "nombre": "Remo bajo máquina",
+          "nombre": "Pullover en polea",
           "series": 2,
-          "reps": ["8","10"],
-          "video": "https://www.youtube.com/results?search_query=remo+bajo+maquina+espalda+tutorial"
+          "reps": ["6","8"],
+          "video": "https://youtube.com/shorts/0CMRVXlo80c"
         },
         {
-          "nombre": "Curl predicador máquina codos apoyados",
+          "nombre": "Curl predicador máquina",
           "series": 2,
-          "reps": ["8","10"],
+          "reps": ["6","8"],
           "video": "https://youtube.com/shorts/zk8JJELT6dE"
         },
         {
-          "nombre": "Curl de bíceps en polea arriba unilateral",
+          "nombre": "Curl martillo",
           "series": 2,
-          "reps": ["8","10"],
-          "video": "https://www.youtube.com/results?search_query=curl+biceps+polea+alta+unilateral+tutorial"
-        },
-        {
-          "nombre": "Crunch abdominales en máquina",
-          "series": 2,
-          "reps": ["12","10"],
-          "video": "https://youtube.com/shorts/9UA6L8ADUfI"
-        },
-        {
-          "nombre": "Oblicuo de lado colgado en barra",
-          "series": 2,
-          "reps": ["10","10"],
-          "video": "https://youtube.com/shorts/XDk_-I6OrcI"
+          "reps": ["6","8"],
+          "video": "https://youtube.com/shorts/pYziGLf2EsA"
         }
       ]
     }
