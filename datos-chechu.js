@@ -1744,6 +1744,7 @@ var CLIENTE = {
             "6",
             "8"
           ],
+          "video": "https://youtube.com/shorts/CQNf8D024uI",
           "nuevo": true
         },
         {
