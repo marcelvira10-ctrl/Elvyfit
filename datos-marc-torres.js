@@ -89,6 +89,10 @@ var CLIENTE = {
         "3": [
           "50x10",
           "50x8"
+        ],
+        "4": [
+          "50x8",
+          "52.5x7"
         ]
       },
       "Jalón al pecho agarre neutro": {
@@ -103,6 +107,10 @@ var CLIENTE = {
         "3": [
           "60x9",
           "55x8"
+        ],
+        "4": [
+          "60x9",
+          "55x7"
         ]
       },
       "Remo en T": {
@@ -117,6 +125,10 @@ var CLIENTE = {
         "3": [
           "65x8",
           "55x9"
+        ],
+        "4": [
+          "65x9",
+          "60x9"
         ]
       },
       "Elevaciones laterales con mancuernas": {
@@ -285,6 +297,10 @@ var CLIENTE = {
         "3": [
           "30x11",
           "35x5"
+        ],
+        "4": [
+          "35x8",
+          "35x7"
         ]
       },
       "Remo bajo en máquina": {
@@ -299,6 +315,10 @@ var CLIENTE = {
         "3": [
           "55x6",
           "45x11"
+        ],
+        "4": [
+          "50x8",
+          "55x6"
         ]
       },
       "Elevaciones laterales en polea": {
@@ -312,6 +332,10 @@ var CLIENTE = {
         ],
         "3": [
           "7.5x7"
+        ],
+        "4": [
+          "9x8",
+          "7.5x9"
         ]
       },
       "Curl de bíceps con codos apoyados (banco Scott)": {
@@ -326,6 +350,10 @@ var CLIENTE = {
         "3": [
           "15x7",
           "12.5x9"
+        ],
+        "4": [
+          "15x8",
+          "15x8"
         ]
       },
       "Crunch abdominal en máquina (superserie)": {
@@ -340,6 +368,10 @@ var CLIENTE = {
         "3": [
           "50x9",
           "55x9"
+        ],
+        "4": [
+          "55x10",
+          "55x9"
         ]
       },
       "Peck deck (aperturas pecho)": {
@@ -350,6 +382,16 @@ var CLIENTE = {
         "3": [
           "32x7",
           "25x9"
+        ],
+        "4": [
+          "32x8",
+          "25x10"
+        ]
+      },
+      "Extensión de tríceps por encima de la cabeza unilateral en polea": {
+        "4": [
+          "20x8",
+          "22.5x8"
         ]
       }
     },
@@ -366,6 +408,10 @@ var CLIENTE = {
         "3": [
           "45x6",
           "40x8"
+        ],
+        "4": [
+          "50x7",
+          "45x10"
         ]
       },
       "Prensa de piernas": {
@@ -380,6 +426,10 @@ var CLIENTE = {
         "3": [
           "90x9",
           "80x10"
+        ],
+        "4": [
+          "100x6",
+          "90x8"
         ]
       },
       "Extensión de cuádriceps en máquina": {
@@ -394,6 +444,10 @@ var CLIENTE = {
         "3": [
           "45x7",
           "40x9"
+        ],
+        "4": [
+          "45x8",
+          "50x7"
         ]
       },
       "Curl femoral sentado en máquina": {
@@ -408,6 +462,10 @@ var CLIENTE = {
         "3": [
           "45x6",
           "40x8"
+        ],
+        "4": [
+          "50x7",
+          "45x8"
         ]
       },
       "Abductor en máquina (triserie 1/3)": {
@@ -422,6 +480,10 @@ var CLIENTE = {
         "3": [
           "73x8",
           "66x10"
+        ],
+        "4": [
+          "80x7",
+          "73x9"
         ]
       },
       "Aductor en máquina (triserie 2/3)": {
@@ -436,6 +498,10 @@ var CLIENTE = {
         "3": [
           "73x9",
           "66x10"
+        ],
+        "4": [
+          "80x8",
+          "73x9"
         ]
       },
       "Gemelo sentado en máquina (triserie 3/3)": {
@@ -450,13 +516,18 @@ var CLIENTE = {
         "3": [
           "40x8",
           "35x8"
+        ],
+        "4": [
+          "45x6",
+          "40x8"
         ]
       }
     },
     "pesoCorporal": {
       "1": "91",
       "2": "90.5",
-      "3": "90.3"
+      "3": "90.3",
+      "4": "90"
     },
     "pasosSemana": {
       "1": 8200
