@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="robots" content="noindex"/>
+  <title>Asesoría Elvyfit – Plan inicial 87€</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{
+      --black:#0a0a0a;--dark:#111111;--card:#181818;--border:#242424;
+      --red:#e8151a;--cyan:#29d4f5;--white:#f5f5f5;--muted:#888;
+    }
+    html{scroll-behavior:smooth}
+    body{background:var(--black);color:var(--white);font-family:'Inter',sans-serif;font-size:16px;line-height:1.6;overflow-x:hidden}
+
+    /* HERO */
+    .hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;overflow:hidden}
+    .hero-bg{
+      position:absolute;inset:0;
+      background:url('img/plan87-hero.jpg') center 30%/cover no-repeat;
+      filter:brightness(0.22) saturate(0.8);
+    }
+    .hero-overlay{
+      position:absolute;inset:0;
+      background:linear-gradient(to top,var(--black) 0%,rgba(0,0,0,0.55) 60%,transparent 100%);
+    }
+    .hero-content{position:relative;z-index:2;padding:80px 6vw 70px;max-width:900px}
+    .hero-eyebrow{font-size:11px;font-weight:600;letter-spacing:.25em;text-transform:uppercase;color:var(--cyan);margin-bottom:20px}
+    .hero-title{
+      font-family:'Bebas Neue',sans-serif;
+      font-size:clamp(60px,10vw,120px);
+      line-height:.92;
+      margin-bottom:28px;
+      text-shadow: 3px 3px 20px rgba(0,0,0,0.9), 0 0 60px rgba(0,0,0,0.8);
+    }
+    .hero-title .line1{color:#ffffff}
+    .hero-title .line2{color:var(--cyan); -webkit-text-stroke:1px var(--cyan)}
+    .hero-title .line3{
+      color:var(--red);
+      -webkit-text-stroke:1px #ff3030;
+      text-shadow: 2px 2px 0 #000, 4px 4px 20px rgba(232,21,26,0.5);
+    }
+    .hero-sub{font-size:clamp(15px,1.8vw,18px);color:#ddd;max-width:520px;margin-bottom:36px;font-weight:300;text-shadow:1px 1px 6px rgba(0,0,0,0.9)}
+    .hero-cta{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;padding:18px 36px;text-decoration:none;transition:background .2s}
+    .hero-cta:hover{background:#c8111a}
+
+    /* STATS */
+    .stats{display:flex;justify-content:center;background:var(--card);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+    .stat{flex:1;text-align:center;padding:28px 16px;border-right:1px solid var(--border)}
+    .stat:last-child{border-right:none}
+    .stat-num{font-family:'Bebas Neue',sans-serif;font-size:42px;color:var(--cyan);line-height:1}
+    .stat-label{font-size:11px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+
+    /* SECTIONS */
+    .section{padding:100px 6vw}
+    .section-inner{max-width:1100px;margin:0 auto}
+    .section-tag{font-size:11px;font-weight:600;letter-spacing:.25em;text-transform:uppercase;color:var(--red);margin-bottom:16px}
+    .section-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(38px,5vw,64px);line-height:1;margin-bottom:20px}
+    .section-title .cyan{color:var(--cyan)}
+    .section-desc{font-size:16px;color:#bbb;max-width:560px;font-weight:300}
+
+    /* PILLARS */
+    .pillars{background:var(--dark)}
+    .pillars-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-top:64px}
+    .pillar{background:var(--card);padding:44px 40px;border:1px solid var(--border);transition:border-color .2s}
+    .pillar:hover{border-color:var(--cyan)}
+    .pillar-icon{font-size:36px;margin-bottom:18px}
+    .pillar-title{font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:.04em;margin-bottom:12px}
+    .pillar-body{font-size:14px;color:#999;line-height:1.8}
+    .pillar-list{list-style:none;margin-top:16px}
+    .pillar-list li{font-size:13px;color:#bbb;padding:6px 0;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:10px}
+    .pillar-list li::before{content:'';width:6px;height:6px;background:var(--cyan);flex-shrink:0}
+
+    /* FEATURE ROWS */
+    .feature{background:var(--black)}
+    .feature-row{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;margin-top:80px}
+    .feature-row.reverse{direction:rtl}
+    .feature-row.reverse>*{direction:ltr}
+    .feature-photo{position:relative;aspect-ratio:4/5;overflow:hidden}
+    .feature-photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(15%);transition:filter .4s}
+    .feature-photo:hover img{filter:grayscale(0%)}
+    .feature-photo::after{content:'';position:absolute;inset:0;border:2px solid var(--cyan);transform:translate(10px,10px);pointer-events:none}
+    .feature-text .section-tag{margin-bottom:12px}
+    .feature-text h3{font-family:'Bebas Neue',sans-serif;font-size:clamp(32px,4vw,52px);line-height:1;margin-bottom:20px}
+    .feature-text p{font-size:14px;color:#aaa;margin-bottom:20px;line-height:1.85}
+    .feature-list{list-style:none}
+    .feature-list li{font-size:13px;color:#ccc;padding:10px 0;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;gap:12px}
+    .feature-list li .dot{width:8px;height:8px;border:2px solid var(--red);border-radius:50%;flex-shrink:0;margin-top:5px}
+    .highlight-line{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:13px;padding:6px 14px;letter-spacing:.05em;margin-top:20px}
+
+    /* TRANSFORMATION (before/after full-width) */
+    .transform-section{
+      position:relative;min-height:600px;display:flex;align-items:center;overflow:hidden;
+    }
+    .transform-bg{
+      position:absolute;inset:0;
+      background:url('img/plan87-hero.jpg') center/cover no-repeat;
+      filter:brightness(0.18) saturate(0.7);
+    }
+    .transform-overlay{
+      position:absolute;inset:0;
+      background:linear-gradient(135deg,rgba(0,0,0,0.92) 40%,rgba(232,21,26,0.08) 100%);
+    }
+    .transform-content{
+      position:relative;z-index:2;max-width:1100px;margin:0 auto;padding:100px 6vw;
+      display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;
+    }
+    .transform-quote{font-family:'Bebas Neue',sans-serif;font-size:clamp(36px,5vw,72px);line-height:1.05}
+    .transform-quote .accent{color:var(--cyan)}
+    .transform-quote-source{font-size:12px;color:var(--muted);margin-top:16px;letter-spacing:.15em;text-transform:uppercase}
+    .transform-body p{font-size:16px;color:#aaa;line-height:1.85;margin-bottom:16px;font-weight:300}
+    .transform-body strong{color:var(--white);font-weight:600}
+
+    /* BEACH BANNER */
+    .beach-banner{
+      position:relative;height:500px;overflow:hidden;display:flex;align-items:center;justify-content:center;
+    }
+    .beach-bg{
+      position:absolute;inset:0;
+      background:url('img/plan87-hero.jpg') center 20%/cover no-repeat;
+      filter:brightness(0.35) saturate(0.9);
+    }
+    .beach-overlay{
+      position:absolute;inset:0;
+      background:linear-gradient(to bottom,rgba(0,0,0,0.3) 0%,rgba(0,0,0,0.85) 100%);
+    }
+    .beach-content{position:relative;z-index:2;text-align:center;padding:40px 6vw}
+    .beach-content h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(40px,7vw,90px);line-height:1;margin-bottom:16px}
+    .beach-content h2 .cyan{color:var(--cyan)}
+    .beach-content h2 .red{color:var(--red)}
+    .beach-content p{font-size:16px;color:#ccc;font-weight:300;max-width:500px;margin:0 auto 32px}
+    .beach-cta{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;padding:18px 40px;text-decoration:none;transition:background .2s}
+    .beach-cta:hover{background:#c8111a}
+
+    /* PROCESS */
+    .process{background:var(--dark)}
+    .steps-list{margin-top:64px}
+    .step{display:grid;grid-template-columns:80px 1fr;gap:32px;padding:40px 0;border-bottom:1px solid var(--border);align-items:start}
+    .step-num{font-family:'Bebas Neue',sans-serif;font-size:56px;color:var(--border);line-height:1}
+    .step-title{font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:.04em;margin-bottom:8px}
+    .step-body{font-size:14px;color:#999;line-height:1.8}
+
+    /* PRICING */
+    .pricing{background:var(--black)}
+    .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:64px}
+    .plan{background:var(--card);border:1px solid var(--border);padding:48px 36px;position:relative;transition:border-color .2s,transform .2s}
+    .plan:hover{border-color:var(--cyan);transform:translateY(-4px)}
+    .plan.featured{border-color:var(--red);background:#1a0d0d}
+    .plan-badge{position:absolute;top:-1px;right:28px;background:var(--red);color:#fff;font-size:10px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;padding:5px 12px}
+    .plan-duration{font-size:11px;font-weight:700;letter-spacing:.25em;text-transform:uppercase;color:var(--cyan);margin-bottom:16px}
+    .plan-price{font-family:'Bebas Neue',sans-serif;font-size:72px;line-height:1}
+    .plan-price sup{font-size:28px;vertical-align:top;margin-top:14px;display:inline-block}
+    .plan-weeks{font-size:12px;color:var(--muted);margin-bottom:32px}
+    .plan-features{list-style:none}
+    .plan-features li{font-size:13px;color:#bbb;padding:8px 0;border-bottom:1px solid var(--border);display:flex;gap:10px;align-items:center}
+    .plan-features li::before{content:'✓';color:var(--cyan);font-weight:700;font-size:12px}
+    .plan-cta{display:block;text-align:center;margin-top:32px;padding:14px;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border:1px solid var(--white);color:var(--white);transition:background .2s,border-color .2s}
+    .plan-cta:hover,.plan.featured .plan-cta{background:var(--red);border-color:var(--red)}
+
+    /* WHY */
+    .why{background:var(--dark)}
+    .why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;margin-top:64px}
+    .why-card{background:var(--card);border:1px solid var(--border);padding:36px 32px}
+    .why-card h4{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:.04em;margin-bottom:10px;color:var(--cyan)}
+    .why-card p{font-size:13px;color:#999;line-height:1.8}
+
+    /* CTA FINAL */
+    .cta-final{background:var(--red);text-align:center;padding:100px 6vw}
+    .cta-final h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(40px,6vw,80px);color:#fff;line-height:1;margin-bottom:20px}
+    .cta-final p{font-size:16px;color:rgba(255,255,255,.75);max-width:480px;margin:0 auto 36px;font-weight:300}
+    .cta-final a{display:inline-block;background:#fff;color:var(--red);font-weight:800;font-size:14px;letter-spacing:.1em;text-transform:uppercase;padding:18px 40px;text-decoration:none;transition:opacity .2s}
+    .cta-final a:hover{opacity:.9}
+
+    /* CONTACT */
+    .contact{background:var(--dark);padding:60px 6vw}
+    .contact-inner{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:32px}
+    .contact-brand{font-family:'Bebas Neue',sans-serif;font-size:36px;letter-spacing:.08em}
+    .contact-brand span{color:var(--cyan)}
+    .contact-links{display:flex;flex-direction:column;gap:8px}
+    .contact-links a{font-size:13px;color:#bbb;text-decoration:none;display:flex;align-items:center;gap:10px;transition:color .2s}
+    .contact-links a:hover{color:var(--cyan)}
+
+    /* RESPONSIVE */
+    @media(max-width:768px){
+      .stats{flex-wrap:wrap}
+      .stat{flex:1 1 50%;border-bottom:1px solid var(--border)}
+      .pillars-grid{grid-template-columns:1fr}
+      .feature-row,.feature-row.reverse{grid-template-columns:1fr;direction:ltr;gap:40px}
+      .feature-photo{aspect-ratio:3/2}
+      .plans{grid-template-columns:1fr}
+      .why-grid{grid-template-columns:1fr}
+      .transform-content{grid-template-columns:1fr;gap:40px;padding:60px 6vw}
+      .step{grid-template-columns:56px 1fr}
+    }
+  
+    /* PLAN 87 */
+    .plans.single{grid-template-columns:1fr;max-width:520px;margin-left:auto;margin-right:auto}
+    .plan.entry{border-color:var(--cyan)}
+    .plan.entry .plan-badge{background:var(--cyan);color:#000}
+    .plan-features li.no{color:#666;text-decoration:line-through}
+    .plan-features li.no::before{content:'✕';color:#666}
+    .plan.entry .plan-cta{background:var(--cyan);border-color:var(--cyan);color:#000}
+    .plan.entry .plan-cta:hover{background:#1fb8d6;border-color:#1fb8d6}
+    .upsell{max-width:520px;margin:28px auto 0;font-size:13px;color:var(--muted);text-align:center;line-height:1.7}
+    .upsell a{color:var(--cyan)}
+  </style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Asesoría Online · Elvyfit · @elvyfit9</p>
+    <h1 class="hero-title">
+      <span class="line1">TU PLAN<br></span>
+      <span class="line2">PERSONALIZADO<br></span>
+      <span class="line3">SIN SEGUIMIENTO</span>
+    </h1>
+    <p class="hero-sub">Entrenamiento y nutrición diseñados para ti, con el mismo método que uso con mis clientes. Te lo entrego todo y lo ejecutas tú a tu ritmo.</p>
+    <a href="#plan" class="hero-cta">Ver el plan →</a>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Personalizado</div></div>
+  <div class="stat"><div class="stat-num">1</div><div class="stat-label">Pago único</div></div>
+  <div class="stat"><div class="stat-num">87€</div><div class="stat-label">Sin cuotas</div></div>
+</div>
+
+<section class="section pricing" id="plan">
+  <div class="section-inner">
+    <p class="section-tag">Inversión</p>
+    <h2 class="section-title">PLAN<br><span class="cyan">INICIAL</span></h2>
+    <p class="section-desc">Para quien quiere empezar con un plan hecho a su medida y se ve capaz de seguirlo por su cuenta.</p>
+    <div class="plans single">
+      <div class="plan entry">
+        <div class="plan-badge">Acceso inicial</div>
+        <div class="plan-duration">Plan único</div>
+        <div class="plan-price"><sup>€</sup>87</div>
+        <div class="plan-weeks">Pago único, sin seguimiento</div>
+        <ul class="plan-features">
+          <li>Entrenamiento 100% personalizado</li>
+          <li>Nutrición estratégica</li>
+          <li>Vídeos de ejecución de los ejercicios</li>
+          <li>Excel para registrar tu progreso</li>
+          <li class="no">Seguimiento y ajustes del plan</li>
+          <li class="no">Contacto diario por WhatsApp</li>
+          <li class="no">Videollamadas</li>
+        </ul>
+        <a href="https://wa.me/34640064383?text=Hola%20Marc!%20Quiero%20el%20plan%20inicial%20de%2087%E2%82%AC" class="plan-cta">Lo quiero →</a>
+      </div>
+    </div>
+    <p class="upsell">¿Prefieres que te revise y ajuste el plan cada semana? Mira los <a href="COMO_TRABAJO.html#planes">planes con seguimiento</a>.</p>
+  </div>
+</section>
+
+<section class="section process">
+  <div class="section-inner">
+    <p class="section-tag">Cómo funciona</p>
+    <h2 class="section-title">3 PASOS Y<br><span class="cyan">A ENTRENAR</span></h2>
+    <div class="steps-list">
+      <div class="step"><div class="step-num">01</div><div><div class="step-title">ME ESCRIBES Y PAGAS</div><p class="step-body">Pago único de 87 € por Bizum o transferencia.</p></div></div>
+      <div class="step"><div class="step-num">02</div><div><div class="step-title">RELLENAS EL CUESTIONARIO</div><p class="step-body">Tu objetivo, tu nivel, tus horarios, lo que comes y el material que tienes.</p></div></div>
+      <div class="step"><div class="step-num">03</div><div><div class="step-title">RECIBES TU PLAN</div><p class="step-body">Entreno, nutrición, vídeos y Excel de seguimiento. A partir de ahí lo ejecutas tú.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="contact">
+  <div class="contact-inner">
+    <div>
+      <div class="contact-brand">ELVY<span>FIT</span></div>
+      <p style="font-size:12px;color:var(--muted);margin-top:6px;">Tu cuerpo es tu mayor inversión.</p>
+    </div>
+    <div class="contact-links">
+      <a href="https://wa.me/34640064383"><span>📱</span> +34 640 064 383</a>
+      <a href="mailto:elvyfit.bcn@gmail.com"><span>✉️</span> elvyfit.bcn@gmail.com</a>
+      <a href="https://instagram.com/elvyfit9" target="_blank"><span>📸</span> @elvyfit9 — Instagram</a>
+      <a href="https://tiktok.com/@elvyfit9" target="_blank"><span>🎵</span> @elvyfit9 — TikTok</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
