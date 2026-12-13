@@ -1623,6 +1623,14 @@ var CLIENTE = {
       {
         "fecha": "29/11",
         "texto": "Para romper el estancamiento del Día 2: jalón al pecho agarre prono 3 → 2 series (6 · 8 reps, RIR 0). Objetivo 77,6 × 7 en la 1ª. Dieta igual (2.950 kcal)."
+      },
+      {
+        "fecha": "13/12",
+        "texto": "Semana 14 (D1, D2 y pierna variante): semana floja, el miércoles se encontró mal. 69,4 kg (+1,0 en dos semanas; +2,4 desde el 22/11, el más alto de la recomposición). Fuerza −0,4 % (16 ejercicios: 4 suben, 7 igual, 5 bajan); subió peso antes de tiempo en militar (52,5×6), jalón cerrado (73,85×6) y predicador (50×6). Remo cumple 42,5×9. Hip thrust con otra carga (25 kg). 12.500 pasos de media. Desde la semana 10: fuerza +2,4 % en 25 ejercicios (18 suben) con +0,6 kg."
+      },
+      {
+        "fecha": "14/12",
+        "texto": "Semana 15: solo 3 días por trabajo → full body lunes, miércoles y viernes con el método BFIT (top set 6–8 al fallo + back-off 8–10 al fallo; pierna y laterales 3 series, resto 2). Lunes = viernes (A: sentadilla, hack, extensión, gemelo + 2 ejercicios por grupo); miércoles B (prensa y curl femoral tumbado + otros ejercicios). Dieta igual. Seguimiento con semanas sin límite (ve de la 14 a la 21)."
       }
     ]
   },
