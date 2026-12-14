@@ -119,7 +119,8 @@ var CLIENTE = {
           "95x9"
         ],
         "11": [
-          "95x10"
+          "95x10",
+          "95x9"
         ]
       },
       "Press inclinado en máquina": {
@@ -162,6 +163,10 @@ var CLIENTE = {
         "10": [
           "76x11",
           "76x11"
+        ],
+        "11": [
+          "80x10",
+          "80x10"
         ]
       },
       "Laterales mancuerna (banco inclinado atrás)": {
@@ -211,6 +216,11 @@ var CLIENTE = {
         "10": [
           "9x10",
           "9x9"
+        ],
+        "11": [
+          "10x7",
+          "10x7",
+          "10x7"
         ]
       },
       "Fondos con peso corporal (tríceps)": {
@@ -253,6 +263,10 @@ var CLIENTE = {
         "10": [
           "x10",
           "x9"
+        ],
+        "11": [
+          "x13",
+          "x10"
         ]
       },
       "Tríceps katana unilateral": {
@@ -295,6 +309,10 @@ var CLIENTE = {
         "10": [
           "4x9",
           "4x9"
+        ],
+        "11": [
+          "4x10",
+          "4x11"
         ]
       },
       "Curl mancuernas (banco inclinado atrás)": {
@@ -334,7 +352,12 @@ var CLIENTE = {
           "14x8"
         ],
         "10": [
-          "14x10"
+          "14x10",
+          "14x9"
+        ],
+        "11": [
+          "14x12",
+          "14x9"
         ]
       },
       "Dragon flag (abdominales)": {
@@ -366,6 +389,11 @@ var CLIENTE = {
           "9x",
           "9x",
           "8x"
+        ],
+        "11": [
+          "x10",
+          "x10",
+          "x9"
         ]
       }
     },
@@ -537,6 +565,10 @@ var CLIENTE = {
         "10": [
           "64x8",
           "64x7"
+        ],
+        "11": [
+          "27x10",
+          "32x6"
         ]
       },
       "Peck deck (aperturas pecho)": {
@@ -579,6 +611,10 @@ var CLIENTE = {
         "10": [
           "76x9",
           "76x9"
+        ],
+        "11": [
+          "76x10",
+          "76x8"
         ]
       },
       "Press militar con mancuernas": {
@@ -619,6 +655,10 @@ var CLIENTE = {
           "24x7"
         ],
         "10": [
+          "24x8",
+          "24x7"
+        ],
+        "11": [
           "24x8",
           "24x7"
         ]
@@ -673,6 +713,11 @@ var CLIENTE = {
           "4x12",
           "4x11",
           "4x9"
+        ],
+        "11": [
+          "4x11",
+          "4x11",
+          "4x9"
         ]
       },
       "Tríceps polea unilateral (muñequera)": {
@@ -714,6 +759,10 @@ var CLIENTE = {
         ],
         "10": [
           "6x8",
+          "6x8"
+        ],
+        "11": [
+          "6x9",
           "6x8"
         ]
       },
@@ -765,6 +814,11 @@ var CLIENTE = {
           "26x10",
           "26x9",
           "26x7"
+        ],
+        "11": [
+          "26x10",
+          "26x8",
+          "26x8"
         ]
       }
     },
@@ -1046,7 +1100,8 @@ var CLIENTE = {
       "7": "89.4",
       "8": "89.1",
       "9": "89",
-      "10": "88.8"
+      "10": "88.8",
+      "11": "88.5"
     },
     "pasosSemana": {
       "4": 9200,
