@@ -1789,8 +1789,7 @@ var CLIENTE = {
           ],
           "video": "https://youtube.com/shorts/wKvZvv58Cyg"
         }
-      ],
-      "aviso": "🦵 Esta semana NO hay pierna: descanso para que se recupere el isquio. Nada de jugar con dolor. Si en 7-10 días te sigue molestando al andar o al acelerar, avísame. Deja la semana sin apuntar."
+      ]
     },
     {
       "id": "JUE",
@@ -2431,10 +2430,6 @@ var CLIENTE = {
       [
         "🚶 Pasos",
         "9.500 al día, sí o sí"
-      ],
-      [
-        "🦵 Pierna",
-        "esta semana, descanso (isquio)"
       ],
       [
         "🏋️ Jueves",
