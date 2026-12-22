@@ -1738,12 +1738,13 @@ var CLIENTE = {
       "titulo": "MIÉRCOLES — PIERNA",
       "ejercicios": [
         {
-          "nombre": "Sentadilla multipower c/ almohadilla espalda",
+          "nombre": "Sentadilla hack en máquina",
           "reps": [
             "6",
             "8"
           ],
-          "video": "https://youtube.com/shorts/bz5YbHvJmCY"
+          "video": "https://youtube.com/shorts/Gmq0SBcaZz4",
+          "nuevo": true
         },
         {
           "nombre": "Prensa de piernas",
@@ -2437,7 +2438,7 @@ var CLIENTE = {
       ],
       [
         "🦵 Miércoles, pierna",
-        "prensa, extensión y femoral sentado; 2 series en todo menos la extensión (3)"
+        "sentadilla hack, prensa, extensión y femoral sentado; 2 series en todo menos la extensión (3)"
       ]
     ]
   },
