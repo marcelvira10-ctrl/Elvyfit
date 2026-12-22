@@ -1741,19 +1741,18 @@ var CLIENTE = {
           "nombre": "Sentadilla multipower c/ almohadilla espalda",
           "reps": [
             "6",
-            "8",
-            "9"
+            "8"
           ],
           "video": "https://youtube.com/shorts/bz5YbHvJmCY"
         },
         {
-          "nombre": "Búlgara unilateral (pierna en banco)",
+          "nombre": "Prensa de piernas",
           "reps": [
-            "8",
-            "10",
-            "10"
+            "6",
+            "8"
           ],
-          "video": "https://youtube.com/shorts/I8Qlppfsf6A"
+          "video": "https://youtube.com/shorts/B2T2F2pa-co",
+          "nuevo": true
         },
         {
           "nombre": "Extensión de cuádriceps en máquina",
@@ -1762,21 +1761,29 @@ var CLIENTE = {
             "8",
             "9"
           ],
-          "video": "https://youtube.com/shorts/lUaVtil2FHc"
+          "video": "https://youtube.com/shorts/lUaVtil2FHc",
+          "nuevo": true
         },
         {
-          "nombre": "Curl femoral tumbado",
+          "nombre": "Curl femoral sentado en máquina",
           "reps": [
             "8",
-            "10",
             "10"
           ],
-          "video": "https://youtube.com/shorts/wDaV9_SUPJM"
+          "video": "https://youtube.com/shorts/p1jzT2MUGvk",
+          "nuevo": true
+        },
+        {
+          "nombre": "Búlgara unilateral (pierna en banco)",
+          "reps": [
+            "8",
+            "10"
+          ],
+          "video": "https://youtube.com/shorts/I8Qlppfsf6A"
         },
         {
           "nombre": "Gemelo de pie en escalera (peso en mano)",
           "reps": [
-            "fallo",
             "fallo",
             "fallo"
           ],
@@ -2432,6 +2439,10 @@ var CLIENTE = {
       [
         "🏋️ Jueves",
         "press inclinado con mancuernas en lugar del multipower"
+      ],
+      [
+        "🦵 Miércoles, pierna",
+        "prensa, extensión y femoral sentado; 2 series en todo menos la extensión (3)"
       ]
     ]
   },
