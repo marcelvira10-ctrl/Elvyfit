@@ -105,6 +105,9 @@ main{background:#0a0a0a;min-height:72vh;}
 .ex-track-head{display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap;}
 .ex-track-name{font-size:14px;font-weight:700;color:#fff;}
 .ex-track-badge{font-size:10px;background:rgba(245,166,35,.15);color:var(--orange);padding:5px 9px;border-radius:4px;font-weight:700;}
+.ex-ult{font-size:12px;color:var(--light-gray);margin:-4px 0 10px;line-height:1.5;}
+.ex-ult::before{content:attr(data-s);color:var(--cyan);font-weight:700;margin-right:6px;}
+.ex-ult::after{content:attr(data-t);}
 .tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
 .tracker{border-collapse:collapse;font-size:10px;min-width:640px;}
 .tracker th{background:rgba(229,9,20,.12);color:var(--red);padding:6px 3px;text-align:center;font-weight:700;font-size:10px;border:1px solid var(--border);}
@@ -773,7 +776,23 @@ function semanasConDatos(){
   for(var i=1;document.getElementById('pc_'+i);i++){ var el=document.getElementById('pc_'+i); if(el&&el.value.trim()) w[i]=1; }
   return Object.keys(w).map(Number).sort(function(a,b){ return a-b; });
 }
+/* "Última vez" debajo de cada ejercicio: la última semana con algo apuntado (aunque esa semana ya no se vea en la tabla).
+   Va con CSS (data-s / data-t), sin texto dentro, para que la nube lea los ejercicios igual que siempre. */
+function ponUltima(){
+  document.querySelectorAll('.main-sec.s8 .ex-track').forEach(function(ex){
+    var rows=ex.querySelectorAll('tr[data-serie]'); if(!rows.length) return;
+    var NW=rows[0].querySelectorAll('.ik').length, W=0, txt=[], w;
+    function val(r,c,x){ var e=r.querySelectorAll(c)[x-1]; return e?e.value.trim():''; }
+    for(w=NW;w>=1&&!W;w--) rows.forEach(function(r){ if(val(r,'.ik',w)||val(r,'.ir',w)) W=w; });
+    var el=ex.querySelector('.ex-ult');
+    if(!W){ if(el) el.parentNode.removeChild(el); return; }
+    rows.forEach(function(r){ var k=val(r,'.ik',W), p=val(r,'.ir',W); if(k||p) txt.push(k&&p?k+'×'+p:(p?p+' reps':k+' kg')); });
+    if(!el){ el=document.createElement('div'); el.className='ex-ult'; var h=ex.querySelector('.ex-track-head'); if(!h) return; h.parentNode.insertBefore(el,h.nextSibling); }
+    el.setAttribute('data-s','Última vez · S'+W); el.setAttribute('data-t',txt.join(' · '));
+  });
+}
 function ponSemana(){
+  try{ ponUltima(); }catch(e){}
   var sel=document.getElementById('semEnvio'); if(!sel) return;
   var ws=semanasConDatos(), ant=sel.value, h='';
   if(!ws.length) ws=[1];
