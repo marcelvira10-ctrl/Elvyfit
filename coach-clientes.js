@@ -17,5 +17,6 @@ window.COACH_CLIENTES = [
   { slug: "alex-infante", nombre: "Alex Infante", planning: "PLANNING_ALEX_INFANTE_v3.html",     datos: "datos-alex-infante.js" },
   { slug: "gerard",       nombre: "Gerard",       planning: "PLANNING GERARD REGORDOSA-6.html",  datos: "datos-gerard.js" },
   { slug: "marc-torres",  nombre: "Marc Torres",  planning: "PLANNING_MARC_TORRES.html",         datos: "datos-marc-torres.js" },
-  { slug: "marc-ortega",  nombre: "Marc Ortega",  planning: "PLANNING_MARC_ORTEGA.html",         datos: "datos-marc-ortega.js" }
+  { slug: "marc-ortega",  nombre: "Marc Ortega",  planning: "PLANNING_MARC_ORTEGA.html",         datos: "datos-marc-ortega.js" },
+  { slug: "jan-estevez",  nombre: "Jan Estévez",  planning: "PLANNING_JAN_ESTEVEZ.html",         datos: "datos-jan-estevez.js" }
 ];
