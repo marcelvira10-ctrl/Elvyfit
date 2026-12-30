@@ -14,6 +14,8 @@ if (typeof ELVYFIT !== "undefined") {
   AL.esparrago = AL.esparrago || { n:"Espárragos verdes", p:2.2, c:2.0, g:0.2, crudo:true, ok:false, cat:"verdura" };
   AL.arroz_inflado = AL.arroz_inflado || { n:"Arroz inflado", p:6.0, c:84.0, g:1.5, crudo:false, ok:false, cat:"carbo" };
   AL.lomo_cerdo = AL.lomo_cerdo || { n:"Cinta de lomo de cerdo", p:21.0, c:0.0, g:5.0, crudo:true, ok:false, cat:"prote" };
+  AL.pavo_loncha = AL.pavo_loncha || { n:"Pechuga de pavo en lonchas", p:17.0, c:1.0, g:0.8, crudo:false, ok:false, cat:"prote" };
+  AL.atun = AL.atun || { n:"Atún al natural", p:25.0, c:0.0, g:1.0, crudo:false, ok:false, cat:"prote" };
 }
 
 var CLIENTE = {
@@ -41,7 +43,6 @@ var CLIENTE = {
   "lomo_cerdo": "Cinta de lomo de cerdo en filetes (Mercadona · sin la grasa del borde)",
   "tortas_arroz": "Tortitas de arroz (Hacendado · las normales)",
   "crema_arroz": "Crema de arroz (harina de arroz Hacendado · con agua)",
-  "isolate": "Proteína aislada Zumub 100% Whey Isolate",
   "manzana": "Manzana",
   "aove": "Aceite de oliva virgen extra (medido con cuchara)",
   "creatina": "Creatina monohidrato (la que ya tomas)",
@@ -74,6 +75,8 @@ var CLIENTE = {
   "avena": "Copos de avena",
   "datiles": "Dátiles (sin hueso)",
   "platano": "Plátano (pelado)",
+  "pavo_loncha": "Pechuga de pavo en lonchas (90 % de carne o más)",
+  "atun": "Atún al natural (lata, escurrido)",
   "leche": "Leche entera",
   "merluza": "Merluza (lomos o filetes · fresca o congelada)",
   "salmon": "Salmón fresco"
@@ -97,7 +100,15 @@ var CLIENTE = {
  "extraCompra": [
   [
    "Si haces la opción B del desayuno (por día)",
-   "75 g avena · 300 ml leche entera · 1 plátano · ½ scoop de isolate"
+   "75 g avena · 300 ml leche entera · 1 plátano · 150 g queso fresco batido 0 %"
+  ],
+  [
+   "Si haces la opción B de la merienda (por día)",
+   "2 latas pequeñas de atún al natural (112 g escurrido) · 70 g tortitas · 1 manzana"
+  ],
+  [
+   "Si haces la opción C de la merienda (por día)",
+   "250 g queso fresco batido 0 % · 75 g avena · 1 manzana"
   ]
  ],
  "historial": [],
@@ -134,13 +145,6 @@ var CLIENTE = {
    {
     "k": "arroz",
     "modo": "kcal"
-   }
-  ],
-  "tortas_arroz": [
-   {
-    "k": "crema_arroz",
-    "modo": "kcal",
-    "en": "C3"
    }
   ]
  },
@@ -247,12 +251,12 @@ var CLIENTE = {
     },
     {
      "nombre": "Elevaciones laterales con mancuernas",
-     "descanso": "2:30",
      "reps": [
       "6-8",
       "8-10"
      ],
-     "video": "https://youtube.com/shorts/QgpNsybiDoE"
+     "video": "https://youtube.com/shorts/QgpNsybiDoE",
+     "descanso": "2:30"
     },
     {
      "nombre": "Extensión de tríceps en polea con barra recta",
@@ -379,12 +383,12 @@ var CLIENTE = {
     },
     {
      "nombre": "Pájaros en máquina (Pec Deck invertido)",
-     "descanso": "2:30",
      "reps": [
       "6-8",
       "8-10"
      ],
-     "video": "https://youtube.com/shorts/Sws1EXvDTYU"
+     "video": "https://youtube.com/shorts/Sws1EXvDTYU",
+     "descanso": "2:30"
     },
     {
      "nombre": "Curl mancuernas (banco inclinado atrás)",
@@ -448,12 +452,12 @@ var CLIENTE = {
     },
     {
      "nombre": "Elevación lateral unilateral en polea",
-     "descanso": "2:30",
      "reps": [
       "6-8",
       "8-10"
      ],
-     "video": "https://youtube.com/shorts/YnKUoDiszTY"
+     "video": "https://youtube.com/shorts/YnKUoDiszTY",
+     "descanso": "2:30"
     },
     {
      "nombre": "Press francés en máquina",
@@ -519,8 +523,8 @@ var CLIENTE = {
         120
        ],
        [
-        "isolate",
-        15
+        "queso_batido",
+        150
        ]
       ],
       "nota": "Todo a la batidora: 2 minutos. Mismas kcal que la opción A y casi la misma proteína; el total del día no cambia."
@@ -544,7 +548,7 @@ var CLIENTE = {
       ],
       [
        "aove",
-       10
+       8
       ]
      ]
     },
@@ -553,12 +557,12 @@ var CLIENTE = {
      "clase": "ct-green",
      "items": [
       [
-       "isolate",
-       30
+       "pan_espelta",
+       110
       ],
       [
-       "tortas_arroz",
-       56
+       "pavo_loncha",
+       120
       ],
       [
        "manzana",
@@ -568,7 +572,43 @@ var CLIENTE = {
        "creatina",
        5
       ]
-     ]
+     ],
+     "opcionB": {
+      "titulo": "Opción B · atún con tortitas de arroz",
+      "items": [
+       [
+        "atun",
+        112
+       ],
+       [
+        "tortas_arroz",
+        70
+       ],
+       [
+        "manzana",
+        200
+       ]
+      ],
+      "nota": "2 latas pequeñas de atún al natural, escurridas. No necesita nevera: la mejor para los días que pasas muchas horas fuera."
+     },
+     "opcionC": {
+      "titulo": "Opción C · bol de queso batido y avena",
+      "items": [
+       [
+        "queso_batido",
+        250
+       ],
+       [
+        "avena",
+        75
+       ],
+       [
+        "manzana",
+        200
+       ]
+      ],
+      "nota": "Déjalo hecho la noche antes en un tarro. Necesita nevera o una bolsa con frío: ideal si meriendas en casa o el finde."
+     }
     },
     {
      "titulo": "🌙 C4 — CENA",
@@ -580,7 +620,7 @@ var CLIENTE = {
       ],
       [
        "patata",
-       540
+       520
       ],
       [
        "judia_verde",
@@ -588,7 +628,7 @@ var CLIENTE = {
       ],
       [
        "aove",
-       10
+       8
       ]
      ]
     }
@@ -638,8 +678,8 @@ var CLIENTE = {
         120
        ],
        [
-        "isolate",
-        15
+        "queso_batido",
+        150
        ]
       ],
       "nota": "Todo a la batidora: 2 minutos. Mismas kcal que la opción A y casi la misma proteína; el total del día no cambia."
@@ -655,7 +695,7 @@ var CLIENTE = {
       ],
       [
        "pasta",
-       135
+       125
       ],
       [
        "calabacin",
@@ -663,7 +703,7 @@ var CLIENTE = {
       ],
       [
        "aove",
-       9
+       8
       ]
      ]
     },
@@ -672,12 +712,12 @@ var CLIENTE = {
      "clase": "ct-green",
      "items": [
       [
-       "isolate",
-       30
+       "pan_espelta",
+       110
       ],
       [
-       "tortas_arroz",
-       56
+       "pavo_loncha",
+       120
       ],
       [
        "manzana",
@@ -687,7 +727,43 @@ var CLIENTE = {
        "creatina",
        5
       ]
-     ]
+     ],
+     "opcionB": {
+      "titulo": "Opción B · atún con tortitas de arroz",
+      "items": [
+       [
+        "atun",
+        112
+       ],
+       [
+        "tortas_arroz",
+        70
+       ],
+       [
+        "manzana",
+        200
+       ]
+      ],
+      "nota": "2 latas pequeñas de atún al natural, escurridas. No necesita nevera: la mejor para los días que pasas muchas horas fuera."
+     },
+     "opcionC": {
+      "titulo": "Opción C · bol de queso batido y avena",
+      "items": [
+       [
+        "queso_batido",
+        250
+       ],
+       [
+        "avena",
+        75
+       ],
+       [
+        "manzana",
+        200
+       ]
+      ],
+      "nota": "Déjalo hecho la noche antes en un tarro. Necesita nevera o una bolsa con frío: ideal si meriendas en casa o el finde."
+     }
     },
     {
      "titulo": "🌙 C4 — CENA",
@@ -699,7 +775,7 @@ var CLIENTE = {
       ],
       [
        "boniato",
-       485
+       490
       ],
       [
        "brocoli",
@@ -707,7 +783,7 @@ var CLIENTE = {
       ],
       [
        "aove",
-       9
+       8
       ]
      ]
     }
@@ -757,8 +833,8 @@ var CLIENTE = {
         120
        ],
        [
-        "isolate",
-        15
+        "queso_batido",
+        150
        ]
       ],
       "nota": "Todo a la batidora: 2 minutos. Mismas kcal que la opción A y casi la misma proteína; el total del día no cambia."
@@ -770,7 +846,7 @@ var CLIENTE = {
      "items": [
       [
        "pavo",
-       130
+       125
       ],
       [
        "arroz",
@@ -782,7 +858,7 @@ var CLIENTE = {
       ],
       [
        "aove",
-       7
+       4
       ]
      ]
     },
@@ -791,12 +867,12 @@ var CLIENTE = {
      "clase": "ct-green",
      "items": [
       [
-       "isolate",
-       30
+       "pan_espelta",
+       110
       ],
       [
-       "tortas_arroz",
-       56
+       "pavo_loncha",
+       120
       ],
       [
        "manzana",
@@ -806,7 +882,43 @@ var CLIENTE = {
        "creatina",
        5
       ]
-     ]
+     ],
+     "opcionB": {
+      "titulo": "Opción B · atún con tortitas de arroz",
+      "items": [
+       [
+        "atun",
+        112
+       ],
+       [
+        "tortas_arroz",
+        70
+       ],
+       [
+        "manzana",
+        200
+       ]
+      ],
+      "nota": "2 latas pequeñas de atún al natural, escurridas. No necesita nevera: la mejor para los días que pasas muchas horas fuera."
+     },
+     "opcionC": {
+      "titulo": "Opción C · bol de queso batido y avena",
+      "items": [
+       [
+        "queso_batido",
+        250
+       ],
+       [
+        "avena",
+        75
+       ],
+       [
+        "manzana",
+        200
+       ]
+      ],
+      "nota": "Déjalo hecho la noche antes en un tarro. Necesita nevera o una bolsa con frío: ideal si meriendas en casa o el finde."
+     }
     },
     {
      "titulo": "🌙 C4 — CENA",
@@ -814,11 +926,11 @@ var CLIENTE = {
      "items": [
       [
        "salmon",
-       130
+       125
       ],
       [
        "patata",
-       470
+       450
       ],
       [
        "judia_verde",
@@ -872,8 +984,8 @@ var CLIENTE = {
         120
        ],
        [
-        "isolate",
-        15
+        "queso_batido",
+        150
        ]
       ],
       "nota": "Todo a la batidora: 2 minutos. Mismas kcal que la opción A y casi la misma proteína; el total del día no cambia."
@@ -885,7 +997,7 @@ var CLIENTE = {
      "items": [
       [
        "pollo",
-       115
+       110
       ],
       [
        "pasta",
@@ -897,7 +1009,7 @@ var CLIENTE = {
       ],
       [
        "aove",
-       8
+       7
       ]
      ]
     },
@@ -906,12 +1018,12 @@ var CLIENTE = {
      "clase": "ct-green",
      "items": [
       [
-       "isolate",
-       30
+       "pan_espelta",
+       110
       ],
       [
-       "tortas_arroz",
-       56
+       "pavo_loncha",
+       120
       ],
       [
        "manzana",
@@ -921,7 +1033,43 @@ var CLIENTE = {
        "creatina",
        5
       ]
-     ]
+     ],
+     "opcionB": {
+      "titulo": "Opción B · atún con tortitas de arroz",
+      "items": [
+       [
+        "atun",
+        112
+       ],
+       [
+        "tortas_arroz",
+        70
+       ],
+       [
+        "manzana",
+        200
+       ]
+      ],
+      "nota": "2 latas pequeñas de atún al natural, escurridas. No necesita nevera: la mejor para los días que pasas muchas horas fuera."
+     },
+     "opcionC": {
+      "titulo": "Opción C · bol de queso batido y avena",
+      "items": [
+       [
+        "queso_batido",
+        250
+       ],
+       [
+        "avena",
+        75
+       ],
+       [
+        "manzana",
+        200
+       ]
+      ],
+      "nota": "Déjalo hecho la noche antes en un tarro. Necesita nevera o una bolsa con frío: ideal si meriendas en casa o el finde."
+     }
     },
     {
      "titulo": "🌙 C4 — CENA",
@@ -929,11 +1077,11 @@ var CLIENTE = {
      "items": [
       [
        "ternera",
-       115
+       110
       ],
       [
        "boniato",
-       515
+       490
       ],
       [
        "ensalada",
@@ -941,7 +1089,7 @@ var CLIENTE = {
       ],
       [
        "aove",
-       8
+       7
       ]
      ]
     }
@@ -991,8 +1139,8 @@ var CLIENTE = {
         120
        ],
        [
-        "isolate",
-        15
+        "queso_batido",
+        150
        ]
       ],
       "nota": "Todo a la batidora: 2 minutos. Mismas kcal que la opción A y casi la misma proteína; el total del día no cambia."
@@ -1016,7 +1164,7 @@ var CLIENTE = {
       ],
       [
        "aove",
-       9
+       7
       ]
      ]
     },
@@ -1025,12 +1173,12 @@ var CLIENTE = {
      "clase": "ct-green",
      "items": [
       [
-       "isolate",
-       30
+       "pan_espelta",
+       110
       ],
       [
-       "tortas_arroz",
-       56
+       "pavo_loncha",
+       120
       ],
       [
        "manzana",
@@ -1040,7 +1188,43 @@ var CLIENTE = {
        "creatina",
        5
       ]
-     ]
+     ],
+     "opcionB": {
+      "titulo": "Opción B · atún con tortitas de arroz",
+      "items": [
+       [
+        "atun",
+        112
+       ],
+       [
+        "tortas_arroz",
+        70
+       ],
+       [
+        "manzana",
+        200
+       ]
+      ],
+      "nota": "2 latas pequeñas de atún al natural, escurridas. No necesita nevera: la mejor para los días que pasas muchas horas fuera."
+     },
+     "opcionC": {
+      "titulo": "Opción C · bol de queso batido y avena",
+      "items": [
+       [
+        "queso_batido",
+        250
+       ],
+       [
+        "avena",
+        75
+       ],
+       [
+        "manzana",
+        200
+       ]
+      ],
+      "nota": "Déjalo hecho la noche antes en un tarro. Necesita nevera o una bolsa con frío: ideal si meriendas en casa o el finde."
+     }
     },
     {
      "titulo": "🌙 C4 — CENA",
@@ -1052,7 +1236,7 @@ var CLIENTE = {
       ],
       [
        "patata",
-       525
+       505
       ],
       [
        "pimiento",
@@ -1060,7 +1244,7 @@ var CLIENTE = {
       ],
       [
        "aove",
-       9
+       7
       ]
      ]
     }
@@ -1110,8 +1294,8 @@ var CLIENTE = {
         120
        ],
        [
-        "isolate",
-        15
+        "queso_batido",
+        150
        ]
       ],
       "nota": "Todo a la batidora: 2 minutos. Mismas kcal que la opción A y casi la misma proteína; el total del día no cambia."
@@ -1127,7 +1311,7 @@ var CLIENTE = {
       ],
       [
        "arroz",
-       125
+       120
       ],
       [
        "ensalada",
@@ -1135,7 +1319,7 @@ var CLIENTE = {
       ],
       [
        "aove",
-       9
+       7
       ]
      ],
      "libre": true
@@ -1145,12 +1329,12 @@ var CLIENTE = {
      "clase": "ct-green",
      "items": [
       [
-       "isolate",
-       30
+       "pan_espelta",
+       110
       ],
       [
-       "tortas_arroz",
-       56
+       "pavo_loncha",
+       120
       ],
       [
        "manzana",
@@ -1160,7 +1344,43 @@ var CLIENTE = {
        "creatina",
        5
       ]
-     ]
+     ],
+     "opcionB": {
+      "titulo": "Opción B · atún con tortitas de arroz",
+      "items": [
+       [
+        "atun",
+        112
+       ],
+       [
+        "tortas_arroz",
+        70
+       ],
+       [
+        "manzana",
+        200
+       ]
+      ],
+      "nota": "2 latas pequeñas de atún al natural, escurridas. No necesita nevera: la mejor para los días que pasas muchas horas fuera."
+     },
+     "opcionC": {
+      "titulo": "Opción C · bol de queso batido y avena",
+      "items": [
+       [
+        "queso_batido",
+        250
+       ],
+       [
+        "avena",
+        75
+       ],
+       [
+        "manzana",
+        200
+       ]
+      ],
+      "nota": "Déjalo hecho la noche antes en un tarro. Necesita nevera o una bolsa con frío: ideal si meriendas en casa o el finde."
+     }
     },
     {
      "titulo": "🍔 C4 — CENA LIBRE",
@@ -1180,7 +1400,7 @@ var CLIENTE = {
       ],
       [
        "aove",
-       9
+       7
       ]
      ],
      "libre": true
@@ -1231,8 +1451,8 @@ var CLIENTE = {
         120
        ],
        [
-        "isolate",
-        15
+        "queso_batido",
+        150
        ]
       ],
       "nota": "Todo a la batidora: 2 minutos. Mismas kcal que la opción A y casi la misma proteína; el total del día no cambia."
@@ -1256,7 +1476,7 @@ var CLIENTE = {
       ],
       [
        "aove",
-       10
+       8
       ]
      ],
      "libre": true
@@ -1266,12 +1486,12 @@ var CLIENTE = {
      "clase": "ct-green",
      "items": [
       [
-       "isolate",
-       30
+       "pan_espelta",
+       110
       ],
       [
-       "tortas_arroz",
-       56
+       "pavo_loncha",
+       120
       ],
       [
        "manzana",
@@ -1281,7 +1501,43 @@ var CLIENTE = {
        "creatina",
        5
       ]
-     ]
+     ],
+     "opcionB": {
+      "titulo": "Opción B · atún con tortitas de arroz",
+      "items": [
+       [
+        "atun",
+        112
+       ],
+       [
+        "tortas_arroz",
+        70
+       ],
+       [
+        "manzana",
+        200
+       ]
+      ],
+      "nota": "2 latas pequeñas de atún al natural, escurridas. No necesita nevera: la mejor para los días que pasas muchas horas fuera."
+     },
+     "opcionC": {
+      "titulo": "Opción C · bol de queso batido y avena",
+      "items": [
+       [
+        "queso_batido",
+        250
+       ],
+       [
+        "avena",
+        75
+       ],
+       [
+        "manzana",
+        200
+       ]
+      ],
+      "nota": "Déjalo hecho la noche antes en un tarro. Necesita nevera o una bolsa con frío: ideal si meriendas en casa o el finde."
+     }
     },
     {
      "titulo": "🌙 C4 — CENA",
@@ -1293,7 +1549,7 @@ var CLIENTE = {
       ],
       [
        "patata",
-       595
+       575
       ],
       [
        "ensalada",
@@ -1301,7 +1557,7 @@ var CLIENTE = {
       ],
       [
        "aove",
-       10
+       8
       ]
      ]
     }
@@ -1327,15 +1583,15 @@ var CLIENTE = {
      ],
      [
       "ternera",
-      115
+      120
      ],
      [
       "pasta",
-      130
+      125
      ],
      [
       "aove",
-      7
+      5
      ]
     ],
     "pasos": [
@@ -1369,11 +1625,11 @@ var CLIENTE = {
      ],
      [
       "arroz",
-      110
+      105
      ],
      [
       "aove",
-      9
+      8
      ]
     ],
     "pasos": [
@@ -1403,11 +1659,11 @@ var CLIENTE = {
      ],
      [
       "noquis",
-      215
+      210
      ],
      [
       "aove",
-      12
+      10
      ]
     ],
     "pasos": [
@@ -1445,11 +1701,11 @@ var CLIENTE = {
      ],
      [
       "arroz",
-      60
+      55
      ],
      [
       "aove",
-      4
+      3
      ]
     ],
     "pasos": [
@@ -1477,11 +1733,11 @@ var CLIENTE = {
      ],
      [
       "patata",
-      520
+      500
      ],
      [
       "aove",
-      10
+      9
      ]
     ],
     "pasos": [
@@ -1506,7 +1762,7 @@ var CLIENTE = {
      ],
      [
       "lomo_cerdo",
-      105
+      100
      ],
      [
       "arroz",
@@ -1514,7 +1770,7 @@ var CLIENTE = {
      ],
      [
       "aove",
-      7
+      5
      ]
     ],
     "pasos": [
@@ -1543,11 +1799,11 @@ var CLIENTE = {
      ],
      [
       "boniato",
-      460
+      450
      ],
      [
       "aove",
-      9
+      7
      ]
     ],
     "pasos": [
@@ -1689,14 +1945,6 @@ var CLIENTE = {
      ]
     ]
    ]
-  ],
-  "tortitas": [
-   "crema_arroz",
-   "avena",
-   "pan_espelta",
-   "arroz_inflado",
-   "platano",
-   "datiles"
   ]
  },
  "ficha": {
@@ -1709,7 +1957,6 @@ var CLIENTE = {
   "agua": "2,5 L",
   "gastoNota": "El deporte junta las escaleras (30 min × 5 días) y el grappling (2 h el viernes): 270 min a la semana, o sea 5 × 54.",
   "suplementos": [
-   "Proteína aislada: 1 scoop al día (C3)",
    "Creatina monohidrato: 5 g al día (C3; ya la tomaba)"
   ],
   "habitos": [
@@ -1740,6 +1987,7 @@ var CLIENTE = {
    "Subir de 7.000 a 10.000-12.000 pasos entre semana y 15.000 el finde"
   ],
   "notas": [
+   "Sin proteína en polvo: toda la proteína sale de la comida",
    "Sin lesiones, enfermedades ni alergias; come de todo",
    "3 comidas libres, todas en fin de semana: sábado comida y cena, domingo comida",
    "Espalda lunes y jueves para llegar al grappling del viernes sin el agarre fundido"
