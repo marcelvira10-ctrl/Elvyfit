@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"><meta name="theme-color" content="#0a0a0a">
+<title>Marc Ortega — Asesoría Elvyfit · Recomposición 2.500 kcal</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--surface:#141414;--card:#1c1c1c;--card2:#242424;--border:#2e2e2e;--red:#e50914;--orange:#f5a623;--green:#4caf50;--blue:#2196f3;--white:#fff;--gray:#b8b8b8;--light-gray:#e6e6e6;--yellow:#ffd84d;--cyan:#3dd6ec;--pink:#ff6fa5;}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+html{background:#0a0a0a!important;scroll-behavior:smooth;color-scheme:dark;}
+body{background:#0a0a0a!important;color:#fff;font-family:'Inter',sans-serif;-webkit-text-size-adjust:100%;}
+a{color:inherit;text-decoration:none;cursor:pointer;}
+h1,h2,h3,.bebas{font-family:'Bebas Neue';letter-spacing:1px;font-weight:400;}
+.tgl{position:absolute;opacity:0;pointer-events:none;width:0;height:0;}
+
+/* NAV toggle */
+.main-sec{display:none;padding:30px 18px 40px;max-width:1180px;margin:0 auto;animation:fade .25s ease;}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+#r0:checked~main .s0,#r1:checked~main .s1,#r2:checked~main .s2,#r3:checked~main .s3,#r4:checked~main .s4,#r5:checked~main .s5,#r6:checked~main .s6,#r7:checked~main .s7,#r8:checked~main .s8,#r9:checked~main .s9,#r10:checked~main .s10{display:block;}
+#r0:checked~nav .t0,#r1:checked~nav .t1,#r2:checked~nav .t2,#r3:checked~nav .t3,#r4:checked~nav .t4,#r5:checked~nav .t5,#r6:checked~nav .t6,#r7:checked~nav .t7,#r8:checked~nav .t8,#r9:checked~nav .t9,#r10:checked~nav .t10{color:var(--red);border-bottom-color:var(--red);}
+
+/* HERO */
+.hero{position:relative;text-align:center;padding:46px 20px 38px;border-bottom:1px solid var(--border);background:radial-gradient(ellipse at 50% -10%,rgba(229,9,20,.25),transparent 55%),#0a0a0a;}
+.hero-tag{font-family:'Bebas Neue';font-size:12px;letter-spacing:4px;color:var(--red);margin-bottom:10px;}
+.hero-name{font-family:'Bebas Neue';font-size:74px;line-height:.9;color:#fff;text-shadow:0 4px 30px rgba(229,9,20,.35);}
+.hero-sub{font-family:'Bebas Neue';font-size:30px;color:var(--red);letter-spacing:2px;margin:4px 0 14px;}
+.hero-quote{font-size:13px;font-style:italic;color:var(--light-gray);max-width:620px;margin:0 auto 20px;line-height:1.6;}
+.hero-photos{display:flex;justify-content:center;gap:10px;margin-bottom:22px;flex-wrap:wrap;}
+.hero-photos .ph{width:96px;height:230px;border-radius:8px;border:2px solid var(--red);background:#000;object-fit:contain;box-shadow:0 6px 20px rgba(0,0,0,.6);}
+.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;}
+.badge{border:1.5px solid;border-radius:22px;padding:7px 14px;font-size:11px;font-weight:700;}
+.b-o{border-color:var(--orange);color:var(--orange)}.b-c{border-color:var(--cyan);color:var(--cyan)}.b-g{border-color:var(--green);color:#7ed492}.b-r{border-color:var(--red);color:#ff5a63}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:100;background:rgba(14,14,14,.98);backdrop-filter:blur(10px);border-bottom:2px solid var(--red);display:flex;overflow-x:auto;scrollbar-width:none;}
+nav::-webkit-scrollbar{display:none;}
+.nav-tab{padding:14px 15px;font-size:10.5px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:var(--gray);cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap;flex-shrink:0;transition:color .15s;}
+.nav-tab:hover{color:#fff;}
+main{background:#0a0a0a;min-height:72vh;}
+
+.sec-title{font-family:'Bebas Neue';font-size:32px;margin-bottom:22px;display:flex;align-items:center;gap:12px;}
+.sec-title::before{content:'';width:5px;height:32px;background:var(--red);border-radius:2px;}
+.sec-title span{color:var(--red);}
+
+.info-box{border-radius:10px;padding:15px 16px;margin-bottom:18px;font-size:12.5px;line-height:1.65;}
+.ib-red{background:rgba(229,9,20,.08);border-left:3px solid var(--red);}
+.ib-green{background:rgba(76,175,80,.08);border-left:3px solid var(--green);}
+.ib-blue{background:rgba(61,214,236,.07);border-left:3px solid var(--cyan);}
+
+/* CHIP TABS (days) */
+.chip-tabs{display:flex;gap:7px;margin-bottom:20px;flex-wrap:wrap;}
+.chip{padding:10px 16px;background:var(--surface);border:1px solid var(--border);border-radius:6px;cursor:pointer;font-weight:700;font-size:12px;text-transform:uppercase;transition:.15s;user-select:none;}
+.chip:hover{border-color:var(--red);color:#fff;}
+.day-pane{display:none;}
+.day-pane-title{font-family:'Bebas Neue';font-size:19px;margin-bottom:16px;letter-spacing:.5px;}
+
+/* MEALS */
+.meal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;}
+.meal-card{background:linear-gradient(160deg,var(--card2),var(--card));border-radius:12px;padding:16px;border:1px solid var(--border);box-shadow:0 4px 14px rgba(0,0,0,.3);}
+.meal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--border);gap:8px;}
+.meal-name{font-family:'Bebas Neue';font-size:16px;color:#fff;letter-spacing:.5px;}
+.meal-cal{font-size:10px;color:var(--gray);white-space:nowrap;}
+.meal-foods{font-size:13px;}
+.food-row{display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px dotted rgba(255,255,255,.06);}
+.food-row:last-child{border-bottom:none;}
+.food-item{color:var(--light-gray);}
+.food-qty{font-weight:700;font-size:13px;}
+.m-prot{color:var(--cyan)}.m-carb{color:var(--yellow)}.m-fat{color:var(--pink)}.m-veg{color:#6fdd8b}
+.macro-legend{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:18px;font-size:11px;padding:12px 15px;background:var(--card);border-radius:10px;border:1px solid var(--border);}
+.macro-legend span{display:flex;align-items:center;gap:6px;font-weight:600;}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block;}
+
+/* SHOP */
+.shop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-bottom:16px;}
+.shop-box{background:linear-gradient(160deg,var(--card2),var(--card));border-radius:12px;padding:16px;border:1px solid var(--border);}
+.shop-box.prot{border-top:3px solid var(--cyan)}.shop-box.carb{border-top:3px solid var(--yellow)}.shop-box.fat{border-top:3px solid var(--pink)}.shop-box.veg{border-top:3px solid #6fdd8b}
+.shop-title{font-family:'Bebas Neue';font-size:16px;text-transform:uppercase;margin-bottom:12px;letter-spacing:.5px;}
+.prot .shop-title{color:var(--cyan)}.carb .shop-title{color:var(--yellow)}.fat .shop-title{color:var(--pink)}.veg .shop-title{color:#6fdd8b}
+.shop-row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dotted rgba(255,255,255,.06);font-size:12.5px;}
+.shop-row:last-child{border-bottom:none;}
+.shop-row .n{color:var(--light-gray)}.shop-row .q{font-weight:700;color:#fff}
+
+/* EXERCISE */
+.ex-item{background:linear-gradient(160deg,var(--card2),var(--card));border-left:4px solid var(--orange);border-radius:10px;padding:15px;margin-bottom:11px;border-top:1px solid var(--border);border-right:1px solid var(--border);border-bottom:1px solid var(--border);}
+.ex-head{display:flex;justify-content:space-between;align-items:center;gap:10px;}
+.ex-name{font-size:14.5px;font-weight:700;flex:1;color:#fff;}
+.ex-sets{font-size:10px;background:rgba(245,166,35,.15);padding:5px 9px;border-radius:4px;color:var(--orange);font-weight:700;white-space:nowrap;}
+.ex-detail{font-size:11.5px;color:var(--light-gray);margin-top:9px;background:rgba(229,9,20,.06);padding:7px 10px;border-radius:6px;}
+.ex-detail b{color:#fff;}
+.video-btn{display:inline-flex;align-items:center;gap:5px;background:var(--red);color:#fff;padding:8px 13px;border-radius:5px;font-weight:700;font-size:11px;margin-top:10px;transition:.15s;}
+.video-btn:hover{background:#ff232f;}
+.ex-tip{font-size:10.5px;color:#ff8f95;margin-top:9px;}
+
+/* TRACKER */
+.trk-intro{background:rgba(33,150,243,.06);border:1px solid rgba(61,214,236,.2);border-radius:10px;padding:14px;margin-bottom:16px;font-size:12px;line-height:1.6;}
+.bw-box{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:20px;}
+.bw-box h4{font-family:'Bebas Neue';color:var(--yellow);font-size:15px;margin-bottom:12px;letter-spacing:.5px;}
+.bw-table{width:100%;border-collapse:collapse;}
+.bw-table th{background:rgba(229,9,20,.15);color:var(--red);padding:8px 4px;font-size:11px;border:1px solid var(--border);}
+.bw-table td{padding:6px 4px;border:1px solid var(--border);text-align:center;}
+.bw-table input{background:var(--surface);border:1px solid var(--border);color:#fff;padding:6px 2px;border-radius:3px;width:100%;max-width:58px;text-align:center;font-size:11px;}
+.bw-table input:focus{outline:none;border-color:var(--yellow);}
+.ex-track{background:var(--card);border-radius:12px;padding:14px;margin-bottom:16px;border:1px solid var(--border);}
+.ex-track-head{display:flex;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap;}
+.ex-track-name{font-size:14px;font-weight:700;color:#fff;}
+.ex-track-badge{font-size:10px;background:rgba(245,166,35,.15);color:var(--orange);padding:5px 9px;border-radius:4px;font-weight:700;}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+.tracker{border-collapse:collapse;font-size:10px;min-width:640px;}
+.tracker th{background:rgba(229,9,20,.12);color:var(--red);padding:6px 3px;text-align:center;font-weight:700;font-size:10px;border:1px solid var(--border);}
+.tracker .sub th{background:rgba(0,0,0,.3);color:var(--gray);font-size:8px;padding:3px;}
+.tracker .kgh{color:var(--cyan)}.tracker .reph{color:var(--yellow)}
+.tracker td{padding:3px;border:1px solid var(--border);text-align:center;}
+.tracker .scol{text-align:left;min-width:74px;font-weight:600;color:#fff;font-size:10px;white-space:nowrap;padding:5px 8px;position:sticky;left:0;background:var(--card);z-index:2;}
+.tracker .obj{display:block;font-size:8px;color:var(--orange);font-weight:600;}
+.tracker .wk{color:var(--red)}
+.tracker input{background:var(--surface);border:1px solid var(--border);color:#fff;padding:4px 1px;border-radius:2px;width:38px;text-align:center;font-size:10px;}
+.tracker input:focus{outline:none;border-color:var(--red);}
+.btn-group{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap;}
+.semsel{display:inline-flex;align-items:center;gap:6px;background:#141414;border:1px solid #25D366;border-radius:6px;padding:4px 8px;font-size:12px;font-weight:700;color:#bbb}
+.semsel select{background:#0a0a0a;color:#fff;border:1px solid #333;border-radius:4px;padding:6px 4px;font-size:13px;font-weight:700}
+.btn{padding:12px 18px;border:none;border-radius:6px;font-weight:700;cursor:pointer;font-size:12px;}
+.btn-save{background:var(--green);color:#fff}.btn-reset{background:#3a3a3a;color:#fff}.btn-wa{background:#25D366;color:#0a0a0a}.ti{-moz-appearance:textfield}.ti::-webkit-outer-spin-button,.ti::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.noscript-warn{background:rgba(245,166,35,.1);border:1px solid var(--orange);color:var(--orange);padding:12px;border-radius:8px;font-size:12px;margin-bottom:16px;}
+
+/* PROFILE / COACH */
+.profile-hero{display:flex;gap:18px;align-items:flex-start;background:linear-gradient(160deg,var(--card2),var(--card));border-radius:14px;padding:18px;margin-bottom:16px;flex-wrap:wrap;border:1px solid var(--border);}
+.profile-photos{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;}
+.profile-photos img{width:120px;height:290px;border-radius:8px;border:2px solid var(--red);object-fit:contain;background:#000;}
+.profile-info{flex:1;min-width:260px;}
+.profile-info h3{font-size:26px;margin-bottom:12px;}
+.profile-info p{font-size:12.5px;line-height:1.7;color:var(--light-gray);margin-bottom:5px;}
+.profile-info b{color:#fff;}
+.coach-card{display:flex;gap:16px;align-items:center;background:linear-gradient(135deg,rgba(229,9,20,.14),rgba(28,28,28,.9));border:1px solid var(--red);border-radius:14px;padding:16px;margin-bottom:16px;flex-wrap:wrap;}
+.coach-card img{width:150px;height:200px;border-radius:10px;object-fit:contain;background:#000;border:2px solid var(--red);}
+.coach-info{flex:1;min-width:220px;}
+.coach-info h4{font-family:'Bebas Neue';font-size:24px;color:#fff;margin-bottom:6px;}
+.coach-info p{font-size:12px;color:var(--light-gray);line-height:1.6;}
+
+footer{text-align:center;padding:28px 20px;border-top:1px solid var(--border);background:var(--surface);color:var(--gray);font-size:11px;}
+.logo{font-family:'Bebas Neue';font-size:14px;color:var(--red);letter-spacing:3px;margin-bottom:8px;}
+#vidModal{position:fixed;inset:0;background:rgba(0,0,0,.96);display:none;z-index:1000;padding:20px;align-items:center;justify-content:center;}
+#vidModal.open{display:flex;}
+.vm-box{background:var(--card);border-radius:12px;max-width:820px;width:100%;max-height:90vh;overflow:auto;}
+.vm-head{display:flex;justify-content:space-between;align-items:center;padding:14px;border-bottom:1px solid var(--border);}
+.vm-title{font-family:'Bebas Neue';font-size:16px;}
+.vm-close{background:none;border:none;color:var(--gray);cursor:pointer;font-size:22px;}
+.vm-frame{padding:14px;}
+.vm-frame iframe{width:100%;min-height:420px;border:none;border-radius:8px;}
+@media(max-width:640px){.hero-name{font-size:54px}.hero-sub{font-size:22px}.meal-grid,.shop-grid{grid-template-columns:1fr}.profile-hero{flex-direction:column}.hero-photos .ph{width:78px;height:190px}}
+#dd0:checked~.chip-tabs label[for="dd0"]{background:var(--red);color:#fff;border-color:var(--red)}#dd0:checked~.dpd0{display:block}#dd1:checked~.chip-tabs label[for="dd1"]{background:var(--red);color:#fff;border-color:var(--red)}#dd1:checked~.dpd1{display:block}#dd2:checked~.chip-tabs label[for="dd2"]{background:var(--red);color:#fff;border-color:var(--red)}#dd2:checked~.dpd2{display:block}#dd3:checked~.chip-tabs label[for="dd3"]{background:var(--red);color:#fff;border-color:var(--red)}#dd3:checked~.dpd3{display:block}#dd4:checked~.chip-tabs label[for="dd4"]{background:var(--red);color:#fff;border-color:var(--red)}#dd4:checked~.dpd4{display:block}#dd5:checked~.chip-tabs label[for="dd5"]{background:var(--red);color:#fff;border-color:var(--red)}#dd5:checked~.dpd5{display:block}#dd6:checked~.chip-tabs label[for="dd6"]{background:var(--red);color:#fff;border-color:var(--red)}#dd6:checked~.dpd6{display:block}#tr0:checked~.chip-tabs label[for="tr0"]{background:var(--red);color:#fff;border-color:var(--red)}#tr0:checked~.tp0{display:block}#tr1:checked~.chip-tabs label[for="tr1"]{background:var(--red);color:#fff;border-color:var(--red)}#tr1:checked~.tp1{display:block}#tr2:checked~.chip-tabs label[for="tr2"]{background:var(--red);color:#fff;border-color:var(--red)}#tr2:checked~.tp2{display:block}#tr3:checked~.chip-tabs label[for="tr3"]{background:var(--red);color:#fff;border-color:var(--red)}#tr3:checked~.tp3{display:block}#tr4:checked~.chip-tabs label[for="tr4"]{background:var(--red);color:#fff;border-color:var(--red)}#tr4:checked~.tp4{display:block}#pg0:checked~.chip-tabs label[for="pg0"]{background:var(--red);color:#fff;border-color:var(--red)}#pg0:checked~.pp0{display:block}#pg1:checked~.chip-tabs label[for="pg1"]{background:var(--red);color:#fff;border-color:var(--red)}#pg1:checked~.pp1{display:block}#pg2:checked~.chip-tabs label[for="pg2"]{background:var(--red);color:#fff;border-color:var(--red)}#pg2:checked~.pp2{display:block}#pg3:checked~.chip-tabs label[for="pg3"]{background:var(--red);color:#fff;border-color:var(--red)}#pg3:checked~.pp3{display:block}#pg4:checked~.chip-tabs label[for="pg4"]{background:var(--red);color:#fff;border-color:var(--red)}#pg4:checked~.pp4{display:block}.savewarn{display:none;background:rgba(61,214,236,.07);border:1px solid rgba(61,214,236,.3);border-radius:10px;padding:13px 15px;margin-bottom:16px;font-size:12.5px;line-height:1.6}
+.savewarn.hot{background:rgba(229,9,20,.1);border-color:var(--red)}
+.savewarn.ok{background:rgba(76,175,80,.08);border-color:var(--green)}
+.saved-note{display:none;font-size:11px;color:var(--green);margin-top:12px}
+#sumModal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:999;padding:20px 12px;overflow-y:auto}
+#sumModal.open{display:block}
+.sum-box{max-width:640px;margin:0 auto;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px}
+.sum-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.sum-title{font-family:'Bebas Neue';font-size:20px;color:#fff;letter-spacing:.5px}
+.sum-day{font-family:'Bebas Neue';font-size:16px;color:var(--red);margin:16px 0 6px;letter-spacing:.5px}
+.sum-line{font-size:12.5px;line-height:1.55;padding:7px 0;border-bottom:1px dotted rgba(255,255,255,.08);color:var(--light-gray)}
+.food-qty{white-space:nowrap;padding-left:8px}
+.sum-line b{color:#fff}.sum-empty{color:var(--gray)}.sum-line .g{color:var(--green);font-weight:700}.sum-line .b{color:var(--orange);font-weight:700}
+.main-sec.s8 input.ik{color:#6fd0ff;border:1px solid rgba(61,214,236,.55);background:rgba(61,214,236,.08);font-weight:700}
+.main-sec.s8 input.ir{color:#ffd84d;border:1px solid rgba(255,216,77,.55);background:rgba(255,216,77,.08);font-weight:700}
+.main-sec.s8 input.ik::placeholder{color:rgba(111,208,255,.45)}
+.main-sec.s8 input.ir::placeholder{color:rgba(255,216,77,.45)}
+.food-end{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.chg{display:inline-block;font-weight:800;font-size:11px;padding:3px 8px;border-radius:999px;white-space:nowrap;line-height:1.4}
+.chg.up{background:rgba(76,217,138,.15);color:#4cd98a;border:1px solid rgba(76,217,138,.6)}
+.chg.down{background:rgba(255,159,67,.15);color:#ff9f43;border:1px solid rgba(255,159,67,.6)}
+.chg.new{background:rgba(111,208,255,.15);color:#6fd0ff;border:1px solid rgba(111,208,255,.6)}
+.meal-off{opacity:.8;border-style:dashed}
+.chg.ok{background:rgba(76,217,138,.15);color:#4cd98a;border:1px solid rgba(76,217,138,.6)}
+.food-row.alt-row{padding-top:0;margin-top:-4px}
+.alt-row .food-item{font-size:12.5px;color:var(--light-gray);padding-left:10px}
+.alt-row .food-qty{font-size:12.5px;opacity:.9}
+.meal-off .meal-foods{font-size:13px;color:var(--light-gray);line-height:1.6}
+.aj-box{background:linear-gradient(160deg,rgba(76,217,138,.12),rgba(0,0,0,0));border:1px solid #4cd98a;border-radius:12px;padding:16px;margin-bottom:18px}
+.aj-head{font-family:'Bebas Neue';font-size:20px;letter-spacing:.5px;color:#fff;margin-bottom:6px}
+.aj-text{font-size:12.5px;line-height:1.6;color:var(--light-gray);margin-bottom:6px}
+.aj-sub{margin:12px 0 2px;font-size:10px;letter-spacing:2px;color:var(--gray)}
+.aj-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px dotted rgba(255,255,255,.08);font-size:13px;flex-wrap:wrap}
+.aj-row b{color:#fff}
+.aj-foot{font-size:11px;color:var(--gray);margin-top:10px;line-height:1.5}
+
+.opt-a{font-size:10px;letter-spacing:2px;color:var(--orange);font-weight:800;margin-bottom:4px}
+.opt-b{margin-top:12px;padding:12px;border:1px dashed var(--orange);border-radius:10px;background:rgba(245,166,35,.05);font-size:13px}
+.opt-b-head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-weight:700;color:#fff;margin-bottom:6px;font-size:12.5px}
+.opt-b-nota{font-size:11px;color:var(--gray);margin-top:8px;line-height:1.5}
+.var-sub{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:1px;color:#fff;margin:22px 0 10px}
+.var-pasos{margin:8px 0 0 18px;font-size:12px;color:var(--light-gray);line-height:1.55}
+.var-pasos li{margin:3px 0}
+.var-aud{font-size:11px;color:#4cd98a;margin-top:8px;font-weight:600}
+.var-tab{width:100%;border-collapse:collapse;font-size:12px;margin-top:4px}
+.var-tab th{text-align:left;color:var(--gray);font-size:10px;text-transform:uppercase;letter-spacing:1px;padding:6px 4px;border-bottom:1px solid var(--border)}
+.var-tab td{padding:7px 4px;border-bottom:1px dotted rgba(255,255,255,.08);color:var(--light-gray);vertical-align:top}
+.var-tab td.r{text-align:right;white-space:nowrap;color:#fff;font-weight:700}
+.obj-tab td.c{text-align:center;font-weight:700}
+.ex-ss{font-size:11.5px;color:#ffd84d;margin-top:9px;background:rgba(255,216,77,.07);padding:7px 10px;border-radius:6px;border-left:3px solid #ffd84d}
+.wo{display:none}
+.tracker th .ant,.bw-table th .ant{display:block;font-size:8px;font-weight:600;color:var(--gray);letter-spacing:.5px}
+.ex-ult{font-size:12px;color:var(--light-gray);margin:-4px 0 10px;line-height:1.5;}
+.ex-ult::before{content:attr(data-s);color:var(--cyan);font-weight:700;margin-right:6px;}
+.ex-ult::after{content:attr(data-t);}
+.gst th{text-align:left;color:var(--gray);font-size:10px;text-transform:uppercase;letter-spacing:1px;padding:6px 4px;border-bottom:1px solid var(--border)}
+.gst th:last-child{text-align:right}
+.gst{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:6px}
+.gst td{padding:7px 4px;border-bottom:1px dotted rgba(255,255,255,.08);color:var(--light-gray)}
+.gst td:last-child{text-align:right;font-weight:700;color:#fff;white-space:nowrap}
+.gst tr.tot td{color:#fff;font-weight:800;border-top:1px solid var(--border);font-size:13.5px}
+.gst tr.obj td{color:#4cd98a;font-weight:800;font-size:14px}
+.wk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-top:6px}
+.wk-d{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:10px;font-size:11.5px;line-height:1.5;color:var(--light-gray)}
+.wk-d b{display:block;font-family:'Bebas Neue';font-size:16px;letter-spacing:.5px;color:#fff;font-weight:400}
+</style></head><body>
+
+<input type="radio" id="r0" class="tgl" name="nav" checked><input type="radio" id="r1" class="tgl" name="nav"><input type="radio" id="r2" class="tgl" name="nav"><input type="radio" id="r3" class="tgl" name="nav"><input type="radio" id="r4" class="tgl" name="nav"><input type="radio" id="r5" class="tgl" name="nav"><input type="radio" id="r6" class="tgl" name="nav"><input type="radio" id="r7" class="tgl" name="nav"><input type="radio" id="r8" class="tgl" name="nav"><input type="radio" id="r9" class="tgl" name="nav"><input type="radio" id="r10" class="tgl" name="nav">
+
+<div class="hero">
+  <div class="hero-tag">🏋️ ASESORÍA ELVYFIT — MARC ELVIRA</div>
+  <h1 class="hero-name">MARC</h1>
+  <div class="hero-sub">RECOMPOSICIÓN</div>
+  <p class="hero-quote">"Marc, empezar de cero en el gym es una ventaja: si haces las cosas bien desde el primer día, tu cuerpo responde rápido. Cumple los gramos, llega a tus pasos y apunta cada serie. Los resultados llegan solos."</p>
+  <div class="badges"><div class="badge b-o">🔥 <span data-v="kcal">—</span> kcal/día</div><div class="badge b-c">💪 P<span data-v="preal">—</span> · C<span data-v="c">—</span> · G<span data-v="g">—</span></div><div class="badge b-g">🎯 Perder grasa + ganar músculo</div><div class="badge b-r">🏋️ Push/Pull/Legs + Torso/Pierna · 5 días + fútbol</div><div class="badge b-c">🚶 <span data-v="pasos">—</span> pasos</div><div class="badge b-c">💧 <span data-v="agua">—</span> agua</div></div>
+</div>
+<nav><label class="nav-tab t0" for="r0">PERFIL</label><label class="nav-tab t1" for="r1">ESTRATEGIA</label><label class="nav-tab t2" for="r2">DIETA</label><label class="nav-tab t3" for="r3">COMPRA</label><label class="nav-tab t10" for="r10">VARIACIONES</label><label class="nav-tab t4" for="r4">COCINA</label><label class="nav-tab t5" for="r5">ENTRENO</label><label class="nav-tab t9" for="r9">ESTIRAMIENTOS</label><label class="nav-tab t6" for="r6">CARDIO</label><label class="nav-tab t7" for="r7">MENTE</label><label class="nav-tab t8" for="r8">📊 PROGRESO</label></nav>
+
+<main>
+
+<div class="main-sec s0">
+  <div class="sec-title">Perfil <span>Actual</span></div>
+  <div class="info-box ib-blue">⚡ <b>Recomposición en déficit.</b> Peso actual <span data-v="peso">—</span> kg. Comes <b><span data-v="kcal">—</span> kcal</b>, unas <span data-v="deficit">—</span> por debajo de lo que gastas, con proteína alta (<span data-v="p">—</span> g) para perder grasa y ganar músculo a la vez. 5 días de gym, 2 series por ejercicio, <span data-v="pasos">—</span> pasos al día y tu fútbol.</div>
+  <div id="cambiosWrap"></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">📍 Punto de partida</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)"><b>Edad:</b> 22 años · <b>Altura:</b> 1,84 m · <b>Peso:</b> 88,3 kg · <b>Experiencia:</b> empiezas de cero en el gym · <b>Trabajo:</b> programación y reparación de maquinaria industrial, más bien sentado · <b>Extra:</b> fútbol martes y jueves + partido el fin de semana · <b>Pasos ahora:</b> unos 8.000</div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">🎯 Proyección</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)"><b>Objetivo:</b> perder grasa, ganar músculo y sentirte fuerte y bien con tu cuerpo · <b>Ritmo:</b> unos −0,4 kg por semana · <b>Foco:</b> subir cargas cada semana aunque estés en déficit. Al empezar de cero, los primeros meses son los que más se notan</div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">🦵 Tu rodilla derecha</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)">Vienes de un esguince del ligamento interno. En pierna: <b>nada de dolor</b>, bajada controlada, rodilla en línea con el pie y peso que domines. Por eso <b>no llevas máquina de aductor</b>: tira de la zona que se lesionó. Si tu fisio o tu médico te ha dado alguna indicación, manda la suya. Si notas dolor, hinchazón o que la rodilla te falla, para y avísame.</div></div>
+  <div class="info-box ib-red">"Marc, empezar de cero en el gym es una ventaja: si haces las cosas bien desde el primer día, tu cuerpo responde rápido. Cumple los gramos, llega a tus pasos y apunta cada serie. Los resultados llegan solos." — <b>MARC ELVIRA · @ELVYFIT9</b></div>
+</div>
+<div class="main-sec s1">
+  <div class="sec-title">Tu <span>Estrategia</span></div>
+  <div class="info-box ib-blue"><b>📊 Metabolismo:</b> TMB <span data-v="tmb">—</span> · Gasto estimado ≈ <span data-v="gasto">—</span> kcal · Comes <b><span data-v="kcal">—</span> kcal/día</b> (−<span data-v="deficit">—</span>)<br><b>💪 Macros:</b> Proteína <span data-v="p">—</span> g (1,6 g/kg) · Grasas <span data-v="g">—</span> g (0,6 g/kg) · Carbohidratos <span data-v="c">—</span> g</div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">🔥 Tu gasto, calculado al detalle</div></div><div class="meal-foods"><table class="gst">
+<tr><td>🔋 Metabolismo basal (TMB, Mifflin-St Jeor: 88,3 kg · 184 cm · 22 años)</td><td><span data-v="tmb">—</span> kcal</td></tr>
+<tr><td>🚶 Pasos: <span data-v="pasos">—</span> al día, fútbol aparte ≈ <span data-v="km">—</span> km</td><td>+<span data-v="gpasos">—</span> kcal</td></tr>
+<tr><td>🏋️ Gym: 5 días × 60 min (media por día)</td><td>+<span data-v="ggym">—</span> kcal</td></tr>
+<tr><td>⚽ Fútbol: 2 entrenos de 90 min + partido (media por día)</td><td>+<span data-v="gdep">—</span> kcal</td></tr>
+<tr><td>💼 Trabajo (cablear, programar, reparar y montar máquinas)</td><td>+<span data-v="gtrab">—</span> kcal</td></tr>
+<tr><td>🍽️ Digestión (efecto térmico de la comida, ~10 %)</td><td>+<span data-v="gtef">—</span> kcal</td></tr>
+<tr class="tot"><td>= MANTENIMIENTO (lo que gastas de media)</td><td>≈ <span data-v="gasto">—</span> kcal</td></tr>
+<tr class="obj"><td>🎯 LO QUE COMES (−<span data-v="deficit">—</span> kcal)</td><td><span data-v="kcal">—</span> kcal</td></tr>
+</table><p style="font-size:11px;color:var(--gray);margin-top:10px;line-height:1.5">Cálculo conservador a propósito (los relojes y apps inflan el gasto).</p></div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">📅 Lo que gastas cada día</div></div><div class="meal-foods"><div id="gastoDias"></div><p style="font-size:11px;color:var(--gray);margin-top:10px;line-height:1.5">Comes lo mismo los 7 días: el déficit sale de la media de la semana. Los días de fútbol gastas más, los demás menos. No comas más por eso.</p></div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">📉 Por qué estos macros</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)"><b>Proteína 1,6 g/kg = <span data-v="p">—</span> g</b> (<span data-v="kcalp">—</span> kcal): lo que necesitas para construir músculo mientras pierdes grasa. <b>Grasas 0,6 g/kg = <span data-v="g">—</span> g</b> (<span data-v="kcalg">—</span> kcal): para las hormonas y la salud. <b>Carbohidratos = <span data-v="c">—</span> g</b> (<span data-v="kcalc">—</span> kcal): el resto, para rendir en el gym y en el fútbol.</div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">📋 Reglas del día</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)">4 comidas: <b>C1 desayuno</b> antes de ir a trabajar, <b>C2 comida</b> a las 13 h, <b>C3 merienda</b> sobre las 17-18 h, antes de entrenar, y <b>C4 cena</b> · gramos exactos, carne, pescado y carbohidratos en crudo · verdura en comida y cena (≈200 g) · agua: mínimo <span data-v="agua">—</span> al día y medio litro más los días de fútbol · pésate el domingo en ayunas</div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">💊 Suplementos al día · Zumub (código <b style="color:#fff">ELVYFIT</b>)</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)"><b style="color:#fff">Proteína aislada</b> (100% Whey Isolate): <b>1 scoop al día</b> (30 g) en la C3, con agua · <b style="color:#fff">Creatina monohidrato</b>: <b>5 g al día</b> (1 cacito), todos los días, también los de descanso; va en el batido de la C3</div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">🔁 Flexibilidad</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)"><b>C1:</b> opción A (bol de queso batido) u opción B (pan de espelta, huevo, claras y aguacate), mismas kcal y misma proteína. <b>C3:</b> tortitas o crema de arroz con agua. <b>Carne de C2 y C4:</b> pollo, pavo o ternera magra; puedes cambiar una por otra, mismo peso. <b>Hidratos:</b> arroz ↔ pasta, patata ↔ boniato ↔ arroz, con los gramos que pone debajo de cada uno. Más ideas en <b>VARIACIONES</b>.</div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">🍽️ Los días que comas fuera</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)">Si vas a casa de un cliente y no puedes volver, llévate la C2 en tupper. Si toca bar: carne o pescado a la plancha + arroz o patata + verdura. La palma de tu mano es una ración de proteína y tu puño una de hidratos. Evita salsas, rebozados y fritos. Si te pasas, no compenses dejando de comer: vuelves al plan en la siguiente comida.</div></div>
+</div>
+<div class="main-sec s2">
+  <div class="sec-title">Tu <span>Dieta</span> Semanal</div>
+  <div class="info-box ib-green">🥗 <b><span data-v="kcal">—</span> kcal/día.</b> C1 y C3 son <b>fijas</b>; cambia la carne o el pescado, el hidrato y la verdura de C2 y C4 según el día. Todo en <b>peso crudo</b>: carne, pescado, arroz, pasta, patata y boniato se pesan antes de cocinar. Sin olivas, sin pimiento y sin cebolla cruda.</div>
+  <div class="macro-legend"><span><span class="dot" style="background:var(--cyan)"></span>Proteína</span><span><span class="dot" style="background:var(--yellow)"></span>Carbohidrato</span><span><span class="dot" style="background:var(--pink)"></span>Grasa</span><span><span class="dot" style="background:#6fdd8b"></span>Verdura</span></div>
+  <div id="dietAjuste"></div><div id="dietWrap"><div class="noscript-warn">⚠️ Si no ves tu dieta, abre este plan en <b>Chrome</b> o <b>Safari</b> (no en el visor de WhatsApp).</div></div>
+</div>
+<div class="main-sec s3">
+  <div class="sec-title">Lista de <span>Compra</span></div>
+  <div class="info-box ib-red">🛒 <b>Suma exacta de toda la semana</b> (7 días). <b>Carne en el Esclat</b>, lo demás en <b>Mercadona</b>. Carne, pescado, arroz, pasta, patata y boniato en peso crudo.</div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">🥩 Qué carne coger en el Esclat</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)"><b>Pollo:</b> pechuga fileteada · <b>Pavo:</b> solomillo o pechuga · <b>Ternera:</b> filetes magros, no la de guisar. Nada de carne picada ya hecha, hamburguesas ni salchichas: llevan mucha más grasa. El <b>pescado</b> (merluza y salmón), en Mercadona; la merluza congelada también vale, pésala ya descongelada.</div></div>
+  <div id="compraWrap"><div class="noscript-warn">⚠️ Si no ves la compra, abre este plan en <b>Chrome</b> o <b>Safari</b>.</div></div>
+  <div class="info-box ib-blue">💡 Si un día comes fuera, ese día gastas menos de casa: lo que sobre, para el día siguiente. Suplementos en <b>zumub.com</b> con el código <b>ELVYFIT</b>: un bote de isolate de 1 kg te dura un mes.</div>
+</div>
+<div class="main-sec s10">
+  <div class="sec-title">Tus <span>Variaciones</span></div>
+  <div id="varWrap"><div class="noscript-warn">⚠️ Si no ves las variaciones, abre este plan en <b>Chrome</b> o <b>Safari</b>.</div></div>
+</div>
+<div class="main-sec s4">
+  <div class="sec-title">Tu <span>Cocina</span></div>
+  <div class="info-box ib-red">👨‍🍳 <b>Cómo pesar:</b> carne, pescado, arroz, pasta, patata y boniato en crudo (arroz cocido 220 g = 80 g crudo). El aceite, con cuchara: 1 cucharada sopera ≈ 10 g, 1 cucharadita ≈ 4 g. Tortitas de arroz: cada una pesa unos 7 g.</div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">📦 Prepara la C2 de antemano</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)">Domingo y miércoles cocinas 3 días de C2 de golpe: carne a la plancha o al horno, arroz o pasta y verdura. En la nevera aguantan bien 3 días. Así a las 13 h llegas, 2-3 min de microondas, comes y te da tiempo a la siesta. Y si ese día estás en casa de un cliente, te la llevas.</div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">🍳 C1 · Desayuno (5 minutos)</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)"><b>Opción A (entre semana):</b> tu yogur de siempre, pero que llene. Un bol con el queso fresco batido, la avena, el plátano a trozos, los arándanos y las nueces. Puedes dejarlo hecho la noche antes. <b>Opción B (finde):</b> pan de espelta tostado, 1 huevo + las claras revueltos en sartén antiadherente sin aceite, aguacate encima y el plátano.</div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">🍚 C2 · Comida</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)">Carne del día + arroz o pasta + verdura. El aceite, en crudo por encima al servir o para hacer la carne a la plancha.</div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">🍎 C3 · Merienda (antes de entrenar)</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)">Shaker con el scoop de isolate + los 5 g de creatina y 250-300 ml de agua, tortitas de arroz y una manzana. Lo llevas en la bolsa y te lo tomas 1 h antes de entrenar. <b>Variante:</b> en lugar de las tortitas, <b><span data-v="crema">—</span> g de crema de arroz</b> con agua caliente; deja que temple y añade el scoop al final.</div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">🌙 C4 · Cena</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)">Carne o pescado del día + patata o boniato (al horno, al micro con piel 8-10 min o hervida) + verdura. Martes y jueves llegas tarde del fútbol: deja la patata hecha antes y solo haces el pescado a la plancha.</div></div>
+</div>
+<div class="main-sec s5">
+  <div class="sec-title">Tu <span>Entrenamiento</span></div>
+  <div class="info-box ib-red"><b>🏋️ 5 días, máximo 1 hora.</b> Lunes Push · Martes Pull · Miércoles Pierna · Jueves descanso · Viernes Torso · Sábado Pierna. <b>2 series por ejercicio:</b> la 1ª a 6-8 reps y la 2ª a 8-10 reps bajando un poco el peso (~10 %). <b>3 min de descanso</b> entre series. Antes del primer ejercicio, 1-2 series de aproximación con poco peso (no se apuntan).</div>
+  <div class="meal-card" style="margin-bottom:14px"><div class="meal-head"><div class="meal-name">📅 Tu semana</div></div><div class="meal-foods"><div class="wk-grid"><div class="wk-d"><b>LUNES</b>Push</div><div class="wk-d"><b>MARTES</b>Pull + fútbol</div><div class="wk-d"><b>MIÉRCOLES</b>Pierna</div><div class="wk-d"><b>JUEVES</b>Descanso de gym · fútbol</div><div class="wk-d"><b>VIERNES</b>Torso + abs</div><div class="wk-d"><b>SÁBADO</b>Pierna (si no hay partido)</div><div class="wk-d"><b>DOMINGO</b>Partido o descanso · báscula</div></div></div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">⚽ Cómo encajarlo con el fútbol</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)"><b>Martes:</b> el Pull antes del fútbol; no toca pierna, así que llegas fresco. <b>Fin de semana:</b> la segunda pierna va el día que <b>no</b> tienes partido. Partido el domingo → pierna el sábado por la mañana. Partido el sábado → pierna el domingo. Si la haces en domingo, apúntala igual en la pestaña SAB.</div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">🌱 Tus 2 primeras semanas</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)">Empiezas de cero: semanas 1 y 2 son para aprender. Elige un peso con el que podrías hacer <b>2 repeticiones más</b> y clava la técnica. Las agujetas son normales. <b>Desde la semana 3</b>, series al fallo: la última repetición es la última que te sale bien.</div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">🦵 Pierna y rodilla derecha</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)">Calienta 5 min de bici suave. Baja solo hasta donde no notes nada y con la rodilla en línea con el pie. En hack, prensa y extensión sube el peso poco a poco: aquí solo vas al fallo desde la semana 3 <b>si no has tenido ninguna molestia</b>. Dolor = para, y me escribes.</div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">📈 Sobrecarga progresiva: cómo subir</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)">Si en las 2 series llegas al tope del rango (8 reps en la 1ª y 10 en la 2ª), la semana siguiente <b>sube el peso</b> (2,5-5 kg en máquinas grandes, 1-2 kg en hombro y brazo). Si no llegas, mismo peso y una repetición más. Apunta cada serie en Progreso: ahí se ve si vas subiendo.</div></div>
+  <div id="entrenoWrap"><div class="noscript-warn">⚠️ Si no ves tu rutina, abre este plan en <b>Chrome</b> o <b>Safari</b>.</div></div>
+</div>
+<div class="main-sec s9">
+  <div class="sec-title">Tus <span>Estiramientos</span></div>
+  <div class="info-box ib-blue">Suave, sin rebotes y respirando. Con la <b>rodilla derecha</b>, solo hasta donde no notes nada.</div>
+  <div class="ex-item"><div class="ex-head"><div class="ex-name">Gato-camello (movilidad columna)</div><div class="ex-sets">45 s</div></div><a class="video-btn" href="https://www.youtube.com/watch?v=J99uL4J5khE" target="_blank" rel="noopener">▶ Ver vídeo</a></div><div class="ex-item"><div class="ex-head"><div class="ex-name">Isquios tumbado con banda o toalla</div><div class="ex-sets">45 s × 2 (cada pierna)</div></div><a class="video-btn" href="https://www.youtube.com/watch?v=fk26DB44VNg" target="_blank" rel="noopener">▶ Ver vídeo</a></div><div class="ex-item"><div class="ex-head"><div class="ex-name">Isquios sentado, una pierna</div><div class="ex-sets">45 s × 2 (cada pierna)</div></div><a class="video-btn" href="https://www.youtube.com/watch?v=t19U1wN2mHE" target="_blank" rel="noopener">▶ Ver vídeo</a></div><div class="ex-item"><div class="ex-head"><div class="ex-name">Cuádriceps de pie</div><div class="ex-sets">40 s × 2 (cada pierna)</div></div><a class="video-btn" href="https://www.youtube.com/watch?v=w2n_Hf-q76w" target="_blank" rel="noopener">▶ Ver vídeo</a></div><div class="ex-item"><div class="ex-head"><div class="ex-name">Flexor de cadera en zancada</div><div class="ex-sets">45 s × 2 (cada lado)</div></div><a class="video-btn" href="https://www.youtube.com/watch?v=8xZlzcMAtVQ" target="_blank" rel="noopener">▶ Ver vídeo</a></div><div class="ex-item"><div class="ex-head"><div class="ex-name">Glúteo figura 4 tumbado</div><div class="ex-sets">40 s × 2 (cada lado)</div></div><a class="video-btn" href="https://www.youtube.com/watch?v=C12bTqPVGDs" target="_blank" rel="noopener">▶ Ver vídeo</a></div><div class="ex-item"><div class="ex-head"><div class="ex-name">Aductores (mariposa)</div><div class="ex-sets">45 s</div></div><a class="video-btn" href="https://youtube.com/shorts/_9aRtyNy4Ik" target="_blank" rel="noopener">▶ Ver vídeo</a></div><div class="ex-item"><div class="ex-head"><div class="ex-name">Gemelo en la pared</div><div class="ex-sets">30 s × 2 (cada pierna)</div></div><a class="video-btn" href="https://www.youtube.com/watch?v=8nW0jFcLLy0" target="_blank" rel="noopener">▶ Ver vídeo</a></div><div class="ex-item"><div class="ex-head"><div class="ex-name">Rodillas al pecho (espalda baja)</div><div class="ex-sets">60 s</div></div><a class="video-btn" href="https://www.youtube.com/watch?v=LWTq1jPdzRo" target="_blank" rel="noopener">▶ Ver vídeo</a></div>
+  <div style="margin-top:6px;text-align:right;color:#4cd98a;font-weight:700;font-size:13px">⏱️ Total ≈ 11 minutos · cada día</div>
+</div>
+<div class="main-sec s6">
+  <div class="sec-title">Tu <span>Cardio</span> & <span>Actividad</span></div>
+  <div class="info-box ib-blue">🚶 <b><span data-v="pasos">—</span> pasos cada día, fútbol aparte.</b> Ahora haces unos 8.000: te faltan 2.000, unos <b>20 minutos andando</b>. Los ves en la app Fitness del iPhone. Con el fútbol y los pasos no te hace falta más cardio.</div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">💡 Trucos para llegar</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)">10 minutos andando después de comer y 10 después de cenar · aparca un poco más lejos · camina en las llamadas · los días que estás programando o cableando, levántate cada hora · el finde, paseo con tu novia</div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">🚴 Si un día no puedes andar</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)"><b>15-20 minutos</b> de bici estática a ritmo normal (respiración que te deja hablar) valen lo mismo que esos 2.000 pasos, y a la rodilla le va bien.</div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">⚽ Entrenos y partido</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)">Martes y jueves, entreno de fútbol. Fin de semana, partido. Come tu C3 antes de los entrenos; el día de partido, la C2 unas 3 h antes. Bebe medio litro de agua más. Si la rodilla te molesta jugando, para: un partido menos no cambia nada, una recaída sí.</div></div>
+</div>
+<div class="main-sec s7">
+  <div class="sec-title">Tus <span>Objetivos</span></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">🎯 Corto plazo</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)">Hacer las 4 comidas con los gramos exactos · aprender bien cada ejercicio con el ritmo 2-1-1-1 · llegar a los pasos cada día · apuntar cada serie</div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">📈 Medio plazo</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)">Que la báscula baje unos 0,4 kg por semana · subir cargas cada semana · cintura cada vez más estrecha · rodilla fuerte y sin molestias</div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">🏆 Largo plazo</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)">Verte fuerte, con menos grasa y más músculo, sentirte bien con tu cuerpo y saber qué hacer tú solo en el gym y en la cocina</div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">🔑 Por qué esta vez sí</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)">Ya probaste el gym y no funcionó. La diferencia ahora: sabes cuánto comer, qué hacer cada día y con qué peso, y yo lo reviso cada semana.</div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">📏 Cómo medimos que vas bien</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)">Báscula 1 vez por semana, domingo en ayunas. La primera semana puede subir algo por el agua (entreno nuevo y creatina): no es grasa. Fotos cada 2 semanas (frente, perfil y espalda, misma luz). Cada domingo, reporte a Marc con «📤 Enviar a Marc».</div></div>
+  <div class="meal-card" style="margin-bottom:12px"><div class="meal-head"><div class="meal-name">💬 Sueño, fiesta y alcohol</div></div><div class="meal-foods" style="line-height:1.8;color:var(--light-gray)">Duermes 7 h: intenta acercarte a 7 h 30 - 8 h, que es cuando de verdad recuperas y creces; la siesta suma. El alcohol es lo que más te puede frenar: kcal que no llenan, peor sueño y peor recuperación. No hace falta que dejes de salir: elige qué noche vale la pena, cena con proteína antes, ve alternando con agua y ponte un tope de copas antes de salir. Nunca la noche antes del partido. Al día siguiente, plan normal, sin compensar.</div></div>
+</div>
+<div class="main-sec s8">
+  <div class="sec-title" id="trkTitulo">Tu <span>Progreso</span> · 8 Semanas</div>
+  <div class="trk-intro">💾 Aquí tienes <b>cada serie de cada ejercicio</b> (2 series: 6-8 y 8-10 reps). Apunta el <span style="color:var(--cyan)">kg</span> y las <span style="color:var(--yellow)">reps</span> que haces en cada serie, cada semana: <b>se guarda solo</b> en cuanto escribes. Objetivo: superar la semana anterior en peso o reps. Ábrelo en Chrome/Safari. Al acabar la semana, elige la <b>semana</b> y dale a <b>📤 Enviar a Marc</b>.</div>
+  <noscript><div class="noscript-warn">⚠️ Para guardar tu progreso, abre este plan en <b>Chrome</b> o <b>Safari</b>.</div></noscript>
+  <div class="savewarn" id="saveWarn"></div>
+  <div class="bw-box"><h4>⚖️ PESO CORPORAL (KG) · DOMINGO EN AYUNAS</h4><div id="bwWrap"></div></div>
+  <div id="objWrap"></div>
+  <div id="trackerWrap"><div class="noscript-warn">⚠️ Para apuntar y guardar tu progreso, abre este plan en <b>Chrome</b> o <b>Safari</b>.</div></div>
+  <div class="btn-group"><label class="semsel" for="semEnvio">Semana <select id="semEnvio" onchange="this.setAttribute('data-elegida','1')"><option value="1">S1</option></select></label><button class="btn btn-wa" onclick="sendToMarc()">📤 Enviar a Marc</button><button class="btn btn-save" onclick="showSummary()">📈 Ver resumen</button><button class="btn btn-save" style="background:#2b6cb0" onclick="saveTrk('boton')">💾 Guardar</button></div>
+  <div class="btn-group" style="margin-top:10px"><button class="btn btn-reset" onclick="bajarCopia()">📥 Descargar copia</button><button class="btn btn-reset" onclick="document.getElementById('fileIn').click()">📂 Restaurar copia</button><button class="btn btn-reset" onclick="resetTrk()">🗑️ Borrar todo</button></div>
+  <input type="file" id="fileIn" accept="application/json,.json" style="display:none" onchange="subirCopia(this)">
+  <p class="saved-note" id="savedNote"></p>
+</div>
+
+</main>
+
+<footer><div class="logo">ELVYFIT</div><p>Plan personalizado para Marc Ortega · Recomposición 2.500 kcal</p><p style="margin-top:6px">Coach: Marc Elvira · <a href="https://instagram.com/elvyfit9" target="_blank" style="color:var(--red)">📸 @elvyfit9</a></p><p style="margin-top:10px">Come. Entrena. Descansa. Repite.</p></footer>
+
+
+<div id="sumModal" onclick="if(event.target===this)closeSummary()"><div class="sum-box"><div class="sum-head"><div class="sum-title">📈 RESUMEN DE TU PROGRESIÓN</div><button class="btn btn-reset" onclick="closeSummary()">✕ Cerrar</button></div><div id="sumBody"></div></div></div>
+<script src="elvyfit-motor.js"></script>
+<script src="datos-marc-ortega.js"></script>
+<script>
+/* ============================================================
+   Pinta dieta, compra, entreno y progreso desde datos-marc-ortega.js,
+   calculando con elvyfit-motor.js. Nada va escrito a mano.
+   ============================================================ */
+/* Clave fija de cada casilla del seguimiento: día + ejercicio (por su nombre) + serie + semana.
+   No depende del orden de los ejercicios: aunque se añadan, quiten o reordenen, cada peso sigue en su ejercicio. */
+function claveSerie(day, ei, si, w, campo){
+  var e=day.ejercicios[ei], n=0; for(var j=0;j<ei;j++) if(day.ejercicios[j].nombre===e.nombre) n++;
+  return day.id+'|'+e.nombre+(n?'#'+(n+1):'')+'|s'+(si+1)+'|w'+w+'|'+campo;
+}
+var PLAN_OK = (typeof ELVYFIT !== "undefined" && typeof CLIENTE !== "undefined");
+/* SEMANAS SIN LÍMITE: se ven 8 semanas. Si hay algo apuntado en la última a la vista,
+   la primera columna pasa a ser la semana anterior a la que apunta ("anterior") y detrás salen semanas nuevas.
+   La numeración sigue (S7, S8, S9…). Las semanas viejas siguen en la página, ocultas: se guardan y llegan a Coach. */
+function ultimaSemana(){
+  var u=0;
+  function mira(k,v){ if(v==null||String(v).trim()==='') return; var m=/\|w(\d+)\|/.exec(k)||/^pc_(\d+)$/.exec(k)||/_w(\d+)_(?:kg|rep)$/.exec(k)||/^peso_w(\d+)$/.exec(k); if(m) u=Math.max(u,+m[1]); }
+  function de(raw){ try{ var o=JSON.parse(raw); if(!o) return; var d=o.d||o; for(var k in d) mira(k,d[k]); }catch(e){} }
+  try{ var K=CLIENTE.clave, KO=CLIENTE.claveAntigua; de(localStorage.getItem(K)); de(sessionStorage.getItem(K)); if(KO) de(localStorage.getItem(KO)); }catch(e){}
+  var P=(typeof CLIENTE!=='undefined'&&CLIENTE.progreso)||{};
+  for(var dia in P){ if(dia==='pesoCorporal'){ for(var w in P[dia]) mira('pc_'+w,P[dia][w]); continue; }
+    if(dia==='pasosSemana') continue;
+    for(var ex in P[dia]) for(var w2 in P[dia][ex]) if((P[dia][ex][w2]||[]).some(function(x){ return String(x).trim(); })) u=Math.max(u,+w2); }
+  return u;
+}
+var VENTANA={ini:1,fin:8};
+function calculaVentana(extra){
+  var u=Math.max(ultimaSemana(), extra||0), ini=1;
+  while(u>=ini+7) ini=u-1;
+  VENTANA={ini:ini,fin:ini+7}; return VENTANA;
+}
+calculaVentana();
+(function(){
+  if (!PLAN_OK) {
+    var av = '<div class="noscript-warn">⚠️ No se han podido cargar los datos del plan. Abre el enlace completo en <b>Chrome o Safari</b> y recarga la página.</div>';
+    ["dietWrap","compraWrap","entrenoWrap","trackerWrap"].forEach(function(id){ var e=document.getElementById(id); if(e) e.innerHTML=av; });
+    return;
+  }
+  var E = ELVYFIT, C = CLIENTE;
+  var esc = function(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;"); };
+  function txt(k){ return (C.textos && C.textos[k]) || (E.ALIMENTOS[k] ? E.ALIMENTOS[k].n : k); }
+  function coma(n, d){ var s=Number(n).toFixed(d===undefined?1:d).replace(/[.,]0$/,""); return s.replace(".", ","); }
+
+  var OBJ = E.objetivo(C.peso, C.kcal, C.ratios);
+  var GST = E.gasto({ peso:C.peso, altura:C.perfil.altura, edad:C.perfil.edad, sexo:C.perfil.sexo,
+    pasos:C.pasos, trabajo:C.perfil.trabajo, gymDias:C.perfil.gymDias, gymMin:C.perfil.gymMin,
+    deporteDias:C.perfil.deporteDias, deporteMin:C.perfil.deporteMin });
+  if(C.gastoTotal) GST.total=C.gastoTotal; /* gasto que ya figuraba en el planning (si se indica) */
+  var DIAS = C.dias.map(function(d){ return { dia:d.dia, comidas:E.ajustarDia(d.comidas, d.kcal ? E.objetivo(C.peso, d.kcal, C.ratios) : OBJ, C.soloEstos) }; });
+
+  var QCL = { carbo:"m-carb", fruta:"m-carb", prote:"m-prot", supl:"m-prot", grasa:"m-fat", verdura:"m-veg" };
+
+  /* ----- qué ha cambiado: se compara con el plan de antes del último ajuste ----- */
+  var A = C.ajuste || {};
+  var PREV = !(A.desdeKcal && A.desdeKcal !== C.kcal) ? null
+    : A.diasAntes ? A.diasAntes   /* gramos tal cual los veía antes del ajuste */
+    : C.dias.map(function(d){
+    return { dia:d.dia, comidas:E.ajustarDia(d.comidas, E.objetivo(A.desdePeso || C.peso, A.desdeKcal, C.ratios), C.soloEstos) };
+  });
+  /* la misma comida en el plan de antes (por nombre: si un día se quita una comida, las otras no se mueven de sitio) */
+  /* cantidad que se ve en la dieta: algunas frutas llevan también las unidades */
+  function cantidadTxt(k, g){
+    if (k === "mandarina") return g + " g (" + Math.max(1, Math.round(g / 72)) + " mandarinas)";
+    return E.cantidad(k, g);
+  }
+  function comidaAntes(di, c, ci){
+    if (!PREV || !PREV[di]) return null;
+    var l = PREV[di].comidas.filter(function(x){ return x.titulo === c.titulo; });
+    return l.length ? l[0] : (A.diasAntes ? null : PREV[di].comidas[ci] || null);
+  }
+  function sumaSemana(D){
+    var t={}; D.forEach(function(d){ d.comidas.forEach(function(c){ c.items.forEach(function(it){ t[it[0]]=(t[it[0]]||0)+it[1]; }); }); });
+    return t;
+  }
+  var TOT_NOW = sumaSemana(DIAS), TOT_PREV = PREV ? sumaSemana(PREV) : null;
+  /* flecha ▲ verde si sube, ▼ naranja si baja; vacío si el cambio es mínimo */
+  function flecha(dif, sufijo, umbral){
+    if (Math.abs(dif) < (umbral || 5)) return "";
+    var sube = dif > 0;
+    return '<span class="chg ' + (sube ? "up" : "down") + '">' + (sube ? "▲ +" : "▼ −") + sufijo + '</span>';
+  }
+  function cantFlecha(dif, clave, sufijo){
+    var a = E.ALIMENTOS[clave] || {};
+    return flecha(dif, E.peso(Math.abs(dif), a.ml) + (sufijo || ""));
+  }
+
+  /* ---------- DIETA ---------- */
+  function ficha(c, di, ci){
+    var m = E.macros(c.items), filas = "", antes = null;
+    var ca = comidaAntes(di, c, ci);
+    if (ca) {
+      antes = {}; ca.items.forEach(function(it){ antes[it[0]] = (antes[it[0]] || 0) + it[1]; });
+    }
+    c.items.forEach(function(it){
+      var a = E.ALIMENTOS[it[0]]; if (!a) return;
+      var tag = "";
+      if (antes) tag = antes[it[0]] ? cantFlecha(it[1] - antes[it[0]], it[0], " al día") : '<span class="chg new">NUEVO</span>';
+      else if ((A.nuevosAlimentos || []).indexOf(it[0]) >= 0) tag = '<span class="chg ok">✓ NUEVO</span>';   /* alimento nuevo sin cambio de kcal */
+      filas += '<div class="food-row"><span class="food-item">' + esc(E.nombre(it[0], txt(it[0])))
+             + '</span><span class="food-end"><span class="food-qty ' + (QCL[a.cat] || "") + '">' + esc(cantidadTxt(it[0], it[1]))
+             + '</span>' + tag + '</span></div>';
+      filas += alternativas(it, c);
+    });
+    var ob = "", orig = C.dias[di] && C.dias[di].comidas[ci], B = orig && orig.opcionB;
+    if (B) {
+      var mb = E.macros(B.items), fb = "";
+      B.items.forEach(function(it){
+        var a = E.ALIMENTOS[it[0]]; if (!a) return;
+        fb += '<div class="food-row"><span class="food-item">' + esc(E.nombre(it[0], txt(it[0]))) + '</span><span class="food-end"><span class="food-qty ' + (QCL[a.cat] || "") + '">'
+            + esc(E.cantidad(it[0], it[1])) + '</span></span></div>';
+      });
+      ob = '<div class="opt-b"><div class="opt-b-head"><span>🔁 ' + esc(B.titulo) + '</span><span class="meal-cal">≈' + Math.round(mb.kcal) + ' kcal · P' + Math.round(mb.p)
+         + '·C' + Math.round(mb.c) + '·G' + Math.round(mb.g) + '</span></div>' + fb + (B.nota ? '<div class="opt-b-nota">' + esc(B.nota) + '</div>' : '') + '</div>';
+    }
+    return '<div class="meal-card"><div class="meal-head"><div class="meal-name">' + esc(c.titulo)
+         + '</div><div class="meal-cal">≈' + Math.round(m.kcal) + ' kcal · P' + Math.round(m.p)
+         + '·C' + Math.round(m.c) + '·G' + Math.round(m.g) + '</div></div><div class="meal-foods">' + (B ? '<div class="opt-a">OPCIÓN A</div>' : '') + filas + '</div>' + ob + '</div>';
+  }
+  /* alternativas de datos (C.alternativas): mismos gramos ("peso") o mismas kcal ("kcal"), redondeado a 5 g */
+  function alternativas(it, c){
+    var L = (C.alternativas || {})[it[0]] || [], h = "";
+    L.forEach(function(x){
+      var b = E.ALIMENTOS[x.k]; if (!b) return;
+      if (x.en && c && String(c.titulo).indexOf(x.en) < 0) return;   /* alternativa solo en esa comida */
+      var g = x.modo === "kcal" ? Math.round(E.macros([it]).kcal / E.macros([[x.k, 100]]).kcal * 100 / 5) * 5 : it[1];
+      h += '<div class="food-row alt-row"><span class="food-item">↔ o ' + esc(E.nombre(x.k, txt(x.k)))
+         + '</span><span class="food-end"><span class="food-qty ' + (QCL[b.cat] || "") + '">' + esc(E.cantidad(x.k, g)) + '</span>'
+         + (x.nuevo ? '<span class="chg ok">✓ NUEVO</span>' : '') + '</span></div>';
+    });
+    return h;
+  }
+  function pintaDieta(){
+    var radios="", chips="", panes="";
+    DIAS.forEach(function(d,i){
+      radios += '<input type="radio" name="dd" id="dd'+i+'" class="tgl"'+(i===0?" checked":"")+'>';
+      chips  += '<label for="dd'+i+'" class="chip">'+esc(d.dia)+'</label>';
+      var cards="", tot=[];
+      if (PREV && PREV[i]) PREV[i].comidas.forEach(function(pc){
+        if (d.comidas.some(function(c){ return c.titulo === pc.titulo; })) return;
+        cards += '<div class="meal-card meal-off"><div class="meal-head"><div class="meal-name">' + esc(pc.titulo)
+               + '</div><div class="meal-cal"><span class="chg down">QUITADA HOY</span></div></div><div class="meal-foods">'
+               + esc(A.quitada || "Este día no la haces.") + '</div></div>';
+      });
+      d.comidas.forEach(function(c){ cards += ficha(c, i, d.comidas.indexOf(c)); tot.push(E.macros(c.items)); });
+      var t = E.suma(tot);
+      panes += '<div class="day-pane dpd'+i+'"><div class="meal-grid">'+cards+'</div>'
+             + '<div class="info-box ib-red" style="margin-top:16px">🎯 <b>Total '+esc(d.dia)+':</b> 🔥 '+E.num(t.kcal)
+             + ' kcal · 💪 P'+Math.round(t.p)+' · 🍞 C'+Math.round(t.c)+' · 🥑 G'+Math.round(t.g)+'</div></div>';
+    });
+    document.getElementById("dietWrap").innerHTML = radios + '<div class="chip-tabs">'+chips+'</div>' + panes;
+  }
+
+  /* ---------- COMPRA (suma exacta de los 7 días) ---------- */
+  function pintaCompra(){
+    var tot = E.totalSemana ? E.totalSemana(DIAS) : null;
+    if (!tot) { tot={}; DIAS.forEach(function(d){ d.comidas.forEach(function(c){ c.items.forEach(function(it){ tot[it[0]]=(tot[it[0]]||0)+it[1]; }); }); }); }
+    var cajas = [
+      { cl:"prot", t:"🥩 Proteínas", cats:["supl","prote"], f:[] },
+      { cl:"carb", t:'🍞 Carbohidratos <span style="font-size:10px;color:var(--gray)">(peso en crudo)</span>', cats:["carbo","fruta"], f:[] },
+      { cl:"fat",  t:"🥑 Grasas y lácteos", cats:["grasa"], f:[] },
+      { cl:"veg",  t:"🥦 Verdura y extras", cats:["verdura"], f:[] }
+    ];
+    Object.keys(tot).forEach(function(k){
+      var a = E.ALIMENTOS[k]; if (!a) return;
+      cajas.forEach(function(b){ if (b.cats.indexOf(a.cat)>=0) b.f.push({k:k,a:a,g:tot[k]}); });
+    });
+    var html = "";
+    cajas.forEach(function(b){
+      b.f.sort(function(x,y){ return b.cats.indexOf(x.a.cat)-b.cats.indexOf(y.a.cat) || y.g-x.g; });
+      var rows = "";
+      b.f.forEach(function(x){
+        var q;
+        if (x.k==="huevo") q = Math.round(x.g/60) + " uds";
+        else if (x.k==="isolate") q = Math.round(x.g) + " g (" + Math.round(x.g/30) + " scoops)";
+        else if (x.k==="platano") q = E.peso(x.g) + " (~" + Math.ceil(x.g/120) + " uds)";
+        else if (x.a.caps) q = Math.round(x.g) + " cápsulas";
+        else if (x.k==="tortas_arroz") q = E.peso(x.g) + " (~" + Math.round(x.g/7) + " tortitas)";
+        else if (x.k==="mandarina") q = E.peso(x.g) + " (~" + Math.round(x.g/72) + " mandarinas)";
+        else if (x.k==="manzana") q = E.peso(x.g) + " (~" + Math.round(x.g/200) + " manzanas)";
+        else q = E.peso(x.g, x.a.ml);
+        rows += '<div class="shop-row"><span class="n">'+esc(txt(x.k).split(",")[0])+'</span><span class="q">'+q+(TOT_PREV ? ' ' + cantFlecha((TOT_NOW[x.k]||0) - (TOT_PREV[x.k]||0), x.k, ' esta semana') : '')+'</span></div>';
+      });
+      if (b.cl==="veg") rows += (C.extraCompra||[]).map(function(x){ return '<div class="shop-row"><span class="n">'+esc(x[0])+'</span><span class="q">'+esc(x[1])+'</span></div>'; }).join('')
+                             + '<div class="shop-row"><span class="n">Sal · especias</span><span class="q">al gusto</span></div>';
+      html += '<div class="shop-box '+b.cl+'"><div class="shop-title">'+b.t+'</div>'+rows+'</div>';
+    });
+    document.getElementById("compraWrap").innerHTML = '<div class="shop-grid">'+html+'</div>';
+  }
+
+  /* ---------- ENTRENO ---------- */
+  function serieTxt(r){ return r.length + (r.length===1?" serie · ":" series · ") + (r.every(function(x){return x===r[0];}) && r.length>2 ? r[0]+" reps" : r.join("·")); }
+  function pintaEntreno(){
+    var radios="", chips="", panes="";
+    C.rutina.forEach(function(d,i){
+      radios += '<input type="radio" name="tr" id="tr'+i+'" class="tgl"'+(i===0?" checked":"")+'>';
+      chips  += '<label for="tr'+i+'" class="chip">'+esc(d.chip||d.id)+'</label>';
+      var ex = "";
+      d.ejercicios.forEach(function(e){
+        ex += '<div class="ex-item"><div class="ex-head"><div class="ex-name">'+esc(e.nombre)+(e.nuevo?' <span class="chg ok">✓ NUEVO</span>':'')+'</div><div class="ex-sets">'+serieTxt(e.reps)+'</div></div>'
+            + (e.nota ? '<div class="ex-ss">' + esc(e.nota) + '</div>' : '')
+            + '<div class="ex-detail">' + (C.entreno && C.entreno.detalle ? C.entreno.detalle : "🔥 <b>Todas las series al fallo</b> · ⏱️ <b>3 min de descanso</b>") + '</div>'
+            + (e.video ? '<a class="video-btn" href="'+e.video+'" target="_blank" rel="noopener">▶ Ver vídeo</a>' : '')
+            + '<div class="ex-tip">' + (C.entreno && C.entreno.tip ? C.entreno.tip : "Técnica perfecta SIEMPRE.") + '</div></div>';
+      });
+      panes += '<div class="day-pane tp'+i+'"><div class="day-pane-title" style="color:'+d.color+'">'+esc(d.titulo)+'</div>'+ex+'</div>';
+    });
+    document.getElementById("entrenoWrap").innerHTML = radios + '<div class="chip-tabs">'+chips+'</div>' + panes;
+  }
+
+  /* ---------- PROGRESO ---------- */
+  function pintaTracker(){
+    var SEM = VENTANA.fin, INI = VENTANA.ini, radios="", chips="", panes="";
+    var wo = function(w){ return w<INI ? ' wo' : ''; };
+    var cab = function(w){ return 'SEM '+w+(w===INI&&INI>1?'<span class="ant">anterior</span>':''); };
+    C.rutina.forEach(function(d,i){
+      radios += '<input type="radio" name="pg" id="pg'+i+'" class="tgl"'+(i===0?" checked":"")+'>';
+      chips  += '<label for="pg'+i+'" class="chip">'+esc(d.id)+'</label>';
+      var ex = "";
+      d.ejercicios.forEach(function(e,ei){
+        var th1='<th class="scol">SERIE</th>', th2='<th class="scol"></th>';
+        for (var w=1; w<=SEM; w++){ th1+='<th colspan="2" class="wk'+wo(w)+'">'+cab(w)+'</th>'; th2+='<th class="kgh'+wo(w)+'">KG</th><th class="reph'+wo(w)+'">REP</th>'; }
+        var body="";
+        e.reps.forEach(function(r,si){
+          var cells="";
+          for (var w=1; w<=SEM; w++){
+            var b = d.id+"_e"+(ei+1)+"_s"+(si+1)+"_w"+w;
+            cells += '<td class="'+wo(w).trim()+'"><input type="text" inputmode="decimal" maxlength="5" class="ti ik" id="'+b+'_kg" data-k="'+esc(claveSerie(d,ei,si,w,'kg'))+'" placeholder="kg"></td>'
+                   + '<td class="'+wo(w).trim()+'"><input type="text" inputmode="numeric" maxlength="3" class="ti ir" id="'+b+'_rep" data-k="'+esc(claveSerie(d,ei,si,w,'rep'))+'" placeholder="r"></td>';
+          }
+          body += '<tr data-serie="'+(si+1)+'"><td class="scol">Serie '+(si+1)+'<span class="obj">obj '+esc(r)+'</span></td>'+cells+'</tr>';
+        });
+        ex += '<div class="ex-track" data-ex="'+esc(e.nombre)+'" data-day="'+esc(d.id)+'"><div class="ex-track-head"><span class="ex-track-name">'+esc(e.nombre)
+            + '</span><span class="ex-track-badge">'+serieTxt(e.reps)+'</span>'+(e.nuevo?' <span class="chg ok">✓ NUEVO</span>':'')+'</div><div class="tscroll"><table class="tracker"><thead><tr>'+th1
+            + '</tr><tr class="sub">'+th2+'</tr></thead><tbody>'+body+'</tbody></table></div></div>';
+      });
+      panes += '<div class="day-pane pp'+i+'"><div class="day-pane-title" style="color:'+d.color+'">'+esc(d.id)+' · '+esc(d.titulo)+'</div>'+(d.aviso ? '<div class="info-box ib-blue" style="margin:0 0 14px">'+esc(d.aviso)+'</div>' : '')+ex+'</div>';
+    });
+    document.getElementById("trackerWrap").innerHTML = radios + '<div class="chip-tabs">'+chips+'</div>' + panes;
+    /* peso corporal: misma ventana y mismos id (pc_1, pc_2…) */
+    var ph='', pi='';
+    for (var w2=1; w2<=SEM; w2++){ ph+='<th class="'+wo(w2).trim()+'">S'+w2+(w2===INI&&INI>1?'<span class="ant">anterior</span>':'')+'</th>';
+      pi+='<td class="'+wo(w2).trim()+'"><input type="text" inputmode="decimal" maxlength="5" class="ti" id="pc_'+w2+'" placeholder="kg"></td>'; }
+    var bw=document.getElementById("bwWrap"); if (bw) bw.innerHTML='<table class="bw-table"><tr>'+ph+'</tr><tr>'+pi+'</tr></table>';
+    var tt=document.getElementById("trkTitulo"); if (tt) tt.innerHTML='Tu <span>Progreso</span> · '+(INI>1?'Sem '+INI+'–'+SEM:'8 Semanas');
+  }
+  window.PINTA_TRACKER = pintaTracker;
+
+  /* ---------- números dentro de los textos ---------- */
+  function gramosLun(k, comida){
+    var g=0; DIAS[0].comidas.forEach(function(c,ci){ if (comida!==undefined && ci!==comida) return; c.items.forEach(function(it){ if(it[0]===k) g+=it[1]; }); });
+    return g;
+  }
+  var PREAL = Math.round(DIAS.reduce(function(s,d){ return s + E.suma(d.comidas.map(function(c){ return E.macros(c.items); })).p; },0) / DIAS.length);
+  function pintaNumeros(){
+    var o=OBJ, p=C.perfil, sup=C.kcal-GST.total;
+    var V = {
+      kcal:E.num(o.kcal), agua:E.agua(C.peso)+" L", p:o.p, c:o.c, g:o.g, peso:coma(C.peso), pasos:E.num(C.pasos),
+      ratiop:coma(o.rp,2), ratiog:coma(o.rg,2), tmb:E.num(GST.tmb), gasto:E.num(GST.total),
+      superavit:(sup>=0?"+":"−")+E.num(Math.abs(sup)),
+      kcalp:E.num(o.p*4), kcalc:E.num(o.c*4), kcalg:E.num(o.g*9),
+      c1pan:gramosLun("pan_espelta",0), c1platano:gramosLun("platano",0), c1miel:gramosLun("miel",0),
+      c3avena:gramosLun("avena",2), c3leche:gramosLun("leche",2), c3platano:gramosLun("platano",2), c3miel:gramosLun("miel",2),
+      c3iso:gramosLun("isolate",2), c3crema:gramosLun("crema_arroz",2), preal:PREAL,
+      gpasos:E.num(GST.pasos), ggym:E.num(GST.gym), gdep:E.num(GST.deporte), gtrab:E.num(GST.trabajo), gtef:E.num(GST.tef),
+      km:coma(GST.km,1), deficit:E.num(Math.abs(sup)), crema:Math.round(E.macros([["tortas_arroz",gramosLun("tortas_arroz",2)]]).kcal/E.macros([["crema_arroz",100]]).kcal*100/5)*5
+    };
+    var els=document.querySelectorAll("[data-v]");
+    for (var i=0;i<els.length;i++){ var k=els[i].getAttribute("data-v"); if (V[k]!==undefined) els[i].textContent=V[k]; }
+  }
+
+  /* ---------- último ajuste: lo nuevo, con flechas. Sale en Perfil y en Dieta ---------- */
+  function bloqueAjuste(){
+    var x = (C.historial || []).slice(-1)[0];
+    if (!x && !PREV) return "";
+    var filas = "";
+    if (PREV) {
+      var dk = C.kcal - A.desdeKcal;
+      filas += '<div class="aj-row"><span>🔥 Calorías al día</span><span><b>' + E.num(A.desdeKcal) + ' → ' + E.num(C.kcal)
+             + ' kcal</b> ' + flecha(dk, E.num(Math.abs(dk)) + " kcal", 1) + '</span></div>';
+      if (A.desdePeso && A.desdePeso !== C.peso) {
+        var dp = C.peso - A.desdePeso;
+        filas += '<div class="aj-row"><span>⚖️ Peso</span><span><b>' + coma(A.desdePeso) + ' → ' + coma(C.peso)
+               + ' kg</b> ' + flecha(dp, coma(Math.abs(dp)) + " kg", 0.05) + '</span></div>';
+      }
+      if (A.filas) A.filas.forEach(function(f){
+        filas += '<div class="aj-row"><span>' + esc(f[0]) + '</span><span><span class="chg ' + (f[1] === "up" ? "up" : "down") + '">'
+               + (f[1] === "up" ? "▲ " : "▼ ") + esc(f[2]) + '</span></span></div>';
+      });
+      else E.cambios(PREV, DIAS).forEach(function(m){
+        var dd = m.dif / 7;
+        if (Math.abs(dd) < 5) return;
+        var nom = txt(m.clave).split(" (")[0].split(",")[0];
+        filas += '<div class="aj-row"><span>' + esc(nom) + '</span><span>' + flecha(dd, E.peso(Math.round(Math.abs(dd)), m.ml) + " al día") + '</span></div>';
+      });
+    }
+    var nuevos = (A.nuevos || []).map(function(f){
+      return '<div class="aj-row"><span>' + esc(f[0]) + '</span><span><span class="chg ok">✓ ' + esc(f[1]) + '</span></span></div>';
+    }).join('');
+    return '<div class="aj-box"><div class="aj-head">📌 ÚLTIMO AJUSTE' + (x ? ' · ' + esc(String(x.fecha).toUpperCase()) : '') + '</div>'
+      + (x ? '<div class="aj-text">' + esc(x.texto) + '</div>' : '')
+      + (filas ? '<div class="aj-sub">LO QUE CAMBIA EN TU PLATO</div>' + filas : '')
+      + (nuevos ? '<div class="aj-sub">NUEVO</div>' + nuevos : '')
+      + '<div class="aj-foot">' + (PREV ? '▲ sube · ▼ baja. Cada comida lleva su flecha, y en COMPRA ves las cantidades de la semana ya actualizadas.'
+                                        : '✓ NUEVO en verde: lo tienes marcado en cada comida y en el entreno.') + '</div></div>';
+  }
+  function pintaCambios(){
+    var h = bloqueAjuste();
+    var a1 = document.getElementById("cambiosWrap"); if (a1) a1.innerHTML = h;
+    var a2 = document.getElementById("dietAjuste"); if (a2) a2.innerHTML = h;
+  }
+
+
+  /* ===== VARIACIONES (mismas kcal) y OBJETIVOS DE LA SEMANA ===== */
+  function pintaVariaciones(){
+    var W = document.getElementById("varWrap"), V = C.variaciones; if (!W || !V) return;
+    function cant(k, g){
+      if (k === "tortilla_int") return g + " g (" + Math.round(g/40) + " tortillas)";
+      if (k === "platano") return g + " g (~" + Math.max(1, Math.round(g/120)) + " plátanos)";
+      return E.cantidad(k, g);
+    }
+    function filas(items){
+      return items.map(function(it){ var a = E.ALIMENTOS[it[0]]; return '<div class="food-row"><span class="food-item">' + esc(E.nombre(it[0], txt(it[0]))) + '</span><span class="food-end"><span class="food-qty ' + ((a && QCL[a.cat]) || "") + '">' + esc(cant(it[0], it[1])) + '</span></span></div>'; }).join("");
+    }
+    function mtxt(m){ return Math.round(m.kcal) + ' kcal · P' + Math.round(m.p) + ' · C' + Math.round(m.c) + ' · G' + Math.round(m.g); }
+    /* lo que comes cada día en C2 y C4 (sin omega 3), para la auditoría */
+    function media(ci, sinOmega){
+      var ks = DIAS.map(function(d){ var it = d.comidas[ci].items.filter(function(x){ return !sinOmega || x[0] !== "omega3"; }); return E.macros(it); });
+      var s = { kcal:0, p:0, c:0, g:0 }; ks.forEach(function(m){ s.kcal += m.kcal; s.p += m.p; s.c += m.c; s.g += m.g; });
+      var n = ks.length, k = ks.map(function(m){ return m.kcal; });
+      return { kcal:s.kcal/n, p:s.p/n, c:s.c/n, g:s.g/n, min:Math.min.apply(null,k), max:Math.max.apply(null,k) };
+    }
+    var M2 = media(1, false), M4 = media(3, true);
+    function bloque(lista, M, etiqueta){
+      return lista.map(function(r){
+        var m = E.macros(r.items), d = Math.round(m.kcal - M.kcal);
+        return '<div class="meal-card"><div class="meal-head"><div class="meal-name">' + esc(r.titulo) + '</div><div class="meal-cal">' + mtxt(m) + '</div></div><div class="meal-foods">'
+          + filas(r.items)
+          + '<ol class="var-pasos">' + (r.pasos || []).map(function(x){ return '<li>' + esc(x) + '</li>'; }).join("") + '</ol>'
+          + '<div class="var-aud">✓ ' + etiqueta + ' media de tu semana: ' + Math.round(M.kcal) + ' kcal · P' + Math.round(M.p) + ' → esta receta ' + (d >= 0 ? "+" : "") + d + ' kcal</div>'
+          + '</div></div>';
+      }).join("");
+    }
+    var h = '';
+    h += '<div class="info-box ib-green">🔁 <b>Cambia la comida (C2) o la cena (C4) de cualquier día por una de estas recetas.</b> Tienen las mismas kcal y la misma proteína que tus comidas de siempre: el resto del día no cambia. Todo pesado en <b>crudo</b> (carne, pescado, arroz, pasta, patata, boniato); los ñoquis y las tortillas, tal cual salen del paquete.</div>';
+    h += '<div class="info-box ib-blue">🥤 <b>Batido:</b> 1 scoop (30 g) de isolate con <b>250-300 ml de agua</b>, nada más. Tómatelo cuando puedas en tu día: lo importante es no saltártelo.</div>';
+    h += '<div class="var-sub">🍝 Comida (C2) · tus comidas de ' + Math.round(M2.min) + ' a ' + Math.round(M2.max) + ' kcal</div>' + bloque(V.c2 || [], M2, "Tu C2:");
+    h += '<div class="var-sub">🌙 Cena (C4) · tus cenas de ' + Math.round(M4.min) + ' a ' + Math.round(M4.max) + ' kcal</div>' + bloque(V.c4 || [], M4, "Tu C4:");
+    /* verduras */
+    h += '<div class="var-sub">🥗 Verduras y ensaladas</div><div class="info-box ib-green">Cambia los <b>200 g de verdura</b> de tu comida o cena por cualquiera de estas. Todas están entre 30 y 60 kcal: no hace falta tocar nada más. Aliña con el aceite que ya lleva esa comida + vinagre o limón.</div>';
+    h += '<div class="meal-card"><div class="meal-foods"><table class="var-tab"><tr><th>Opción</th><th>Qué lleva</th><th style="text-align:right">kcal</th></tr>'
+       + (V.verduras || []).map(function(v){ var m = E.macros(v[1]); return '<tr><td style="color:#fff;font-weight:600">' + esc(v[0]) + '</td><td>' + v[1].map(function(x){ return esc(txt(x[0])) + ' ' + x[1] + ' g'; }).join(' · ') + '</td><td class="r">' + Math.round(m.kcal) + '</td></tr>'; }).join("")
+       + '</table></div></div>';
+    /* tortitas */
+    function eqTortitas(g){
+      var base = E.macros([["tortas_arroz", g]]);
+      return (V.tortitas || []).map(function(k){
+        var u = E.macros([[k, 100]]), gg = Math.round(base.kcal / u.kcal * 100 / 5) * 5, m = E.macros([[k, gg]]);
+        return '<tr><td style="color:#fff;font-weight:600">' + esc(txt(k)) + '</td><td class="r">' + esc(cant(k, gg)) + '</td><td class="r">' + Math.round(m.kcal) + '</td></tr>';
+      }).join("");
+    }
+    var g3 = gramosLun("tortas_arroz", 2);
+    h += '<div class="var-sub">🍘 Sustitutos de las tortitas</div><div class="info-box ib-green">Mismas kcal que tus tortitas de la merienda. La crema de arroz y la avena, con agua.</div>';
+    [[g3, "C3 · merienda"]].forEach(function(x){
+      var b = E.macros([["tortas_arroz", x[0]]]);
+      h += '<div class="meal-card"><div class="meal-head"><div class="meal-name">' + x[1] + ': ' + x[0] + ' g de tortitas (~' + Math.round(x[0]/7) + ')</div><div class="meal-cal">' + Math.round(b.kcal) + ' kcal</div></div><div class="meal-foods"><table class="var-tab"><tr><th>En su lugar</th><th style="text-align:right">Cantidad</th><th style="text-align:right">kcal</th></tr>' + eqTortitas(x[0]) + '</table></div></div>';
+    });
+    /* compra de equivalencias */
+    h += '<div class="var-sub">🛒 Lista de la compra de las variaciones</div><div class="info-box ib-red">Lo que necesitas <b>por cada vez que hagas la receta</b> (1 ración). Ese día no gastas la carne, el arroz o la patata de la comida o cena que cambias: lo que sobre, para otro día. La carne en el Esclat y lo demás en Mercadona.</div>';
+    (V.c2 || []).concat(V.c4 || []).forEach(function(r){
+      h += '<div class="meal-card"><div class="meal-head"><div class="meal-name">' + esc(r.titulo) + '</div><div class="meal-cal">1 ración</div></div><div class="meal-foods">' + filas(r.items) + '</div></div>';
+    });
+    W.innerHTML = h;
+  }
+  function pintaObjetivos(){
+    var W = document.getElementById("objWrap"), O = C.objetivosSemana; if (!W || !O) return;
+    var tit = { LUN:"LUNES · PUSH", MAR:"MARTES · PULL", MIE:"MIÉRCOLES · PIERNA", VIE:"VIERNES · TORSO", SAB:"SÁBADO · PIERNA" };
+    var h = '<div class="meal-card" style="border:1px solid #4cd98a"><div class="meal-head"><div class="meal-name">🎯 Tus pesos objetivo · semana ' + O.semana + ' <span class="chg ok">✓ NUEVO</span></div></div><div class="meal-foods"><p style="font-size:12px;color:var(--light-gray);margin-bottom:8px">' + esc(O.nota) + '</p>';
+    Object.keys(O.dias).forEach(function(d){
+      h += '<div style="color:#fff;font-weight:800;font-size:12px;margin:12px 0 4px">' + (tit[d] || d) + '</div><table class="var-tab obj-tab"><tr><th>Ejercicio</th><th style="text-align:center">1ª · 6-8</th><th style="text-align:center">2ª · 8-10</th></tr>'
+        + O.dias[d].map(function(x){ return '<tr><td>' + esc(x[0]) + '</td><td class="c" style="color:#6fd0ff">' + esc(x[1]) + '</td><td class="c" style="color:#ffd84d">' + esc(x[2]) + '</td></tr>'; }).join("") + '</table>';
+    });
+    W.innerHTML = h + '</div></div>';
+  }
+  /* gasto de cada tipo de día, con las mismas cuentas que la media de la semana */
+  function pintaGastoDias(){
+    var W=document.getElementById("gastoDias"); if(!W||!C.semanaGasto) return;
+    var p=C.perfil, gy=p.gymMin*3*GST.tmb/1440*0.8, fu=p.deporteMin*4*GST.tmb/1440*0.8, r=function(x){ return E.num(Math.round(x/50)*50); };
+    W.innerHTML='<table class="gst"><tr><th>Día</th><th>Gastas</th></tr>'+C.semanaGasto.map(function(d){
+      var t=(GST.tmb+GST.pasos+GST.trabajo+d[2]*gy+d[3]*fu)/0.9;
+      return '<tr><td><b style="color:#fff">'+esc(d[0])+'</b> · '+esc(d[1])+'</td><td>≈ '+r(t)+' kcal</td></tr>'; }).join("")
+      +'<tr class="tot"><td>Una hora de gym</td><td>≈ '+Math.round(gy/0.9/10)*10+' kcal</td></tr><tr class="tot"><td>90 min de fútbol</td><td>≈ '+Math.round(fu/0.9/10)*10+' kcal</td></tr></table>';
+  }
+  pintaGastoDias(); pintaNumeros(); pintaCambios(); pintaDieta(); pintaCompra(); pintaEntreno(); pintaTracker(); pintaVariaciones(); pintaObjetivos();
+})();
+</script>
+<script>
+/* ============================================================
+   GUARDADO DEL PROGRESO — triple copia en el móvil
+   (localStorage + sessionStorage + IndexedDB) y copia en archivo.
+   - Cada casilla se guarda con su clave fija (día + ejercicio + serie + semana):
+     aunque Marc cambie el planning (añada, quite, reordene ejercicios o series),
+     lo apuntado sigue en su sitio.
+   - Nunca se borra nada al guardar: lo que ya no esté en la página se conserva
+     guardado; solo se borra lo que el cliente vacía a mano.
+   - Lo que Marc deja en datos-marc-ortega.js sale de base; lo que el cliente apunta
+     manda encima. Si Marc corrige un dato de base, se ve la corrección salvo
+     que el cliente haya escrito otra cosa en esa casilla.
+   ============================================================ */
+var KEY=CLIENTE.clave, KEY_OLD=CLIENTE.claveAntigua||'', KEY_COPIA=KEY+'_copia';
+var DBN='elvyfit_'+CLIENTE.slug, STORE='trk', COPIA=CLIENTE.slug+'_ultima_copia';
+var tocado=false, GUARD={}, SEM={}, PORCLAVE=null;
+
+function allInputs(){ return document.querySelectorAll('.main-sec.s8 input.ti'); }
+function claveDe(i){ return i.getAttribute('data-k')||i.id; }
+function porClave(){ if(!PORCLAVE){ PORCLAVE={}; allInputs().forEach(function(i){ PORCLAVE[claveDe(i)]=i; }); } return PORCLAVE; }
+function recoger(){
+  var d={}, P=porClave(), k;
+  for(k in GUARD) d[k]=GUARD[k];                       /* lo guardado que ya no está en la página, se conserva */
+  for(k in P){
+    var v=P[k].value.trim(), base=(SEM[k]==null?'':String(SEM[k]));
+    if(v===base) delete d[k];                            /* igual que la base de Marc: no hace falta guardarlo */
+    else d[k]=v;                                         /* lo apuntado (o vaciado a mano sobre un dato de base) */
+  }
+  /* ejercicio renombrado: lo del nombre viejo ya está en su casilla con el nombre nuevo, así que se guarda solo ahí */
+  var R=(typeof CLIENTE!=='undefined'&&CLIENTE.renombres)||null;
+  if(R) for(k in d){ var q=k.split('|'), nn=q.length>=5&&R[q[0]+'|'+q[1]]; if(nn&&P[[q[0],nn].concat(q.slice(2)).join('|')]) delete d[k]; }
+  return {v:3,t:Date.now(),d:d};
+}
+function parsear(s){ try{ var o=(typeof s==='string')?JSON.parse(s):s; if(!o) return null; if(!o.d) return {v:1,t:1,d:o}; return o; }catch(e){ return null; } }
+
+function idb(cb){ try{ if(!window.indexedDB) return cb(null); var r=indexedDB.open(DBN,1);
+  r.onupgradeneeded=function(e){ try{ e.target.result.createObjectStore(STORE); }catch(x){} };
+  r.onsuccess=function(e){ cb(e.target.result); }; r.onerror=function(){ cb(null); }; }catch(e){ cb(null); } }
+function idbSet(o){ idb(function(db){ if(!db) return; try{ db.transaction(STORE,'readwrite').objectStore(STORE).put(o,KEY); }catch(e){} }); }
+function idbGet(cb){ idb(function(db){ if(!db) return cb(null); try{ var q=db.transaction(STORE,'readonly').objectStore(STORE).get(KEY);
+  q.onsuccess=function(){ cb(q.result||null); }; q.onerror=function(){ cb(null); }; }catch(e){ cb(null); } }); }
+
+function marcar(){ var n=document.getElementById('savedNote'); if(!n) return; var d=new Date();
+  n.textContent='💾 Guardado en este móvil a las '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2); n.style.display='block'; }
+function alerta(t,cl){ var w=document.getElementById('saveWarn'); if(!w) return; w.innerHTML=t; w.className='savewarn'+(cl?' '+cl:''); w.style.display=t?'block':'none'; }
+
+function saveTrk(manual){
+  var o=recoger(), ok=false;
+  GUARD=o.d;
+  try{ localStorage.setItem(KEY,JSON.stringify(o)); ok=true; }catch(e){}
+  try{ sessionStorage.setItem(KEY,JSON.stringify(o)); }catch(e){}
+  idbSet(o);
+  if(ok) marcar();
+  else alerta('⚠️ <b>Tu navegador no está dejando guardar.</b> Abre el enlace en <b>Chrome o Safari</b> (no dentro de WhatsApp) y dale a <b>📥 Descargar copia</b> al acabar cada entreno.','hot');
+  if(manual==='boton') alert(ok?'✅ Progreso guardado en tu móvil.':'⚠️ No se ha podido guardar aquí. Abre el plan en Chrome o Safari.');
+  try{ ponSemana(); }catch(e){}
+  return ok;
+}
+function aplicar(o){ if(!o||!o.d) return; var P=porClave(); for(var k in o.d){ if(P[k]) P[k].value=o.d[k]; } }
+function mejor(l){ var b=null; l.forEach(function(o){ if(o&&o.d&&(!b||(o.t||0)>(b.t||0))) b=o; }); return b; }
+
+/* lo que Marc ha dejado apuntado en datos-marc-ortega.js, con las claves fijas */
+function semilla(){
+  var d={}; if(typeof CLIENTE==='undefined'||!CLIENTE.progreso) return d;
+  var P=CLIENTE.progreso;
+  if(P.pesoCorporal) for(var w in P.pesoCorporal) d['pc_'+w]=String(P.pesoCorporal[w]);
+  CLIENTE.rutina.forEach(function(day){
+    var pd=P[day.id]; if(!pd) return;
+    day.ejercicios.forEach(function(e,ei){
+      var pe=pd[e.nombre]; if(!pe) return;
+      for(var w in pe){ (pe[w]||[]).forEach(function(s,si){
+        var m=String(s).split(/x|×/i);
+        if(m[0]&&m[0].trim()) d[claveSerie(day,ei,si,+w,'kg')]=m[0].trim();
+        if(m[1]&&m[1].trim()) d[claveSerie(day,ei,si,+w,'rep')]=m[1].trim();
+      }); }
+    });
+  });
+  return d;
+}
+function migrar(o){ /* convierte lo apuntado en el planning anterior (t{d}_e{e0}_s_w_kg y peso_wN) al formato por posición.
+  t1, t2, t3, t4 = días de la rutina en el mismo orden (LUN, MIE, JUE, VIE) */
+  if(!o||!o.d) return o;
+  var d={}, R=(typeof CLIENTE!=='undefined'&&CLIENTE.rutina)||[];
+  for(var k in o.d){
+    var m=/^t(\d)_e(\d+)_s(\d+)_w(\d+)_(kg|rep)$/.exec(k), p=/^peso_w(\d+)$/.exec(k);
+    if(m){ var dia=(R[+m[1]-1]&&R[+m[1]-1].id)||('D'+m[1]); d[dia+'_e'+(+m[2]+1)+'_s'+m[3]+'_w'+m[4]+'_'+m[5]]=o.d[k]; }
+    else if(p) d['pc_'+p[1]]=o.d[k];
+  }
+  return {v:2,t:o.t||1,d:d};
+}
+/* lo guardado antes de este cambio (por posición: LUN_e6_s1_w4_kg) → claves fijas. Lo que no encaje se conserva aparte, sin perderse. */
+function aEstable(o){
+  if(!o||!o.d) return null;
+  if(o.v===3) return o;
+  var d={}, dias={}; (CLIENTE.rutina||[]).forEach(function(day){ dias[day.id]=day; });
+  for(var k in o.d){
+    var m=/^([A-Za-z0-9]+)_e(\d+)_s(\d+)_w(\d+)_(kg|rep)$/.exec(k), day=m&&dias[m[1]];
+    if(day&&day.ejercicios[+m[2]-1]) d[claveSerie(day,+m[2]-1,+m[3]-1,+m[4],m[5])]=o.d[k];
+    else if(/^pc_\d+$/.test(k)) d[k]=o.d[k];
+    else d['antiguo|'+k]=o.d[k];
+  }
+  return {v:3,t:o.t||1,d:d,borrado:o.borrado,convertido:true};
+}
+function renombrar(o){
+  var R=(typeof CLIENTE!=='undefined'&&CLIENTE.renombres)||null; if(!o||!o.d||!R) return o;
+  for(var k in o.d){ var p=k.split('|'); if(p.length<5) continue; var nn=R[p[0]+'|'+p[1]];
+    if(nn){ var nk=[p[0],nn].concat(p.slice(2)).join('|'); if(!(nk in o.d)) o.d[nk]=o.d[k]; } }
+  return o;
+}
+function quitarBase(d){ var o={}; for(var k in d){ var b=(SEM[k]==null?null:String(SEM[k])); if(b===null||String(d[k])!==b) o[k]=d[k]; } return o; }
+function loadTrk(){
+  SEM=semilla();
+  var cands=[], raw=null;
+  try{ raw=localStorage.getItem(KEY); if(raw) localStorage.setItem(KEY_COPIA,raw); }catch(e){}   /* copia de seguridad de lo que había */
+  cands.push(renombrar(aEstable(parsear(raw))));
+  try{ cands.push(renombrar(aEstable(parsear(sessionStorage.getItem(KEY))))); }catch(e){}
+  var antiguo=null; try{ if(KEY_OLD) antiguo=aEstable(migrar(parsear(localStorage.getItem(KEY_OLD)))); }catch(e){}
+  /* debajo: la base de Marc y lo del planning anterior; encima: lo apuntado aquí */
+  function pon(m){
+    allInputs().forEach(function(i){ i.value=''; });
+    if(!(m&&m.borrado)){ aplicar({d:SEM}); aplicar(antiguo); }
+    aplicar(m);
+    GUARD={}; var k;
+    if(antiguo&&!(m&&m.borrado)) for(k in antiguo.d) GUARD[k]=antiguo.d[k];
+    if(m) for(k in m.d) GUARD[k]=m.d[k];
+    GUARD=quitarBase(GUARD);
+    if((m&&m.convertido)||(antiguo&&!m)) saveTrk();      /* queda guardado ya con las claves fijas */
+    try{ ponSemana(); }catch(e){}
+  }
+  var b=mejor(cands);
+  pon(b);
+  idbGet(function(o){ if(o&&!tocado){ var e=renombrar(aEstable(o)); cands.push(e); var m=mejor(cands); if(m&&m===e&&m!==b) pon(m); } });
+}
+function resetTrk(){
+  if(!confirm('¿Borrar TODO el progreso guardado?')) return;
+  var o={v:3,t:Date.now(),d:{},borrado:true};
+  GUARD={};
+  try{ localStorage.setItem(KEY,JSON.stringify(o)); }catch(e){}
+  try{ sessionStorage.setItem(KEY,JSON.stringify(o)); }catch(e){}
+  idbSet(o); allInputs().forEach(function(i){ i.value=''; });
+  try{ ponSemana(); }catch(e){}
+}
+
+function bajarCopia(){
+  saveTrk(); var o=recoger();
+  try{ var b=new Blob([JSON.stringify(o)],{type:'application/json'}), a=document.createElement('a');
+    a.href=URL.createObjectURL(b); a.download='progreso-'+CLIENTE.slug+'-'+new Date().toISOString().slice(0,10)+'.json';
+    document.body.appendChild(a); a.click(); try{ localStorage.setItem(COPIA,String(Date.now())); }catch(e){}
+    setTimeout(function(){ document.body.removeChild(a); URL.revokeObjectURL(a.href); },1500);
+  }catch(e){ alert('No se pudo descargar aquí. Abre el enlace en Chrome o Safari.'); }
+}
+function subirCopia(inp){
+  var f=inp.files&&inp.files[0]; if(!f) return; var r=new FileReader();
+  r.onload=function(){ var o=renombrar(aEstable(parsear(r.result))); if(!o||!o.d){ alert('Ese archivo no es una copia válida.'); return; }
+    for(var k in o.d) GUARD[k]=o.d[k]; aplicar(o); tocado=true; saveTrk(); alert('✅ Progreso restaurado.'); };
+  r.readAsText(f); inp.value='';
+}
+
+/* por ejercicio: semanas con datos y volumen (kg × reps) de cada una */
+function exData(ex){
+  var rows=ex.querySelectorAll('tr[data-serie]'), wk=[], NW=rows.length?rows[0].querySelectorAll('.ik').length:0;
+  for(var w=0;w<NW;w++){
+    var series=[],vol=0,any=false;
+    rows.forEach(function(r){
+      var k=r.querySelectorAll('.ik')[w], p=r.querySelectorAll('.ir')[w];
+      var kv=parseFloat((k&&k.value||'').replace(',','.')), pv=parseInt(p&&p.value||'');
+      if((k&&k.value)||(p&&p.value)){ any=true; series.push((k&&k.value?k.value:'?')+'x'+(p&&p.value?p.value:'?')); if(!isNaN(kv)&&!isNaN(pv)) vol+=kv*pv; }
+    });
+    wk.push(any?{w:w+1,series:series,vol:vol}:null);
+  }
+  return wk;
+}
+function lastTwo(wk){ var d=wk.filter(function(x){return x;}); return {last:d[d.length-1]||null, prev:d[d.length-2]||null}; }
+function pesos(sep){ var pc=[]; for(var w=1;document.getElementById('pc_'+w);w++){ var el=document.getElementById('pc_'+w); if(el&&el.value.trim()) pc.push('Sem '+w+': '+el.value.trim()+' kg'); } return pc.join(sep); }
+
+function showSummary(){
+  var html='', cur='';
+  document.querySelectorAll('.main-sec.s8 .ex-track').forEach(function(ex){
+    var name=ex.getAttribute('data-ex'), day=ex.getAttribute('data-day');
+    if(day!==cur){ html+='<div class="sum-day">'+day+'</div>'; cur=day; }
+    var t=lastTwo(exData(ex));
+    if(!t.last){ html+='<div class="sum-line sum-empty">'+name+' — sin datos aún</div>'; return; }
+    var s='<b>'+name+'</b><br>Sem '+t.last.w+': '+t.last.series.join(' · ');
+    if(t.prev){ s+='<br><span class="sum-empty">Sem '+t.prev.w+': '+t.prev.series.join(' · ')+'</span>';
+      if(t.prev.vol&&t.last.vol){ var pc=Math.round((t.last.vol-t.prev.vol)/t.prev.vol*100);
+        s+= pc>0?' <span class="g">▲ +'+pc+'% volumen</span>':(pc<0?' <span class="b">▼ '+pc+'% volumen</span>':' <span class="sum-empty">= igual</span>'); } }
+    html+='<div class="sum-line">'+s+'</div>';
+  });
+  var p=pesos(' · '); if(p) html+='<div class="sum-day">⚖️ PESO</div><div class="sum-line">'+p+'</div>';
+  document.getElementById('sumBody').innerHTML=html;
+  document.getElementById('sumModal').classList.add('open'); document.body.style.overflow='hidden';
+}
+function closeSummary(){ document.getElementById('sumModal').classList.remove('open'); document.body.style.overflow=''; }
+
+/* ---------- Enviar a Marc: elige la semana (por defecto, la última que tiene algo apuntado) ---------- */
+function semanasConDatos(){
+  var w={};
+  document.querySelectorAll('.main-sec.s8 .ex-track').forEach(function(ex){ exData(ex).forEach(function(x){ if(x) w[x.w]=1; }); });
+  for(var i=1;document.getElementById('pc_'+i);i++){ var el=document.getElementById('pc_'+i); if(el&&el.value.trim()) w[i]=1; }
+  return Object.keys(w).map(Number).sort(function(a,b){ return a-b; });
+}
+/* "Última vez" debajo de cada ejercicio: la última semana con algo apuntado (aunque esa semana ya no se vea en la tabla).
+   Va con CSS (data-s / data-t), sin texto dentro, para que la nube lea los ejercicios igual que siempre. */
+function ponUltima(){
+  document.querySelectorAll('.main-sec.s8 .ex-track').forEach(function(ex){
+    var rows=ex.querySelectorAll('tr[data-serie]'); if(!rows.length) return;
+    var NW=rows[0].querySelectorAll('.ik').length, W=0, txt=[], w;
+    function val(r,c,x){ var e=r.querySelectorAll(c)[x-1]; return e?e.value.trim():''; }
+    for(w=NW;w>=1&&!W;w--) rows.forEach(function(r){ if(val(r,'.ik',w)||val(r,'.ir',w)) W=w; });
+    var el=ex.querySelector('.ex-ult');
+    if(!W){ if(el) el.parentNode.removeChild(el); return; }
+    rows.forEach(function(r){ var k=val(r,'.ik',W), p=val(r,'.ir',W); if(k||p) txt.push(k&&p?k+'×'+p:(p?p+' reps':k+' kg')); });
+    if(!el){ el=document.createElement('div'); el.className='ex-ult'; var h=ex.querySelector('.ex-track-head'); if(!h) return; h.parentNode.insertBefore(el,h.nextSibling); }
+    el.setAttribute('data-s','Última vez · S'+W); el.setAttribute('data-t',txt.join(' · '));
+  });
+}
+function ponSemana(){
+  try{ ponUltima(); }catch(e){}
+  var sel=document.getElementById('semEnvio'); if(!sel) return;
+  var ws=semanasConDatos(), ant=sel.value, h='';
+  if(!ws.length) ws=[1];
+  ws.forEach(function(w){ h+='<option value="'+w+'">S'+w+'</option>'; });
+  sel.innerHTML=h;
+  sel.value=(sel.getAttribute('data-elegida')&&ws.indexOf(+ant)>=0)?ant:String(ws[ws.length-1]);
+}
+/* % de cambio de fuerza (peso y repes juntos) comparando solo las series apuntadas en las dos semanas */
+function cambioFuerza(ex,W,P){
+  var filas=ex.querySelectorAll('tr[data-serie]'), sa=0, sb=0, n=0;
+  function fz(r,w){ var k=r.querySelectorAll('.ik')[w-1], p=r.querySelectorAll('.ir')[w-1];
+    var kv=parseFloat(((k&&k.value)||'').replace(',','.')), rv=parseFloat(((p&&p.value)||'').replace(',','.'));
+    if(isNaN(rv)||rv<=0) return null; return (isNaN(kv)||kv<=0)?rv:kv*(1+rv/30); }
+  filas.forEach(function(r){ var x=fz(r,W), y=fz(r,P); if(x!=null&&y!=null){ sa+=x; sb+=y; n++; } });
+  return n&&sb?(sa-sb)/sb*100:null;
+}
+function sendToMarc(){
+  saveTrk();
+  var sel=document.getElementById('semEnvio'), ws=semanasConDatos(), W=sel&&sel.value?+sel.value:(ws[ws.length-1]||1);
+  var hoy=new Date(), f=('0'+hoy.getDate()).slice(-2)+'/'+('0'+(hoy.getMonth()+1)).slice(-2)+'/'+hoy.getFullYear();
+  var L=['📊 PROGRESO '+(CLIENTE.nombre+' '+CLIENTE.apellido).toUpperCase()+' — SEMANA '+W+' — '+f,''], cur='', any=false;
+  var pw=document.getElementById('pc_'+W), pv=pw&&pw.value.trim();
+  if(pv){ var prevP=''; for(var q=W-1;q>=1;q--){ var e2=document.getElementById('pc_'+q); if(e2&&e2.value.trim()){ prevP=' (sem '+q+': '+e2.value.trim()+' kg)'; break; } }
+    L.push('⚖️ Peso: '+pv+' kg'+prevP); L.push(''); any=true; }
+  document.querySelectorAll('.main-sec.s8 .ex-track').forEach(function(ex){
+    var name=ex.getAttribute('data-ex'), day=ex.getAttribute('data-day'), wk=exData(ex), act=wk[W-1], prev=null;
+    if(!act) return;
+    for(var i=W-2;i>=0;i--) if(wk[i]){ prev=wk[i]; break; }
+    any=true;
+    if(day!==cur){ L.push('— '+day+' —'); cur=day; }
+    var l='• '+name+': '+act.series.join(' | ');
+    var cv=prev?cambioFuerza(ex,W,prev.w):null;
+    if(cv!=null){ var pc=Math.round(cv); l+=(pc>0?'  ▲ +'+pc+'%':(pc<0?'  ▼ '+pc+'%':'  = igual'))+' vs sem '+prev.w; }
+    L.push(l);
+  });
+  if(!any){ alert('En la semana '+W+' no hay nada apuntado. Elige otra semana o apunta tus kg y reps.'); return; }
+  var u='https://wa.me/34640064383?text='+encodeURIComponent(L.join('\n').trim()), v=null;
+  try{ v=window.open(u,'_blank'); }catch(e){}
+  if(!v) location.href=u;
+}
+
+window.ELVYFIT_ASEGURA_SEMANA=function(n){
+  if(!(n>=VENTANA.fin) || typeof window.PINTA_TRACKER!=='function') return false;
+  calculaVentana(n); window.PINTA_TRACKER(); PORCLAVE=null; try{ ponSemana(); }catch(e){} return true;
+};
+function instalado(){ try{ if(window.navigator.standalone===true) return true; if(window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches) return true; }catch(e){} return false; }
+(function(){
+  if(typeof PLAN_OK!=='undefined'&&!PLAN_OK) return;
+  var puede=false; try{ localStorage.setItem('__t','1'); localStorage.removeItem('__t'); puede=true; }catch(e){}
+  if(!puede) alerta('⚠️ <b>Aquí no se te va a guardar nada.</b> Estás en el visor de WhatsApp o en modo privado. Toca los tres puntos → <b>Abrir en Chrome</b> (o Safari) y desde ahí sí se guarda.','hot');
+  else if(instalado()){
+    var t=0; try{ t=parseInt(localStorage.getItem(COPIA)||'0'); }catch(e){}
+    var dias=t?Math.floor((Date.now()-t)/86400000):0;
+    alerta(dias>=7?'📥 Hace <b>'+dias+' días</b> que no bajas una copia. Dale a <b>📥 Descargar copia</b> y no pierdes nada pase lo que pase.':'✅ <b>Lo tienes instalado en el móvil.</b> Apunta y se guarda solo. Entra siempre desde este icono.', dias>=7?'hot':'ok');
+  } else alerta('📲 <b>Haz esto una vez y no se te borra nunca:</b><br>1. Abre este enlace en <b>Chrome o Safari</b> (no dentro de WhatsApp).<br>2. <b>iPhone:</b> Compartir → <i>Añadir a pantalla de inicio</i>. &nbsp;<b>Android:</b> ⋮ → <i>Añadir a pantalla de inicio</i>.<br>3. Entra siempre desde ese icono.<br><br>Si entras cada vez desde WhatsApp, el móvil puede borrarte lo apuntado al cabo de unos días.');
+  loadTrk();
+  allInputs().forEach(function(i){ ['input','change','blur'].forEach(function(ev){ i.addEventListener(ev,function(){ tocado=true; saveTrk(); }); }); });
+  ponSemana();
+  document.addEventListener('visibilitychange',function(){ if(document.visibilityState==='hidden'&&tocado) saveTrk(); });
+  window.addEventListener('pagehide',function(){ if(tocado) saveTrk(); });
+})();
+</script>
+
+
+<script src="elvyfit-nube.js" data-slug="marc-ortega" data-nombre="Marc Ortega" data-clave="marc_ortega_plan_v1" defer></script>
+</body></html>
