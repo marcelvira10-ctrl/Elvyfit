@@ -247,6 +247,7 @@ var CLIENTE = {
     },
     {
      "nombre": "Elevaciones laterales con mancuernas",
+     "descanso": "2:30",
      "reps": [
       "6-8",
       "8-10"
@@ -378,6 +379,7 @@ var CLIENTE = {
     },
     {
      "nombre": "Pájaros en máquina (Pec Deck invertido)",
+     "descanso": "2:30",
      "reps": [
       "6-8",
       "8-10"
@@ -446,6 +448,7 @@ var CLIENTE = {
     },
     {
      "nombre": "Elevación lateral unilateral en polea",
+     "descanso": "2:30",
      "reps": [
       "6-8",
       "8-10"
